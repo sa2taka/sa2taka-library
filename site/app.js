@@ -20,7 +20,6 @@
   const faint = know.filter((f) => f.level === 1);
 
   /* 冒頭 */
-  const fun = D.books.filter((b) => b.group === 'fun').length;
   const ndcHas = D.ndcDiv.filter((d) => d.books.length).length;
   const ccsHas = D.ccs.filter((c) => c.books.length).length;
   $('#stats').innerHTML = [
@@ -29,7 +28,6 @@
     ['ACM の分類', `${ccsHas} / ${D.ccs.length} 区分`, '技術書のみ'],
     ['細かい分野', `${D.fields.filter((f) => f.books.length).length} / ${D.fields.length} 分野`, ''],
   ].map(([k, v, s]) => `<div><dt>${k}</dt><dd><b>${v}</b>${s ? ` <span>${s}</span>` : ''}</dd></div>`).join('');
-  $('#top-fn').textContent = `持っている本の数で、読んだ数ではありません。${fun} 件は漫画と小説。分数は「本がある区分の数 / その分類の区分の総数」。本棚の写真と Kindle の画面から、書名の読み取りと分類を Claude にやらせました。`;
 
   /* ツールチップ */
   const tip = $('#tip');
