@@ -169,3 +169,4 @@ details table { margin-top: .5rem; }
 .tiles.ndc { grid-template-columns: repeat(5, 1fr); }
 .tiles.ndc .tile { min-height: 3.2rem; }
 @media (max-width: 640px) { .tiles.ndc { grid-template-columns: repeat(2, 1fr); } }
+#gaps td:first-child { white-space: nowrap; }

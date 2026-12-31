@@ -18,7 +18,7 @@
     <a href="#ndc">NDC</a>
     <a href="#ccs">ACM</a>
     <a href="#fields">分野</a>
-    <a href="#none">ない分野</a>
+    <a href="#none">ない区分</a>
     <a href="#topics">話題</a>
     <a href="#next">次に読む</a>
     <a href="#books">一覧</a>
@@ -63,9 +63,9 @@
   </section>
 
   <section id="none">
-    <h2>本がない分野</h2>
+    <h2>本がない区分</h2>
     <p id="none-lede"></p>
-    <table id="gaps"><thead><tr><th>大分類</th><th>0 冊</th><th>ほぼない</th></tr></thead><tbody></tbody></table>
+    <table id="gaps"><thead><tr><th>類</th><th>0 冊</th><th>1〜2 冊</th></tr></thead><tbody></tbody></table>
   </section>
 
   <section id="topics">
@@ -78,7 +78,7 @@
 
   <section id="next">
     <h2>次に読む候補</h2>
-    <p>本がない分野から Claude に選ばせた 18 冊です。まだ読んでいません。</p>
+    <p id="next-lede"></p>
     <div id="recs"></div>
     <p class="copy-row"><button type="button" id="copy-prompt">集計結果を AI に貼る用にコピー</button> <a href="data.json" download="library.json">data.json</a> <span id="copy-state" role="status"></span></p>
   </section>

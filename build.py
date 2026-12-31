@@ -73,7 +73,7 @@ for b in books:
     c=ccs['map'].get(b['primary']); b['ccs']=c
 ndc_div=[dict(code=k,name=v,books=sorted(b['id'] for b in books if b['ndc'] and b['ndc'][:2]==k)) for k,v in sorted(nn['div'].items())]
 ccs_cat=[dict(i=i,en=c['en'],ja=c['ja'],books=sorted(b['id'] for b in books if b['ccs']==i and not b['excluded'])) for i,c in enumerate(ccs['categories'])]
-recs=json.load(open('graph/recommendations.json')) if os.path.exists('graph/recommendations.json') else []
+recs=json.load(open('graph/recommendations_ndc.json'))
 data=dict(ndcMain=nn['main'],ndcDiv=ndc_div,ccs=ccs_cat,books=books,fields=out_f,realms=realms,concepts=concepts,links=links,recs=recs,
           stats=dict(titles=len(books),paper=sum(b['format']=='paper' for b in books),kindle=sum(b['format']=='kindle' for b in books)))
 os.makedirs('site',exist_ok=True)

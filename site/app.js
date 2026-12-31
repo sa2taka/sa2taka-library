@@ -86,13 +86,11 @@
   }
   function showField(id) {
     const f = field[id];
-    const recs = D.recs.filter((x) => x.field === id);
     openPanel(`
       <div class="k">${esc(realm[f.realm].name)}</div>
       <h3>${esc(f.name)}</h3>
       <p class="sub">${esc(f.desc)}</p>
       ${f.books.length ? `<p>${f.books.length} 冊。うち、この分野が主題の本は ${f.primary} 冊。</p><ul class="plist">${f.books.map((b) => bookItem(b, DEPTHS[book[b].depth])).join('')}</ul>` : `<p>0 冊です。</p>`}
-      ${recs.length ? `<h4>次に読む候補</h4>${recs.map((x) => `<p><b>${esc(x.title)}</b><br><span class="k">${esc(x.authors)} / ${esc(x.publisher)}</span></p>`).join('')}` : ''}
     `);
   }
   function showConcept(c) {
@@ -152,13 +150,21 @@
     <tr><td>${esc(r.name)}</td><td class="r">${r.books}</td><td class="r">${r.filled} / ${r.n}</td>
     <td class="bar"><i style="width:${(r.filled / r.n * 100).toFixed(0)}%"></i></td></tr>`).join('');
 
-  /* ない分野 */
-  $('#none-lede').textContent = `0 冊の分野が ${blank.length}、1 冊かすった程度の分野が ${faint.length} あります。`;
-  const fbtn = (f) => `<button type="button" data-open="1" data-f="${f.id}">${esc(f.name)}</button>`;
-  $('#gaps tbody').innerHTML = D.realms.filter((r) => r.id !== 'fun').map((r) => {
-    const z = blank.filter((f) => f.realm === r.id), o = faint.filter((f) => f.realm === r.id);
-    return z.length || o.length ? `<tr><td>${esc(r.name)}</td><td>${z.map(fbtn).join('')}</td><td>${o.map(fbtn).join('')}</td></tr>` : '';
+  /* ない分野 (NDC) */
+  const divOf = (code) => D.ndcDiv.find((d) => d.code === code.slice(0, 2));
+  const nBlank = D.ndcDiv.filter((d) => !d.books.length), nFaint = D.ndcDiv.filter((d) => d.books.length && d.books.length < 3);
+  $('#none-lede').textContent = `日本十進分類法の 100 区分のうち、0 冊の区分が ${nBlank.length}、1〜2 冊の区分が ${nFaint.length} あります。`;
+  const nbtn = (d) => `<button type="button" data-open="1" data-nd="${d.code}">${d.code} ${esc(d.name)}</button>`;
+  $('#gaps tbody').innerHTML = D.ndcMain.map((m, i) => {
+    const z = nBlank.filter((d) => d.code[0] === String(i)), o = nFaint.filter((d) => d.code[0] === String(i));
+    return `<tr><td>${i} ${esc(m)}</td><td>${z.map(nbtn).join('')}</td><td>${o.map(nbtn).join('')}</td></tr>`;
   }).join('');
+  document.querySelectorAll('[data-nd]').forEach((el) => el.addEventListener('click', () => {
+    const d = divOf(el.dataset.nd), rs = D.recs.filter((r) => r.ndc.slice(0, 2) === d.code);
+    openPanel(`<div class="k">日本十進分類法 ${d.code}0 番台</div><h3>${esc(d.name)}</h3>
+      ${d.books.length ? `<p>${d.books.length} 冊。</p><ul class="plist">${d.books.map((x) => bookItem(x, book[x].ndc)).join('')}</ul>` : '<p>0 冊です。</p>'}
+      ${rs.length ? `<h4>次に読む候補</h4>${rs.map((x) => `<p><b>${esc(x.title)}</b><br><span class="k">${esc(x.authors)} / ${esc(x.publisher)}</span></p>`).join('')}` : ''}`);
+  }));
   document.querySelectorAll('[data-f]').forEach((el) => el.addEventListener('click', () => showField(el.dataset.f)));
 
   /* 話題の図 */
@@ -221,21 +227,20 @@
       .on('click', (e, d) => showConcept(d));
   })();
 
-  /* 次に読む候補 */
-  const KINDS = [['adjacent', '持っている本の隣の分野'], ['business', 'お金と制度'], ['world', '技術以外']];
-  $('#recs').innerHTML = KINDS.map(([k, name]) => {
-    const rs = D.recs.filter((r) => r.kind === k && r.verified !== false);
-    return rs.length ? `<div class="rec-group"><h3>${name}</h3>${rs.map((r) => `
-      <div class="rec"><b>${esc(r.title)}</b> <span class="by">${esc(r.authors)} / ${esc(r.publisher)}${r.year ? ' / ' + r.year : ''}</span>
-      <p>${esc(r.why)}</p><div class="f">${esc(field[r.field].name)}(いま ${field[r.field].books.length} 冊)</div></div>`).join('')}</div>` : '';
+  /* 次に読む候補 (NDC) */
+  $('#next-lede').textContent = `日本十進分類法で 0 冊だった区分から、Claude に ${D.recs.length} 冊選ばせました。まだ読んでいません。分類記号は国立国会図書館の書誌で確かめています。0 冊の区分すべてに候補を出してはいません。`;
+  $('#recs').innerHTML = D.ndcMain.map((m, i) => {
+    const rs = D.recs.filter((r) => r.ndc[0] === String(i));
+    return rs.length ? `<div class="rec-group"><h3>${i} ${esc(m)}</h3>${rs.map((r) => `
+      <div class="rec"><b>${esc(r.title)}</b> <span class="by">${esc(r.authors)} / ${esc(r.publisher)}</span>
+      <p>${esc(r.why)}</p><div class="f">NDC ${esc(r.ndc)} / ${divOf(r.ndc).code} ${esc(divOf(r.ndc).name)}(いま ${divOf(r.ndc).books.length} 冊)</div></div>`).join('')}</div>` : '';
   }).join('');
 
   $('#copy-prompt').addEventListener('click', async () => {
-    const L = ['私が持っている本を分野別に数えた結果です。次に読む本を 5 冊、理由つきで挙げてください。すでに持っている本は除いてください。', '', '## 冊数が多い分野'];
-    [...know].sort((a, b) => b.score - a.score).slice(0, 20).forEach((f) => L.push(`- ${realm[f.realm].name} / ${f.name}: ${f.books.length}冊`));
-    L.push('', '## 0 冊の分野'); blank.forEach((f) => L.push(`- ${realm[f.realm].name} / ${f.name}`));
-    L.push('', '## ほぼない分野'); faint.forEach((f) => L.push(`- ${realm[f.realm].name} / ${f.name}`));
-    L.push('', '## 持っている本'); D.books.forEach((b) => L.push(`- ${b.title}${b.edition ? '(' + b.edition + ')' : ''} / ${b.authors.slice(0, 2).join('、')}`));
+    const L = ['私が持っている本を日本十進分類法(NDC)の 100 区分で数えた結果です。次に読む本を 5 冊、理由つきで挙げてください。すでに持っている本は除いてください。', '', '## 本がある区分'];
+    D.ndcDiv.filter((d) => d.books.length).sort((a, b) => b.books.length - a.books.length).forEach((d) => L.push(`- ${d.code} ${d.name}: ${d.books.length}冊`));
+    L.push('', '## 0 冊の区分'); nBlank.forEach((d) => L.push(`- ${d.code} ${d.name}`));
+    L.push('', '## 持っている本(NDC / 書名 / 著者)'); D.books.forEach((b) => L.push(`- ${b.ndc || '-'} / ${b.title}${b.edition ? '(' + b.edition + ')' : ''} / ${b.authors.slice(0, 2).join('、')}`));
     try { await navigator.clipboard.writeText(L.join('\n')); $('#copy-state').textContent = 'コピーしました'; }
     catch (e) { $('#copy-state').textContent = 'コピーできませんでした。data.json を使ってください'; }
   });
