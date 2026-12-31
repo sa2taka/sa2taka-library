@@ -11,7 +11,7 @@
   "isbn13": "9784873117584",
   "verified": true,
   "source": "https://www.kinokuniya.co.jp/f/dsg-01-9784873117584",
-  "why": "LLMの使い方と機械学習の運用は読んでいるのに、土台の深層学習が空白。手を動かして仕組みから埋める一冊。"
+  "why": "LLM と機械学習の運用の本はあるのに、深層学習そのものの本が 0 冊です。実装しながら読める定番。"
  },
  {
   "kind": "adjacent",
@@ -25,7 +25,7 @@
   "isbn13": "9784798169163",
   "verified": true,
   "source": "https://www.shoeisha.co.jp/book/detail/9784798169163",
-  "why": "分散システムと設計の本は厚い。その設計が正しいかを機械で確かめる形式手法は、強みの真横にある空白。"
+  "why": "分散システムと設計の本は多いのに、設計が正しいかを検証する側の本がありません。"
  },
  {
   "kind": "adjacent",
@@ -39,7 +39,7 @@
   "isbn13": "9784873116976",
   "verified": true,
   "source": "https://www.oreilly.com/library/view/untitled/9784873116976/",
-  "why": "計算理論をRubyのコードで学べる。Rubyと型システムの蔵書から自然につながる。"
+  "why": "計算理論が 0 冊です。Ruby で書いてあるので読みやすいはず。"
  },
  {
   "kind": "adjacent",
@@ -53,7 +53,7 @@
   "isbn13": "9784873118222",
   "verified": true,
   "source": "https://www.oreilly.co.jp/books/9784873118222/",
-  "why": "言語の本は使う側に偏っている。作る側を一度通ると、型システムやメタプログラミングの本の解像度が上がる。"
+  "why": "言語を使う本ばかりで、作る本が 1 冊しかありません。"
  },
  {
   "kind": "adjacent",
@@ -67,7 +67,7 @@
   "isbn13": "9784814400874",
   "verified": true,
   "source": "https://www.kinokuniya.co.jp/f/dsg-01-9784814400874",
-  "why": "『CODE』とOSの本の間をつなぐ。論理回路からOSまでを自分で積み上げる。"
+  "why": "『CODE』と OS の本の間が抜けています。論理回路から OS まで自分で作る本です。"
  },
  {
   "kind": "adjacent",
@@ -81,7 +81,7 @@
   "isbn13": "9784839975999",
   "verified": true,
   "source": "https://www.hanmoto.com/bd/isbn/9784839975999",
-  "why": "セキュリティは個別技術に寄っている。ドメイン駆動設計の考え方で安全性を設計に組み込む本で、最も厚い領域と直結する。"
+  "why": "セキュリティの本が TLS や Web など個別の技術に寄っています。DDD の考え方で設計に組み込む本なので、手持ちの本とつながります。"
  },
  {
   "kind": "adjacent",
@@ -95,7 +95,7 @@
   "isbn13": "9784815604059",
   "verified": true,
   "source": "https://www.maruzenjunkudo.co.jp/products/9784815604059",
-  "why": "データ基盤とSQLはあるが、分析と可視化がかすか。数字を人に伝える側を補う。"
+  "why": "SQL とデータ基盤の本はあるのに、分析して見せる側の本がほぼありません。"
  },
  {
   "kind": "adjacent",
@@ -109,7 +109,7 @@
   "isbn13": "9784297111175",
   "verified": true,
   "source": "https://gihyo.jp/book/2020/978-4-297-11117-5",
-  "why": "『因果推論の科学』で得た考え方を、実データで施策の効果を測る実務に落とす。"
+  "why": "『因果推論の科学』の続きとして。実データで施策の効果を測る話です。"
  },
  {
   "kind": "business",
@@ -123,7 +123,7 @@
   "isbn13": "9784022951120",
   "verified": true,
   "source": "https://www.kinokuniya.co.jp/f/dsg-01-9784022951120",
-  "why": "組織とマネジメントの本は45冊あるのに、会計は空白。事業の数字を読む最低限の言語。"
+  "why": "マネジメントの本が 45 冊あるのに、会計が 0 冊です。"
  },
  {
   "kind": "business",
@@ -137,7 +137,7 @@
   "isbn13": "9784532318093",
   "verified": true,
   "source": "https://www.maruzenjunkudo.co.jp/products/9784532318093",
-  "why": "プロダクトとスタートアップの本はあるが、戦略そのものは薄い。問題解決の蔵書と相性がよい。"
+  "why": "プロダクトとスタートアップの本はありますが、戦略の本が少ないです。"
  },
  {
   "kind": "business",
@@ -151,7 +151,7 @@
   "isbn13": "9784535557567",
   "verified": true,
   "source": "https://www.u-tokyo.ac.jp/biblioplaza/ja/B_00098.html",
-  "why": "経済学は空白。インセンティブと市場の基礎理論は、組織設計やプロダクトの意思決定の裏付けになる。"
+  "why": "経済学が 0 冊です。インセンティブの話は組織設計にも関係します。"
  },
  {
   "kind": "business",
@@ -165,7 +165,7 @@
   "isbn13": "9784087211160",
   "verified": true,
   "source": "https://books.rakuten.co.jp/rb/16225097/",
-  "why": "法務・知財は空白。ソフトウェアと文章を作る人に最も身近な法律から。"
+  "why": "法律の本が 0 冊です。コードと文章を書く人に一番関係があるところから。"
  },
  {
   "kind": "world",
@@ -179,7 +179,7 @@
   "isbn13": "9784121027566",
   "verified": true,
   "source": "https://honto.jp/netstore/pd-book_32420758.html",
-  "why": "今井むつみの本と言語哲学の本を持っているのに、言語と認知そのものは空白。両者をつなぐ位置にある。"
+  "why": "今井むつみの本は持っているのに、言語と認知の分野が 0 冊になっていました。"
  },
  {
   "kind": "world",
@@ -193,7 +193,7 @@
   "isbn13": "9784794218780",
   "verified": true,
   "source": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I023352458",
-  "why": "哲学史は厚いが歴史はかすか。思想の背景にある人類史の大きな見取り図。"
+  "why": "哲学史は多いのに、歴史の本がほとんどありません。"
  },
  {
   "kind": "world",
@@ -207,7 +207,7 @@
   "isbn13": "9784150503765",
   "verified": true,
   "source": "https://www.kinokuniya.co.jp/f/dsg-01-9784150503765",
-  "why": "西洋哲学の蔵書を、現代の政治と倫理の具体的な問いに接続する。"
+  "why": "西洋哲学の本を、いまの政治や倫理の問題につなげる本です。"
  },
  {
   "kind": "world",
@@ -221,7 +221,7 @@
   "isbn13": "9784478109182",
   "verified": true,
   "source": "https://www.diamond.co.jp/book/9784478109182.html",
-  "why": "芸術はほぼ空白。デザインと思考法の本を読む人にとって入りやすい入口。"
+  "why": "芸術の本がほぼありません。入口として。"
  },
  {
   "kind": "world",
@@ -235,7 +235,7 @@
   "isbn13": "9784757160668",
   "verified": true,
   "source": "https://www.maruzenjunkudo.co.jp/products/9784757160668",
-  "why": "人材育成の本は多いが、学習科学は薄い。教える・学ぶの根拠を補う。"
+  "why": "人材育成の本は多いのに、学習そのものを扱う本が少ないです。"
  },
  {
   "kind": "world",
@@ -249,6 +249,6 @@
   "isbn13": "9784152100436",
   "verified": true,
   "source": "https://www.hanmoto.com/bd/isbn/9784152100436",
-  "why": "地球・環境は空白。気候とエネルギーを技術者の視点で定量的に概観できる。"
+  "why": "地球・環境が 0 冊です。数字で全体を見られる本。"
  }
 ]
