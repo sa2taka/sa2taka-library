@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>sa2taka の本棚</title>
-<meta name="claude:search" content="持っている本の一覧と、日本十進分類法(NDC)と ACM CCS、独自の 110 分野で冊数を見るページ。分野を冊数で塗り分けた表、本がない分野の一覧、話題のつながりの図、次に読む候補、検索できる本の一覧がある。黒地に等幅フォントの素朴な見た目。蔵書リスト、読書マップ。">
+<meta name="claude:search" content="持っている本の一覧と、日本十進分類法(NDC)と ACM CCS、独自の 110 分野で冊数を見るページ。分野を冊数で塗り分けた表、本がない分野の一覧、話題のつながりの図、検索できる本の一覧がある。黒地に等幅フォントの素朴な見た目。蔵書リスト、読書マップ。">
 <meta name="description" content="持っている本の一覧と、分野ごとの冊数。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,6 @@
     <a href="#fields">分野</a>
     <a href="#none">ない区分</a>
     <a href="#topics">話題</a>
-    <a href="#next">次に読む</a>
     <a href="#books">一覧</a>
     <a href="#unknown">不明</a>
   </nav>
@@ -30,57 +29,50 @@
   <section id="top">
     <p class="prompt" aria-hidden="true"><span class="user">t0p_l1ght@sa2taka</span> ~ % <span class="cmd">ls books | wc -l</span></p>
     <h1>本棚</h1>
-    <div id="intro"></div>
+    <dl id="stats" class="stats"></dl>
+    <p class="fn" id="top-fn"></p>
   </section>
 
-  <section id="ndc">
-    <h2>日本十進分類法で見る</h2>
-    <p>日本の図書館で使われている分類(NDC)です。全体を 10 に分け、それぞれをさらに 10 に分けた 100 区分に、持っている本を置きました。点線の枠は 0 冊。押すとその区分の本が出ます。</p>
-    <p id="ndc-src"></p>
+  <section id="ndc" aria-describedby="ndc-fn">
+    <h2>日本十進分類法</h2>
     <p class="scale" aria-hidden="true">0冊 <i class="t l0"></i> 1〜2 <i class="t l1"></i> 3〜9 <i class="t l2"></i> 10〜29 <i class="t l3"></i> 30〜 <i class="t l4"></i></p>
     <div id="ndc-map"></div>
+    <p class="fn" id="ndc-fn"></p>
   </section>
 
-  <section id="ccs">
-    <h2>技術書を ACM の分類で見る</h2>
-    <p>NDC だとコンピュータの本はほとんど 007(情報学)に入ってしまうので、技術書は ACM Computing Classification System (2012) の最上位 13 区分でも数えました。こちらは本ごとの公式な分類ではなく、下の細かい分野から対応づけたものです。</p>
-    <table id="ccs-table"><thead><tr><th>区分</th><th class="r">冊数</th><th></th></tr></thead><tbody></tbody></table>
+  <section id="ccs" aria-describedby="ccs-fn">
+    <h2>ACM の分類(技術書)</h2>
+    <table id="ccs-table"><thead><tr><th>区分</th><th class="r">冊数</th><th><span class="sr">割合</span></th></tr></thead><tbody></tbody></table>
+    <p class="fn" id="ccs-fn">ACM Computing Classification System 2012 の最上位 13 区分。本ごとの公式な分類ではなく、下の細かい分野から対応づけたもの。区分名を押すと本が出ます。</p>
   </section>
 
-  <section id="fields">
-    <h2>もっと細かい分野</h2>
-    <p>ここから下は一般的な分類ではなく、このページ用に作った 110 分野です。NDC や ACM の区分では粗すぎて「設計の本が多い」くらいしかわからないので、細かく分けています。色が濃いほど冊数が多く、点線の枠は 0 冊です。</p>
+  <section id="fields" aria-describedby="fields-fn">
+    <h2>細かい分野</h2>
     <p class="scale" aria-hidden="true">0冊 <i class="t l0"></i> 少ない <i class="t l1"></i><i class="t l2"></i><i class="t l3"></i><i class="t l4"></i> 多い</p>
     <div id="map"></div>
+    <p class="fn" id="fields-fn">一般的な分類ではなく、このページ用に作った 110 分野。点線の枠は 0 冊。押すとその分野の本が出ます。</p>
   </section>
 
   <section id="many">
     <h2>冊数が多い分野</h2>
-    <table id="top-fields"><thead><tr><th>分野</th><th class="r">冊数</th><th></th></tr></thead><tbody></tbody></table>
+    <table id="top-fields"><thead><tr><th>分野</th><th class="r">冊数</th><th><span class="sr">割合</span></th></tr></thead><tbody></tbody></table>
     <h2 class="sub">大分類ごとの埋まり方</h2>
-    <p>各大分類のうち、2〜3 冊以上ある分野がいくつあるか。</p>
-    <table id="realms"><thead><tr><th>大分類</th><th class="r">本</th><th class="r">分野</th><th></th></tr></thead><tbody></tbody></table>
+    <table id="realms"><thead><tr><th>大分類</th><th class="r">本</th><th class="r">分野</th><th><span class="sr">割合</span></th></tr></thead><tbody></tbody></table>
+    <p class="fn">「分野」の列は、各大分類のうち 2〜3 冊以上ある分野の数。</p>
   </section>
 
-  <section id="none">
+  <section id="none" aria-describedby="none-fn">
     <h2>本がない区分</h2>
-    <p id="none-lede"></p>
     <table id="gaps"><thead><tr><th>類</th><th>0 冊</th><th>1〜2 冊</th></tr></thead><tbody></tbody></table>
+    <p class="fn" id="none-fn"></p>
   </section>
 
   <section id="topics">
     <h2>一緒に出てくる話題</h2>
-    <p>2 冊以上に出てくる話題を点にして、同じ本に出てくるもの同士を線でつないでいます。点が大きいほど冊数が多いです。ドラッグで移動、ホイールで拡大できます。</p>
     <p class="scale" id="graph-legend"></p>
-    <div class="graph-wrap"><svg id="graph-svg" role="img" aria-label="話題のつながりの図"></svg></div>
+    <div class="graph-wrap"><svg id="graph-svg" role="img" aria-label="話題のつながりの図" aria-describedby="topics-fn"></svg></div>
     <details><summary>表で見る</summary><table id="concept-table"><thead><tr><th>話題</th><th>分野</th><th class="r">冊数</th></tr></thead><tbody></tbody></table></details>
-  </section>
-
-  <section id="next">
-    <h2>次に読む候補</h2>
-    <p id="next-lede"></p>
-    <div id="recs"></div>
-    <p class="copy-row"><button type="button" id="copy-prompt">集計結果を AI に貼る用にコピー</button> <a href="data.json" download="library.json">data.json</a> <span id="copy-state" role="status"></span></p>
+    <p class="fn" id="topics-fn">2 冊以上に出てくる話題が点、同じ本に出てくるもの同士が線。点が大きいほど冊数が多い。ドラッグで移動、ホイールで拡大。同じ内容は「表で見る」にあります。</p>
   </section>
 
   <section id="books">
@@ -95,13 +87,14 @@
 
   <section id="unknown">
     <h2>写真から読めなかった本</h2>
-    <p id="unknown-lede"></p>
     <div id="review-grid"></div>
+    <p class="fn" id="unknown-lede"></p>
   </section>
 
   <section id="notes">
     <h2>集計のしかた</h2>
     <ul id="notes-list"></ul>
+    <p class="copy-row"><button type="button" id="copy-prompt">集計結果を AI に貼る用にコピー</button> <a href="data.json" download="library.json">data.json</a> <span id="copy-state" role="status"></span></p>
   </section>
 </main>
 

@@ -170,3 +170,14 @@ details table { margin-top: .5rem; }
 .tiles.ndc .tile { min-height: 3.2rem; }
 @media (max-width: 640px) { .tiles.ndc { grid-template-columns: repeat(2, 1fr); } }
 #gaps td:first-child { white-space: nowrap; }
+
+.stats { margin: 0 0 1rem; display: grid; gap: .1rem; }
+.stats div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; padding: .35rem 0; border-bottom: 1px solid var(--line); }
+.stats dt { color: var(--dim); }
+.stats dd { margin: 0; }
+.stats b { font-weight: 700; font-size: 1.15rem; }
+.stats span { color: var(--dim); font-size: .85rem; margin-left: .6em; }
+section > p.fn { font-size: .8rem; line-height: 1.7; color: var(--dim); margin: .9rem 0 0; max-width: none; }
+p.fn::before { content: "※ "; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 640px) { .stats div { grid-template-columns: 1fr; gap: 0; } }

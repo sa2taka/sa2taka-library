@@ -21,10 +21,15 @@
 
   /* 冒頭 */
   const fun = D.books.filter((b) => b.group === 'fun').length;
-  $('#intro').innerHTML = `
-    <p>持っている本を数えました。紙が <b>${D.stats.paper}</b>、Kindle が <b>${D.stats.kindle}</b> で、合わせて <b>${D.stats.titles}</b> タイトルです。うち ${fun} は漫画と小説です。</p>
-    <p>図書館の分類(日本十進分類法)と、もう少し細かい分野の両方で冊数を出しています。ソフトウェア設計と組織の本が多く、数学、会計、経済の本はほとんどありませんでした。</p>
-    <p>読んだ本ではなく、持っている本の一覧です。積んでいるものも入っています。本棚の写真と Kindle の画面から、書名の読み取りと分類を Claude にやらせました。</p>`;
+  const ndcHas = D.ndcDiv.filter((d) => d.books.length).length;
+  const ccsHas = D.ccs.filter((c) => c.books.length).length;
+  $('#stats').innerHTML = [
+    ['件数', `${D.stats.titles}`, `紙 ${D.stats.paper} / Kindle ${D.stats.kindle}`],
+    ['日本十進分類法', `${ndcHas} / ${D.ndcDiv.length} 区分`, ''],
+    ['ACM の分類', `${ccsHas} / ${D.ccs.length} 区分`, '技術書のみ'],
+    ['細かい分野', `${D.fields.filter((f) => f.books.length).length} / ${D.fields.length} 分野`, ''],
+  ].map(([k, v, s]) => `<div><dt>${k}</dt><dd><b>${v}</b>${s ? ` <span>${s}</span>` : ''}</dd></div>`).join('');
+  $('#top-fn').textContent = `持っている本の数で、読んだ数ではありません。${fun} 件は漫画と小説。分数は「本がある区分の数 / その分類の区分の総数」。本棚の写真と Kindle の画面から、書名の読み取りと分類を Claude にやらせました。`;
 
   /* ツールチップ */
   const tip = $('#tip');
@@ -105,7 +110,7 @@
   /* NDC */
   const ndcLevel = (n) => (n === 0 ? 0 : n < 3 ? 1 : n < 10 ? 2 : n < 30 ? 3 : 4);
   const withNdc = D.books.filter((b) => b.ndc), fromNdl = withNdc.filter((b) => b.ndcSrc === 'ndl').length;
-  $('#ndc-src').textContent = `${fromNdl} 件は国立国会図書館の書誌に付いている分類記号をそのまま使っています。同人誌など国会図書館で見つからなかった ${withNdc.length - fromNdl} 件は Claude が付けたもので、本の詳細に「推定」と出ます。100 区分のうち本があるのは ${D.ndcDiv.filter((d) => d.books.length).length} 区分です。`;
+  $('#ndc-fn').textContent = `日本の図書館で使われている分類(NDC)の 100 区分。${fromNdl} 件は国立国会図書館の書誌の分類記号そのまま、見つからなかった ${withNdc.length - fromNdl} 件は Claude が付けたもの(本の詳細に「推定」と出ます)。点線の枠は 0 冊。押すとその区分の本が出ます。`;
   $('#ndc-map').innerHTML = D.ndcMain.map((m, i) => {
     const ds = D.ndcDiv.filter((d) => d.code[0] === String(i));
     return `<div class="realm"><div class="realm-name">${i} ${esc(m)}<small>${ds.reduce((a, d) => a + d.books.length, 0)} 冊</small></div>
@@ -153,17 +158,16 @@
   /* ない分野 (NDC) */
   const divOf = (code) => D.ndcDiv.find((d) => d.code === code.slice(0, 2));
   const nBlank = D.ndcDiv.filter((d) => !d.books.length), nFaint = D.ndcDiv.filter((d) => d.books.length && d.books.length < 3);
-  $('#none-lede').textContent = `日本十進分類法の 100 区分のうち、0 冊の区分が ${nBlank.length}、1〜2 冊の区分が ${nFaint.length} あります。`;
+  $('#none-fn').textContent = `日本十進分類法の 100 区分のうち、0 冊が ${nBlank.length} 区分、1〜2 冊が ${nFaint.length} 区分。区分名を押すと本が出ます。`;
   const nbtn = (d) => `<button type="button" data-open="1" data-nd="${d.code}">${d.code} ${esc(d.name)}</button>`;
   $('#gaps tbody').innerHTML = D.ndcMain.map((m, i) => {
     const z = nBlank.filter((d) => d.code[0] === String(i)), o = nFaint.filter((d) => d.code[0] === String(i));
     return `<tr><td>${i} ${esc(m)}</td><td>${z.map(nbtn).join('')}</td><td>${o.map(nbtn).join('')}</td></tr>`;
   }).join('');
   document.querySelectorAll('[data-nd]').forEach((el) => el.addEventListener('click', () => {
-    const d = divOf(el.dataset.nd), rs = D.recs.filter((r) => r.ndc.slice(0, 2) === d.code);
+    const d = divOf(el.dataset.nd);
     openPanel(`<div class="k">日本十進分類法 ${d.code}0 番台</div><h3>${esc(d.name)}</h3>
-      ${d.books.length ? `<p>${d.books.length} 冊。</p><ul class="plist">${d.books.map((x) => bookItem(x, book[x].ndc)).join('')}</ul>` : '<p>0 冊です。</p>'}
-      ${rs.length ? `<h4>次に読む候補</h4>${rs.map((x) => `<p><b>${esc(x.title)}</b><br><span class="k">${esc(x.authors)} / ${esc(x.publisher)}</span></p>`).join('')}` : ''}`);
+      ${d.books.length ? `<p>${d.books.length} 冊。</p><ul class="plist">${d.books.map((x) => bookItem(x, book[x].ndc)).join('')}</ul>` : '<p>0 冊です。</p>'}`);
   }));
   document.querySelectorAll('[data-f]').forEach((el) => el.addEventListener('click', () => showField(el.dataset.f)));
 
@@ -227,15 +231,7 @@
       .on('click', (e, d) => showConcept(d));
   })();
 
-  /* 次に読む候補 (NDC) */
-  $('#next-lede').textContent = `日本十進分類法で 0 冊だった区分から、Claude に ${D.recs.length} 冊選ばせました。まだ読んでいません。分類記号は国立国会図書館の書誌で確かめています。0 冊の区分すべてに候補を出してはいません。`;
-  $('#recs').innerHTML = D.ndcMain.map((m, i) => {
-    const rs = D.recs.filter((r) => r.ndc[0] === String(i));
-    return rs.length ? `<div class="rec-group"><h3>${i} ${esc(m)}</h3>${rs.map((r) => `
-      <div class="rec"><b>${esc(r.title)}</b> <span class="by">${esc(r.authors)} / ${esc(r.publisher)}</span>
-      <p>${esc(r.why)}</p><div class="f">NDC ${esc(r.ndc)} / ${divOf(r.ndc).code} ${esc(divOf(r.ndc).name)}(いま ${divOf(r.ndc).books.length} 冊)</div></div>`).join('')}</div>` : '';
-  }).join('');
-
+  /* AI に貼る用 */
   $('#copy-prompt').addEventListener('click', async () => {
     const L = ['私が持っている本を日本十進分類法(NDC)の 100 区分で数えた結果です。次に読む本を 5 冊、理由つきで挙げてください。すでに持っている本は除いてください。', '', '## 本がある区分'];
     D.ndcDiv.filter((d) => d.books.length).sort((a, b) => b.books.length - a.books.length).forEach((d) => L.push(`- ${d.code} ${d.name}: ${d.books.length}冊`));
