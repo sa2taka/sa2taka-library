@@ -1,0 +1,116 @@
+{
+ "source": "ACM Computing Classification System 2012 (top level)",
+ "categories": [
+  {
+   "en": "General and reference",
+   "ja": "総記・参考"
+  },
+  {
+   "en": "Hardware",
+   "ja": "ハードウェア"
+  },
+  {
+   "en": "Computer systems organization",
+   "ja": "コンピュータシステムの構成"
+  },
+  {
+   "en": "Networks",
+   "ja": "ネットワーク"
+  },
+  {
+   "en": "Software and its engineering",
+   "ja": "ソフトウェアとその工学"
+  },
+  {
+   "en": "Theory of computation",
+   "ja": "計算理論"
+  },
+  {
+   "en": "Mathematics of computing",
+   "ja": "計算の数学"
+  },
+  {
+   "en": "Information systems",
+   "ja": "情報システム"
+  },
+  {
+   "en": "Security and privacy",
+   "ja": "セキュリティとプライバシー"
+  },
+  {
+   "en": "Human-centered computing",
+   "ja": "人間中心のコンピューティング"
+  },
+  {
+   "en": "Computing methodologies",
+   "ja": "計算の方法論"
+  },
+  {
+   "en": "Applied computing",
+   "ja": "応用"
+  },
+  {
+   "en": "Social and professional topics",
+   "ja": "社会と職業"
+  }
+ ],
+ "map": {
+  "se.arch": 4,
+  "se.design": 4,
+  "se.ddd": 4,
+  "se.codeq": 4,
+  "se.testing": 4,
+  "se.api": 4,
+  "se.process": 4,
+  "se.req": 4,
+  "se.collab": 4,
+  "pl.lang": 4,
+  "pl.fp": 4,
+  "pl.types": 4,
+  "pl.compiler": 4,
+  "pl.concurrency": 4,
+  "pl.lowlevel": 4,
+  "cs.os": 4,
+  "cs.formal": 4,
+  "ops.cicd": 4,
+  "ops.perf": 4,
+  "se.craft": 12,
+  "cs.algo": 5,
+  "cs.theory": 5,
+  "cs.hw": 1,
+  "cs.signal": 1,
+  "cs.net": 3,
+  "cs.dist": 2,
+  "ops.cloud": 2,
+  "ops.container": 2,
+  "ops.obs": 2,
+  "ops.sre": 2,
+  "cs.dbint": 7,
+  "data.sql": 7,
+  "data.modeling": 7,
+  "data.dataeng": 7,
+  "data.search": 7,
+  "data.analytics": 7,
+  "fe.webstd": 7,
+  "fe.fefw": 7,
+  "sec.websec": 8,
+  "sec.crypto": 8,
+  "sec.netsec": 8,
+  "sec.infrasec": 8,
+  "sec.offsec": 8,
+  "sec.blockchain": 8,
+  "sec.secmgmt": 8,
+  "ai.ml": 10,
+  "ai.dl": 10,
+  "ai.llm": 10,
+  "ai.mlops": 10,
+  "ai.nlpcv": 10,
+  "cs.graphics": 10,
+  "ai.stats": 6,
+  "fe.ui": 9,
+  "fe.ux": 9,
+  "fe.visual": 9,
+  "fe.a11y": 9,
+  "fe.mobile": 9
+ }
+}

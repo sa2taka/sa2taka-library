@@ -165,3 +165,7 @@ details table { margin-top: .5rem; }
   td.bar { width: 30%; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.tiles.ndc { grid-template-columns: repeat(5, 1fr); }
+.tiles.ndc .tile { min-height: 3.2rem; }
+@media (max-width: 640px) { .tiles.ndc { grid-template-columns: repeat(2, 1fr); } }

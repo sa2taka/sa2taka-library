@@ -65,8 +65,16 @@ for b in lib:
         read=b.get('read_badge'),volumes=b.get('volumes_owned'),fields=b['fields'],depth=b['depth'],primary=prim,
         group=GROUP[prim.split('.')[0]],concepts=b.get('concepts',[]),excluded=b.get('excluded',False),
         loc=b['locations'][0],crop=os.path.exists(f"site/review/{b['id']}.jpg")))
+# 一般的な分類: 日本十進分類法 (NDC) と ACM CCS 2012
+ndc=json.load(open('graph/ndc.json')) if os.path.exists('graph/ndc.json') else {}
+nn=json.load(open('graph/ndc_names.json')); ccs=json.load(open('graph/acm_ccs.json'))
+for b in books:
+    n=ndc.get(b['id']); b['ndc']=n['code'] if n else None; b['ndcSrc']=n['src'] if n else None
+    c=ccs['map'].get(b['primary']); b['ccs']=c
+ndc_div=[dict(code=k,name=v,books=sorted(b['id'] for b in books if b['ndc'] and b['ndc'][:2]==k)) for k,v in sorted(nn['div'].items())]
+ccs_cat=[dict(i=i,en=c['en'],ja=c['ja'],books=sorted(b['id'] for b in books if b['ccs']==i and not b['excluded'])) for i,c in enumerate(ccs['categories'])]
 recs=json.load(open('graph/recommendations.json')) if os.path.exists('graph/recommendations.json') else []
-data=dict(books=books,fields=out_f,realms=realms,concepts=concepts,links=links,recs=recs,
+data=dict(ndcMain=nn['main'],ndcDiv=ndc_div,ccs=ccs_cat,books=books,fields=out_f,realms=realms,concepts=concepts,links=links,recs=recs,
           stats=dict(titles=len(books),paper=sum(b['format']=='paper' for b in books),kindle=sum(b['format']=='kindle' for b in books)))
 os.makedirs('site',exist_ok=True)
 json.dump(data,open('site/data.json','w'),ensure_ascii=False,separators=(',',':'))

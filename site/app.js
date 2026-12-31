@@ -23,7 +23,7 @@
   const fun = D.books.filter((b) => b.group === 'fun').length;
   $('#intro').innerHTML = `
     <p>持っている本を数えました。紙が <b>${D.stats.paper}</b>、Kindle が <b>${D.stats.kindle}</b> で、合わせて <b>${D.stats.titles}</b> タイトルです。うち ${fun} は漫画と小説です。</p>
-    <p>本ごとに扱っている分野を付けて、分野別に冊数を出しています。ソフトウェア設計と組織の本が多く、数学、会計、経済の本はほとんどありませんでした。</p>
+    <p>図書館の分類(日本十進分類法)と、もう少し細かい分野の両方で冊数を出しています。ソフトウェア設計と組織の本が多く、数学、会計、経済の本はほとんどありませんでした。</p>
     <p>読んだ本ではなく、持っている本の一覧です。積んでいるものも入っています。本棚の写真と Kindle の画面から、書名の読み取りと分類を Claude にやらせました。</p>`;
 
   /* ツールチップ */
@@ -67,6 +67,8 @@
       ['形式', (b.format === 'kindle' ? 'Kindle' : '紙') + (b.copies > 1 ? `(${b.copies} 冊ある)` : '') + (b.volumes ? `、${b.volumes} 巻まで` : '')],
       b.read ? ['Kindle', b.read] : null,
       ['難しさ', DEPTHS[b.depth]],
+      b.ndc ? ['NDC', b.ndc + (b.ndcSrc === 'ndl' ? '(国会図書館)' : '(推定)')] : null,
+      b.ccs != null ? ['ACM CCS', D.ccs[b.ccs].en] : null,
     ].filter(Boolean);
     openPanel(`
       <div class="k">${esc(b.category)}</div>
@@ -101,6 +103,34 @@
       <ul class="plist">${c.books.map((b) => bookItem(b)).join('')}</ul>
     `);
   }
+
+  /* NDC */
+  const ndcLevel = (n) => (n === 0 ? 0 : n < 3 ? 1 : n < 10 ? 2 : n < 30 ? 3 : 4);
+  const withNdc = D.books.filter((b) => b.ndc), fromNdl = withNdc.filter((b) => b.ndcSrc === 'ndl').length;
+  $('#ndc-src').textContent = `${fromNdl} 件は国立国会図書館の書誌に付いている分類記号をそのまま使っています。同人誌など国会図書館で見つからなかった ${withNdc.length - fromNdl} 件は Claude が付けたもので、本の詳細に「推定」と出ます。100 区分のうち本があるのは ${D.ndcDiv.filter((d) => d.books.length).length} 区分です。`;
+  $('#ndc-map').innerHTML = D.ndcMain.map((m, i) => {
+    const ds = D.ndcDiv.filter((d) => d.code[0] === String(i));
+    return `<div class="realm"><div class="realm-name">${i} ${esc(m)}<small>${ds.reduce((a, d) => a + d.books.length, 0)} 冊</small></div>
+    <div class="tiles ndc">${ds.map((d) => `<button type="button" class="tile l${ndcLevel(d.books.length)}" data-open="1" data-ndc="${d.code}"><span>${d.code} ${esc(d.name)}</span><span class="n">${d.books.length}</span></button>`).join('')}</div></div>`;
+  }).join('');
+  function showList(k, title, ids, sub) {
+    openPanel(`<div class="k">${esc(k)}</div><h3>${esc(title)}</h3>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}
+      ${ids.length ? `<p>${ids.length} 冊。</p><ul class="plist">${ids.map((b) => bookItem(b, book[b].ndc || '')).join('')}</ul>` : '<p>0 冊です。</p>'}`);
+  }
+  document.querySelectorAll('[data-ndc]').forEach((el) => {
+    const d = D.ndcDiv.find((x) => x.code === el.dataset.ndc);
+    el.addEventListener('click', () => showList('日本十進分類法 ' + d.code + '0 番台', d.name, d.books));
+  });
+
+  /* ACM CCS */
+  const cmax = Math.max(...D.ccs.map((c) => c.books.length));
+  $('#ccs-table tbody').innerHTML = D.ccs.map((c) => `
+    <tr><td><button type="button" data-open="1" data-ccs="${c.i}">${esc(c.ja)}</button><br><span class="dim">${esc(c.en)}</span></td><td class="r">${c.books.length}</td>
+    <td class="bar"><i style="width:${(c.books.length / cmax * 100).toFixed(1)}%${c.books.length ? '' : ';background:none'}"></i></td></tr>`).join('');
+  document.querySelectorAll('[data-ccs]').forEach((el) => {
+    const c = D.ccs[+el.dataset.ccs];
+    el.addEventListener('click', () => showList('ACM CCS 2012', c.ja, c.books, c.en));
+  });
 
   /* 分野ごとの冊数 */
   $('#map').innerHTML = D.realms.map((r) => `
@@ -260,7 +290,9 @@
   $('#notes-list').innerHTML = [
     '本 1 冊につき分野を 1〜4 個付けています。その分野が主題なら重く、少し触れるだけなら軽く数えています。専門書は入門書より重くしています。',
     '色の濃さは冊数そのものではなく、この重みの合計で決めています。実務書 1 冊で一番薄い色、3 冊くらいで中間、6 冊を超えると一番濃い色になります。',
-    '110 の分野は Claude が作った分け方です。技術の分野が細かく、それ以外は粗いです。',
+    '日本十進分類法は新訂 10 版の区分名で、分類記号は国立国会図書館サーチの書誌から取りました。9 版の記号しかない本はそれを使っています。',
+    'ACM の分類は ACM Computing Classification System 2012 の最上位 13 区分です。本ごとではなく、細かい分野ごとに対応を決めています。',
+    '110 の細かい分野は Claude が作った分け方です。技術の分野が細かく、それ以外は粗いです。',
     '紙の本は読んだかどうかの記録がないので、読了は区別していません。',
     `中身がわからない ${D.books.filter((b) => b.excluded).length} 件は冊数に入れていません。`,
     '著者、出版社、発行年は検索で確認しましたが、間違いが残っているかもしれません。',
