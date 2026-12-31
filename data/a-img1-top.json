@@ -1,0 +1,1051 @@
+[
+  {
+    "title": "堅牢なスマートコントラクト開発のためのブロックチェーン[技術]入門",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "田篭照博"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2017,
+    "isbn13": "9784774193533",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 1
+    },
+    "category": "ネットワーク・セキュリティ",
+    "topics": [
+      "ブロックチェーン",
+      "スマートコントラクト",
+      "暗号技術",
+      "分散システム",
+      "アプリケーションセキュリティ",
+      "暗号資産",
+      "P2Pネットワーク"
+    ],
+    "key_concepts": [
+      "Ethereum",
+      "Solidity",
+      "Bitcoin",
+      "コンセンサスアルゴリズム",
+      "トランザクション",
+      "リエントランシー攻撃",
+      "脆弱性パターン",
+      "Gas",
+      "ハッシュ関数と電子署名"
+    ],
+    "summary": "ブロックチェーンの技術仕様を暗号・P2P・合意形成といった要素技術から解きほぐし、Bitcoinネットワークの仕組み、Ethereum上でのスマートコントラクト開発(Solidity)へと進む技術書。最大の特色はセキュリティの専門家が書いている点で、リエントランシーなど実際に起きた攻撃手法を再現コードで示し、堅牢なコントラクトを書くための対策を体系的に解説する。仕組みを概念で終わらせずコードレベルで理解したいエンジニア、ブロックチェーンを使ったシステムの設計・監査に関わる人に向く。Solidityのバージョンは刊行当時のものだが、脆弱性の考え方は今も通用する。",
+    "level": "中級",
+    "related_fields": [
+      "金融工学・FinTech",
+      "暗号理論",
+      "分散コンピューティング"
+    ],
+    "confidence": "high",
+    "note": "背表紙で書名と著者『田篭照博 著』を確認。著者名表記は『田篭』(ヒントの『田籠』は異体字)。ISBNは紙版のもの(検索結果では電子版978-4-7741-9395-3のページのみ直接確認、紙版ISBNは既知情報による)。",
+    "sources": [
+      "https://www.nri.com/jp/knowledge/book/20171027.html",
+      "https://gihyo.jp/dp/ebook/2017/978-4-7741-9395-3"
+    ]
+  },
+  {
+    "title": "達人が教えるWebパフォーマンスチューニング",
+    "subtitle": "ISUCONから学ぶ高速化の実践",
+    "original_title": null,
+    "authors": [
+      "藤原俊一郎",
+      "馬場俊彰",
+      "中西建登",
+      "長野雅広",
+      "金子達哉",
+      "草野翔"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2022,
+    "isbn13": "9784297128463",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 2
+    },
+    "category": "インフラ・運用・SRE",
+    "topics": [
+      "Webパフォーマンス",
+      "負荷試験",
+      "モニタリング",
+      "データベースチューニング",
+      "キャッシュ",
+      "リバースプロキシ",
+      "OSチューニング",
+      "ボトルネック分析"
+    ],
+    "key_concepts": [
+      "ISUCON",
+      "k6による負荷試験",
+      "スロークエリログ",
+      "インデックス",
+      "N+1問題",
+      "nginx",
+      "alp / pt-query-digest",
+      "Linuxカーネルパラメータ",
+      "CDN・キャッシュ戦略"
+    ],
+    "summary": "Webサービスを速くするための考え方と手順を、チューニングコンテストISUCONの知見を軸にまとめた実践書。『推測するな、計測せよ』を一貫した原則とし、モニタリング、ログ解析、負荷試験でボトルネックを特定してから、データベース(インデックス、N+1)、リバースプロキシ、キャッシュ、OS設定へと順に手を入れていく流れを学べる。個別技の寄せ集めではなく、計測→仮説→改善のサイクルを身につけさせる構成が強み。ISUCON参加者はもちろん、本番サービスの性能問題に向き合うバックエンド/インフラエンジニアに有用。",
+    "level": "中級",
+    "related_fields": [
+      "データベース工学",
+      "オペレーティングシステム",
+      "サイト信頼性エンジニアリング"
+    ],
+    "confidence": "high",
+    "note": "背表紙で書名・『ISUCONから学ぶ高速化の実践』・著者6名を確認。黒い背表紙は2022年の初版と判断(2026年に改訂新版 978-4-297-16013-5 が出ているが、写真に『改訂新版』表記は見えない)。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784297128463",
+      "https://gihyo.jp/book/pickup/2022/0035",
+      "https://gihyo.jp/book/2026/978-4-297-16013-5"
+    ]
+  },
+  {
+    "title": "PDFインフラストラクチャ解説",
+    "subtitle": "電子の紙PDFとその周辺技術を語り尽す",
+    "original_title": null,
+    "authors": [
+      "小林徳滋"
+    ],
+    "translators": [],
+    "publisher": "アンテナハウスCAS電子出版",
+    "published_year": 2017,
+    "isbn13": "9784900552463",
+    "edition": "第1.1版",
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 3
+    },
+    "category": "コンピュータ科学基礎",
+    "topics": [
+      "PDF",
+      "文書フォーマット",
+      "電子文書",
+      "デジタル署名",
+      "フォント・文字コード",
+      "電子出版",
+      "長期保存",
+      "アクセシビリティ"
+    ],
+    "key_concepts": [
+      "ISO 32000",
+      "PDF/A",
+      "PDF/X",
+      "PDF/UA",
+      "タグ付きPDF",
+      "フォント埋め込み",
+      "暗号化とセキュリティ",
+      "電子署名とタイムスタンプ",
+      "XMPメタデータ"
+    ],
+    "summary": "『電子の紙』として社会インフラ化したPDFについて、歴史、ファイル構造、フォントと文字、カラー、セキュリティ(暗号化・電子署名)、長期保存用のPDF/Aや印刷用PDF/X、アクセシビリティのためのタグ付きPDFなど、仕様と周辺技術を横断的に解説する本。PDF製品ベンダーであるアンテナハウスの知見をもとに、仕様書だけでは掴みにくい各規格の位置づけや実務上の使い分けが整理されている。PDFを生成・加工・検証するソフトウェアを作る開発者や、文書管理・電子出版に携わる人が全体像を掴むのに適する。",
+    "level": "中級",
+    "related_fields": [
+      "電子出版",
+      "情報管理・アーカイブ",
+      "印刷・DTP"
+    ],
+    "confidence": "medium",
+    "note": "背表紙で書名・副題・『小林■滋 著』を確認(ヒントの著者不明→小林徳滋)。本の特定は確実だが版は写真から判別不能。NDLで確認できた第1.1版(2017年3月, 265p)の書誌を記載。第1版(2016年頃)の可能性あり。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I028097239"
+    ]
+  },
+  {
+    "title": "実践Next.js",
+    "subtitle": "App Routerで進化するWebアプリ開発",
+    "original_title": null,
+    "authors": [
+      "吉井健文"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2024,
+    "isbn13": "9784297140618",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 4
+    },
+    "category": "フロントエンド・UI",
+    "topics": [
+      "Next.js",
+      "React",
+      "フロントエンド開発",
+      "サーバーサイドレンダリング",
+      "Webアプリケーション設計",
+      "キャッシュ",
+      "認証"
+    ],
+    "key_concepts": [
+      "App Router",
+      "React Server Components",
+      "Server Actions",
+      "Route Handler",
+      "データ取得とキャッシュ",
+      "Suspenseとストリーミング",
+      "Parallel/Intercepting Routes",
+      "Prisma"
+    ],
+    "summary": "Next.js 13以降の新しいルーティング基盤App Routerを前提に、実用的なWebアプリの作り方を解説する書籍(エンジニア選書)。Server ComponentとClient Componentの使い分け、データ取得とキャッシュの挙動、Server Actionsによるデータ更新、認証、DB連携、パフォーマンス最適化までを、写真共有アプリのサンプルを育てながら学ぶ。Pages Routerとの設計思想の違いを理解し、サーバー中心のReactアーキテクチャに頭を切り替えるのが主眼。Reactの基礎を持ち、App Routerを実務で採用したい開発者向け。",
+    "level": "中級",
+    "related_fields": [
+      "Webバックエンド",
+      "UX設計",
+      "Webパフォーマンス"
+    ],
+    "confidence": "high",
+    "note": "背表紙で『実践 Next.js App Routerで進化するWebアプリ開発 吉井健文 著』技術評論社ロゴを確認。",
+    "sources": [
+      "https://gihyo.jp/book/2024/978-4-297-14061-8",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033361204"
+    ]
+  },
+  {
+    "title": "実践で学ぶコード改善の極意",
+    "subtitle": "5行ルールで強く美しくリファクタリングする",
+    "original_title": "Five Lines of Code: How and when to refactor",
+    "authors": [
+      "Christian Clausen"
+    ],
+    "translators": [
+      "松田晃一"
+    ],
+    "publisher": "マイナビ出版",
+    "published_year": 2025,
+    "isbn13": "9784839987718",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 5
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "リファクタリング",
+      "コード品質",
+      "オブジェクト指向設計",
+      "保守性",
+      "TypeScript",
+      "ソフトウェア設計",
+      "技術的負債"
+    ],
+    "key_concepts": [
+      "5行ルール",
+      "if文をelseで始めない",
+      "switchを使わない",
+      "型コードのクラス置換",
+      "ストラテジーパターンの導入",
+      "コンパイラを味方にする",
+      "コード削除",
+      "不変条件の局所化"
+    ],
+    "summary": "『メソッドは5行以内』を筆頭とする具体的で機械的に適用できるルール群を通じて、リファクタリングの判断と手順を体得させる本。前半は2DパズルゲームのTypeScriptコードを題材に、ルール違反を見つけ→決まったリファクタリングパターンで直す、を繰り返して設計が改善していく様子を示す。後半はコンパイラの活用、コードを消す勇気、過度な抽象化の回避など実務への応用を論じる。『コードの臭い』という感覚的判断をルールに置き換えているため、経験の浅い開発者でも安全に構造改善へ踏み出せる。初〜中級プログラマ向け。",
+    "level": "中級",
+    "related_fields": [
+      "ソフトウェア保守",
+      "プログラミング教育",
+      "デザインパターン"
+    ],
+    "confidence": "high",
+    "note": "背表紙で『実践で学ぶ コード改善の極意 5行ルールで強く美しくリファクタリングする Christian Clausen[著] 松田晃一[訳]』マイナビロゴを確認。Compass Booksシリーズ。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784839987718",
+      "https://honto.jp/isbn/9784839987718/"
+    ]
+  },
+  {
+    "title": "リファクタリング",
+    "subtitle": "既存のコードを安全に改善する",
+    "original_title": "Refactoring: Improving the Design of Existing Code, 2nd Edition",
+    "authors": [
+      "Martin Fowler"
+    ],
+    "translators": [
+      "児玉公信",
+      "友野晶夫",
+      "平澤章",
+      "梅澤真史"
+    ],
+    "publisher": "オーム社",
+    "published_year": 2019,
+    "isbn13": "9784274224546",
+    "edition": "第2版",
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 6
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "リファクタリング",
+      "コード品質",
+      "ソフトウェア設計",
+      "自動テスト",
+      "保守性",
+      "JavaScript",
+      "技術的負債"
+    ],
+    "key_concepts": [
+      "コードの不吉な臭い",
+      "リファクタリングカタログ",
+      "関数の抽出",
+      "振る舞いを保つ小さなステップ",
+      "テストによる安全網",
+      "カプセル化",
+      "条件記述の単純化",
+      "ポリモーフィズムによる条件記述の置き換え"
+    ],
+    "summary": "外部から見た振る舞いを変えずに内部構造を改善する『リファクタリング』を定義し、普及させた古典の第2版。冒頭の具体例で小さなステップを積み重ねる進め方を見せ、いつ・なぜリファクタリングするのか、『不吉な臭い』の見つけ方、テストの役割を論じたうえで、60余りの手法を動機・手順・例つきのカタログとして収録する。第2版ではサンプルがJavaからJavaScriptに変わり、関数型的な手法も加わった。通読よりも手元に置いて引く本であり、日常的にコードを改善するすべての開発者の共通語彙になる。",
+    "level": "中級",
+    "related_fields": [
+      "ソフトウェア保守",
+      "テスト駆動開発",
+      "デザインパターン"
+    ],
+    "confidence": "medium",
+    "note": "【推定】『コード改善の極意』と『テスト自動化実践ガイド』の間に半分隠れた、えんじ色(暗赤)で背の高い本。上部に灰色の写真風の帯、白い帯(オビ)に『いつ…/リファ…/改善…/改善…/実践…』、右上角に筆記体(Fowlerの署名風)が見える。書名・著者・出版社は直接読めていない。色・判型(B5変で周囲より高い)・『リファ/改善』の文字からオーム社『リファクタリング 第2版』と推定したが未確定。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784274224546",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I030085339"
+    ]
+  },
+  {
+    "title": "テスト自動化実践ガイド",
+    "subtitle": "継続的にWebアプリケーションを改善するための知識と技法",
+    "original_title": null,
+    "authors": [
+      "末村拓也"
+    ],
+    "translators": [],
+    "publisher": "翔泳社",
+    "published_year": 2024,
+    "isbn13": "9784798172354",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 7
+    },
+    "category": "テスト・品質",
+    "topics": [
+      "テスト自動化",
+      "E2Eテスト",
+      "ソフトウェアテスト",
+      "品質保証",
+      "継続的インテグレーション",
+      "Webアプリケーション",
+      "テスト戦略"
+    ],
+    "key_concepts": [
+      "Playwright",
+      "テストピラミッド",
+      "ユーザーストーリーに基づくテスト",
+      "Flaky Test対策",
+      "テストコードの可読性",
+      "CIへの組み込み",
+      "テスト容易性",
+      "トラブルシューティング"
+    ],
+    "summary": "Webアプリケーションの自動テスト、とくにE2Eテストを『書いて終わり』にせず、製品と開発プロセスを継続的に改善する仕組みとして運用するための実践書。第1部でテストの目的や見つけたいバグ、E2Eテストの位置づけを整理し、第2部でサンプルアプリに最小限のテストを導入してCIに載せ、業務プロセスやユーザーストーリーをカバーするよう育てていく。第3部は不安定なテストへの対処や保守性向上の技法を扱う。ツールの使い方より『何をなぜ自動化するか』の判断を重視しており、開発者とQAの双方に向く。",
+    "level": "中級",
+    "related_fields": [
+      "品質保証(QA)",
+      "DevOps",
+      "アジャイル開発"
+    ],
+    "confidence": "high",
+    "note": "背表紙で書名・副題・『末村拓也 著』・翔泳社(SE)ロゴを確認。ISBNは既知情報による(検索結果では書誌のみ確認)。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033602439",
+      "https://codezine.jp/news/detail/19688"
+    ]
+  },
+  {
+    "title": "マイクロフロントエンド",
+    "subtitle": "マイクロサービスアーキテクチャの概念をフロントエンドに拡張し、信頼性、自律性の高いシステムを構築する",
+    "original_title": "Building Micro-Frontends",
+    "authors": [
+      "Luca Mezzalira"
+    ],
+    "translators": [
+      "嶋田健志"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2022,
+    "isbn13": "9784814400027",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 8
+    },
+    "category": "フロントエンド・UI",
+    "topics": [
+      "マイクロフロントエンド",
+      "フロントエンドアーキテクチャ",
+      "マイクロサービス",
+      "分散システム",
+      "チームトポロジー",
+      "デプロイ戦略",
+      "モジュール分割"
+    ],
+    "key_concepts": [
+      "意思決定フレームワーク",
+      "水平分割と垂直分割",
+      "Module Federation",
+      "クライアント/エッジ/サーバーサイドコンポジション",
+      "ルーティング",
+      "マイクロフロントエンド間通信",
+      "BFF",
+      "独立デプロイ"
+    ],
+    "summary": "マイクロサービスの考え方(独立デプロイ、チームの自律、ドメイン境界)をフロントエンドに適用するアーキテクチャの体系書。定義・合成・ルーティング・通信という4つの判断軸からなる意思決定フレームワークを提示し、水平/垂直分割、クライアント・エッジ・サーバーサイドでの合成方式を比較する。Module Federationなどの実装手段、自動化とデプロイ、バックエンド連携、既存モノリスからの移行と組織面の課題まで扱う。流行りの手法として勧めるのではなく、どんな組織規模と課題で採用すべきかのトレードオフを示す。大規模フロントエンドの設計者向け。",
+    "level": "上級",
+    "related_fields": [
+      "組織設計",
+      "分散システム",
+      "DevOps"
+    ],
+    "confidence": "high",
+    "note": "背表紙で『マイクロフロントエンド』副題、『Luca Mezzalira 著』、O'REILLYロゴを確認。2022年の嶋田健志訳(初版)。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784814400027/"
+    ]
+  },
+  {
+    "title": "ソフトウェアアーキテクチャ・ハードパーツ",
+    "subtitle": "分散アーキテクチャのためのトレードオフ分析",
+    "original_title": "Software Architecture: The Hard Parts",
+    "authors": [
+      "Neal Ford",
+      "Mark Richards",
+      "Pramod Sadalage",
+      "Zhamak Dehghani"
+    ],
+    "translators": [
+      "島田浩二"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2022,
+    "isbn13": "9784814400065",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 9
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ソフトウェアアーキテクチャ",
+      "マイクロサービス",
+      "分散システム",
+      "トレードオフ分析",
+      "データアーキテクチャ",
+      "分散トランザクション",
+      "モジュール分割"
+    ],
+    "key_concepts": [
+      "アーキテクチャ量子",
+      "静的結合と動的結合",
+      "サービス粒度の分解要因と統合要因",
+      "データ所有権",
+      "分散サーガパターン",
+      "コントラクト",
+      "オーケストレーションとコレオグラフィ",
+      "アーキテクチャ決定記録(ADR)"
+    ],
+    "summary": "分散アーキテクチャにおける『正解のない難問』に、トレードオフ分析という方法で向き合う本。架空企業がモノリスをサービスへ分解していく物語を軸に、サービスをどこまで細かく分けるか、データベースをどう分割し所有させるか、分散トランザクションやワークフローをどう設計するか、コードをどう再利用するかを論じる。結合を静的/動的に分けて捉える『アーキテクチャ量子』の概念や、通信・一貫性・協調の組合せで整理したサーガパターンが中心的道具。答えではなく判断の進め方を教える、アーキテクト向けの上級書。",
+    "level": "上級",
+    "related_fields": [
+      "データ工学",
+      "分散コンピューティング",
+      "組織設計"
+    ],
+    "confidence": "high",
+    "note": "背表紙で書名・副題、著者4名(Neal Ford, Mark Richards, Pramod Sadalage, Zhamak Dehghani)、O'REILLYロゴを確認。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784814400065/"
+    ]
+  },
+  {
+    "title": "大規模データ管理",
+    "subtitle": "エンタープライズアーキテクチャのベストプラクティス",
+    "original_title": "Data Management at Scale",
+    "authors": [
+      "Piethein Strengholt"
+    ],
+    "translators": [
+      "村上列"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2022,
+    "isbn13": "9784814400089",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 10
+    },
+    "category": "データベース・データ基盤",
+    "topics": [
+      "データアーキテクチャ",
+      "データマネジメント",
+      "データガバナンス",
+      "データ統合",
+      "メタデータ管理",
+      "エンタープライズアーキテクチャ",
+      "データメッシュ"
+    ],
+    "key_concepts": [
+      "Scaled Architecture",
+      "ゴールデンソースとドメインデータストア",
+      "読み取り専用データストア(RDS)",
+      "APIアーキテクチャ",
+      "ストリーミングアーキテクチャ",
+      "データセキュリティ",
+      "マスターデータ管理",
+      "データカタログ"
+    ],
+    "summary": "大企業でデータが組織横断的に散在・重複する問題に対し、中央集権的なデータウェアハウスやデータレイクに頼らず、ドメインごとに責任を分散しつつ全社で統制を効かせるアーキテクチャを提案する本。データ提供の形を読み取り専用データストア・API・ストリーミングの3パターンに整理し、ガバナンス、セキュリティ、メタデータ、マスターデータ管理をその上に重ねていく。著者が大手銀行で実践した設計に基づき、データメッシュ的な考え方を具体的な設計指針に落とし込んでいる。データアーキテクトやデータ基盤の責任者向け。",
+    "level": "上級",
+    "related_fields": [
+      "エンタープライズアーキテクチャ",
+      "データガバナンス",
+      "情報システム管理"
+    ],
+    "confidence": "high",
+    "note": "背表紙の副題『エンタープライズアーキテクチャのベストプラクティス』から第1版(2022年11月)と判断。第2版(2024年, 978-4-8144-0071-3)は副題が異なる。『Piethein Strengholt 著 村上列 訳』O'REILLYロゴを確認。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784814400089/",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032499781"
+    ]
+  },
+  {
+    "title": "新Linux/UNIX入門",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "林晴比古"
+    ],
+    "translators": [],
+    "publisher": "ソフトバンククリエイティブ",
+    "published_year": 2012,
+    "isbn13": "9784797369847",
+    "edition": "第3版",
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 11
+    },
+    "category": "インフラ・運用・SRE",
+    "topics": [
+      "Linux",
+      "UNIX",
+      "オペレーティングシステム",
+      "シェル",
+      "コマンドライン",
+      "ファイルシステム",
+      "テキスト処理",
+      "システム管理"
+    ],
+    "key_concepts": [
+      "ファイルとディレクトリ",
+      "リンクとiノード",
+      "パーミッション",
+      "リダイレクトとパイプ",
+      "正規表現",
+      "シェルスクリプト",
+      "プロセス管理",
+      "vi/Emacs",
+      "Ubuntu / Fedora"
+    ],
+    "summary": "Linux/UNIXを操作手順の暗記ではなく仕組みから体系的に学ぶための定番入門書(林晴比古実用マスターシリーズ)。ログインと基本コマンドに始まり、ファイルとディレクトリ、リンクとiノード、アクセス制御、テキスト処理と正規表現、シェルの機能とスクリプト、プロセス、エディタ、ネットワークやシステム管理の初歩までを順に解説する。第3版ではUbuntuとFedoraを例に内容が更新された。なぜそのコマンドがそう動くのかという原理を重視するため、ディストリビューションが変わっても通用する基礎が身につく。初学者向け。",
+    "level": "入門",
+    "related_fields": [
+      "オペレーティングシステム",
+      "サーバー運用",
+      "プログラミング基礎"
+    ],
+    "confidence": "high",
+    "note": "背表紙で『林晴比古実用マスターシリーズ 新Linux/UNIX入門 第3版 林晴比古』SoftBank Creativeロゴを確認。",
+    "sources": [
+      "https://ci.nii.ac.jp/ncid/BB0963257X"
+    ]
+  },
+  {
+    "title": "パーフェクトPython",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "Pythonサポーターズ"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2013,
+    "isbn13": "9784774155395",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 12
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "Python",
+      "プログラミング言語",
+      "オブジェクト指向プログラミング",
+      "標準ライブラリ",
+      "Web開発",
+      "テスト",
+      "データ処理"
+    ],
+    "key_concepts": [
+      "Python 3.3",
+      "データ型と制御構文",
+      "クラスとモジュール",
+      "イテレータとジェネレータ",
+      "デコレータ",
+      "標準ライブラリ",
+      "WSGI",
+      "unittest",
+      "C拡張"
+    ],
+    "summary": "Python 3系(刊行時は3.3)の言語仕様から実践的な応用までを一冊で網羅するPERFECT SERIESの第5巻。基本文法、データ構造、関数、クラス、例外、モジュールといった言語の中核を丁寧に押さえたうえで、標準ライブラリの使い方、テスト、Webアプリケーション、データベース、ネットワーク、C拡張など幅広い実用領域を扱う。日本のPythonコミュニティの実務家たちが執筆しており、リファレンス的に引ける厚さと網羅性が特徴。バージョンは古いが言語の基礎部分は今も有効。他言語経験者がPythonを体系的に身につけたいときに向く。",
+    "level": "中級",
+    "related_fields": [
+      "Web開発",
+      "データ分析",
+      "ソフトウェアテスト"
+    ],
+    "confidence": "high",
+    "note": "背表紙で『PERFECT SERIES 05 パーフェクトPython Pythonサポーターズ 著』技術評論社ロゴを確認。『改訂2版』表記は無く、著者表記も初版(2013年)と一致。",
+    "sources": [
+      "https://gihyo.jp/book/2013/978-4-7741-5539-5",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I024273594"
+    ]
+  },
+  {
+    "title": "プロフェッショナルSSL/TLS",
+    "subtitle": null,
+    "original_title": "Bulletproof SSL and TLS",
+    "authors": [
+      "Ivan Ristić"
+    ],
+    "translators": [
+      "齋藤孝道"
+    ],
+    "publisher": "ラムダノート",
+    "published_year": 2017,
+    "isbn13": "9784908686009",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 13
+    },
+    "category": "ネットワーク・セキュリティ",
+    "topics": [
+      "TLS",
+      "暗号技術",
+      "公開鍵基盤",
+      "Webセキュリティ",
+      "ネットワークプロトコル",
+      "サーバー運用",
+      "脆弱性"
+    ],
+    "key_concepts": [
+      "ハンドシェイクプロトコル",
+      "暗号スイート",
+      "X.509証明書と認証局",
+      "証明書失効",
+      "BEAST/CRIME/POODLE/Heartbleed",
+      "Forward Secrecy",
+      "HSTS・HPKP",
+      "OpenSSL",
+      "サーバー設定のベストプラクティス"
+    ],
+    "summary": "SSL/TLSとPKIを、プロトコルの仕組み・過去の攻撃・安全な運用の三面から徹底的に解説する専門書。暗号の基礎とハンドシェイクの詳細、証明書と認証局の仕組みを押さえたうえで、認証局への侵害事件、実装のバグ、BEASTやHeartbleedなどプロトコルへの攻撃を歴史的経緯とともに分析する。後半はOpenSSLの使い方、Apache・nginx等での設定、HSTSなどのWeb側の防御、性能チューニングまで実務に直結する内容。SSL Labsの創設者による著作で、TLSを設定・診断する立場のインフラ/セキュリティエンジニア必携。",
+    "level": "上級",
+    "related_fields": [
+      "暗号理論",
+      "Webインフラ運用",
+      "情報セキュリティ管理"
+    ],
+    "confidence": "high",
+    "note": "背表紙上部の『Bulletproof SSL and TLS / Ivan Ristić 著』、中央『プロフェッショナルSSL/TLS』、『齋藤孝道 監訳』、ラムダノートのロゴを確認。改題第2版『プロフェッショナルTLS&PKI』(2023)ではなく初版(2017年3月)。ISBNは既知情報による。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I028603548",
+      "https://www.feistyduck.com/books/bulletproof-ssl-and-tls"
+    ]
+  },
+  {
+    "title": "イラストでわかるDockerとKubernetes",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "徳永航平"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2020,
+    "isbn13": "9784297118372",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 14
+    },
+    "category": "インフラ・運用・SRE",
+    "topics": [
+      "コンテナ技術",
+      "Docker",
+      "Kubernetes",
+      "コンテナオーケストレーション",
+      "コンテナランタイム",
+      "クラウドネイティブ",
+      "Linuxカーネル"
+    ],
+    "key_concepts": [
+      "コンテナイメージとレイヤ構造",
+      "Pod / Deployment / Service",
+      "高レベル/低レベルランタイム",
+      "containerd",
+      "runc",
+      "OCI仕様",
+      "CRI",
+      "namespaceとcgroup"
+    ],
+    "summary": "DockerとKubernetesが内部で何をしているのかを、豊富な図解で150ページ弱に凝縮した解説書(Software Design plus)。Dockerの基本操作とイメージのレイヤ構造、KubernetesのPodやService等の基本概念と動作原理を説明したのち、本書の核であるコンテナランタイムの層構造(containerd等の高レベルランタイムとrunc等の低レベルランタイム)、OCIやCRIといった標準仕様へ踏み込む。コマンドの使い方より『コンテナとは結局何か』という仕組みの理解に重きがあり、使い始めた人が一段深く理解するのに最適。",
+    "level": "入門",
+    "related_fields": [
+      "クラウドコンピューティング",
+      "オペレーティングシステム",
+      "DevOps"
+    ],
+    "confidence": "medium",
+    "note": "オレンジ色の背表紙に『DockerとKubernetes』『徳永航平』技術評論社ロゴを確認(ヒントの『Docker/Kubernetes…』→本書)。背の最上部の小さい文字は不鮮明で、2020年初版か[改訂新版](2024年, 978-4-297-14055-7)かを判別できない。『改訂新版』の文字が読み取れないため初版の書誌を記載。",
+    "sources": [
+      "https://gihyo.jp/book/2020/978-4-297-11837-2",
+      "https://gihyo.jp/book/2024/978-4-297-14055-7"
+    ]
+  },
+  {
+    "title": "ゼロトラストネットワーク",
+    "subtitle": "境界防御の限界を超えるためのセキュアなシステム設計",
+    "original_title": "Zero Trust Networks: Building Secure Systems in Untrusted Networks",
+    "authors": [
+      "Evan Gilman",
+      "Doug Barth"
+    ],
+    "translators": [
+      "鈴木研吾"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2019,
+    "isbn13": "9784873118888",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 15
+    },
+    "category": "ネットワーク・セキュリティ",
+    "topics": [
+      "ゼロトラスト",
+      "ネットワークセキュリティ",
+      "認証・認可",
+      "アクセス制御",
+      "公開鍵基盤",
+      "セキュリティアーキテクチャ",
+      "デバイス管理"
+    ],
+    "key_concepts": [
+      "境界防御モデルの限界",
+      "コントロールプレーンとデータプレーン",
+      "トラストスコア",
+      "デバイスの信頼",
+      "ユーザーの信頼",
+      "アプリケーションの信頼",
+      "相互TLS",
+      "BeyondCorp"
+    ],
+    "summary": "『社内ネットワークは安全』という境界防御の前提を捨て、すべてのアクセスを認証・認可・暗号化するゼロトラストモデルの原則と設計を解説する本。ネットワークは常に敵対的と仮定し、デバイス、ユーザー、アプリケーション、トラフィックそれぞれについて信頼をどう確立し、動的なポリシーとトラストスコアで判断するかを順に論じる。GoogleのBeyondCorpなどのケーススタディも収録。製品ガイドではなく概念と設計原理の書であり、セキュリティアーキテクトやネットワーク/インフラ設計者がゼロトラストの本質を掴むのに適する。",
+    "level": "中級",
+    "related_fields": [
+      "情報セキュリティ管理",
+      "ID管理(IAM)",
+      "ネットワーク設計"
+    ],
+    "confidence": "high",
+    "note": "背表紙で書名・副題、『Evan Gilman, Doug Barth 著 鈴木研吾 監訳』、O'REILLYロゴを確認。著者が2名のみなので初版(2019年)。第2版(2025年)は著者4名。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I030012167",
+      "https://www.oreilly.com/library/view/-/9784873118888/",
+      "https://dev.classmethod.jp/articles/bookreview_zerotrust_network"
+    ]
+  },
+  {
+    "title": "Atomic Design",
+    "subtitle": "堅牢で使いやすいUIを効率良く設計する",
+    "original_title": null,
+    "authors": [
+      "五藤佑典"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2018,
+    "isbn13": "9784774197050",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 16
+    },
+    "category": "フロントエンド・UI",
+    "topics": [
+      "UI設計",
+      "コンポーネント設計",
+      "デザインシステム",
+      "React",
+      "フロントエンド開発",
+      "UIテスト",
+      "デザイナーとエンジニアの協業"
+    ],
+    "key_concepts": [
+      "Atoms/Molecules/Organisms/Templates/Pages",
+      "コンポーネント駆動開発",
+      "Storybook",
+      "Presentational/Containerコンポーネント",
+      "スタイルガイド",
+      "ビジュアルリグレッションテスト",
+      "関心の分離"
+    ],
+    "summary": "UIを原子・分子・有機体・テンプレート・ページの5階層の部品に分けて組み立てるAtomic Designを、実際のコンポーネントベース開発に適用する方法を解説した本。Brad Frostの原案を紹介するだけでなく、各階層の責務をどう定義するか、ReactとStorybookでどう実装・カタログ化するか、コンポーネントをどうテストするか、デザイナーとエンジニアがどう協業するかまで踏み込む。UIの品質と開発速度を両立するための設計指針として読める。コンポーネント設計に迷うフロントエンドエンジニアやUIデザイナー向け。",
+    "level": "中級",
+    "related_fields": [
+      "UIデザイン",
+      "デザインシステム",
+      "ソフトウェア設計"
+    ],
+    "confidence": "high",
+    "note": "背表紙で『Atomic Design』『堅牢で使いやすいUIを効率良く設計する』『五藤佑典』技術評論社ロゴを確認。ISBNは既知情報による。",
+    "sources": [
+      "https://gihyo.jp/book/pickup/2018/0029",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I028936688"
+    ]
+  },
+  {
+    "title": "フロントエンド開発のためのテスト入門",
+    "subtitle": "今からでも知っておきたい自動テスト戦略の必須知識",
+    "original_title": null,
+    "authors": [
+      "吉井健文"
+    ],
+    "translators": [],
+    "publisher": "翔泳社",
+    "published_year": 2023,
+    "isbn13": "9784798178189",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 17
+    },
+    "category": "テスト・品質",
+    "topics": [
+      "フロントエンドテスト",
+      "テスト自動化",
+      "単体テスト",
+      "UIコンポーネントテスト",
+      "E2Eテスト",
+      "ビジュアルリグレッションテスト",
+      "アクセシビリティ"
+    ],
+    "key_concepts": [
+      "Jest",
+      "Testing Library",
+      "モックとスタブ",
+      "Storybook",
+      "Playwright",
+      "reg-suit",
+      "テスティングトロフィー",
+      "カバレッジ",
+      "Next.js"
+    ],
+    "summary": "フロントエンド特有の自動テストを、戦略から具体的な書き方まで一通り学べる入門書。テストの種類と範囲の考え方(何をどの層で検証するか)を整理したうえで、Jestによる単体テストとモック、Testing LibraryによるUIコンポーネントテスト、Storybookを使ったテスト、ビジュアルリグレッションテスト、PlaywrightによるE2Eテストへと進む。題材はNext.jsアプリで、アクセシビリティを手がかりに壊れにくいテストを書く姿勢が一貫している。テストを書いたことはあるが全体像が曖昧なフロントエンド開発者に向く。",
+    "level": "入門",
+    "related_fields": [
+      "品質保証(QA)",
+      "Webアクセシビリティ",
+      "継続的インテグレーション"
+    ],
+    "confidence": "high",
+    "note": "背表紙(書名・副題・『吉井健文 著』・SEロゴ)と、その右に斜めに見える水色の表紙(『フロントエンド…テスト』の文字)は同一の本の背と表紙。別の本ではない。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784798178189",
+      "https://codezine.jp/article/detail/17607"
+    ]
+  },
+  {
+    "title": "高専学生のためのディジタル信号処理",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "酒井幸市"
+    ],
+    "translators": [],
+    "publisher": "コロナ社",
+    "published_year": 1996,
+    "isbn13": "9784339006582",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 18
+    },
+    "category": "数学・自然科学",
+    "topics": [
+      "ディジタル信号処理",
+      "フーリエ解析",
+      "ディジタルフィルタ",
+      "標本化と量子化",
+      "電気電子工学",
+      "数値計算"
+    ],
+    "key_concepts": [
+      "量子化",
+      "標本化定理",
+      "エイリアシング",
+      "移動平均",
+      "フーリエスペクトル",
+      "離散フーリエ変換",
+      "ディジタルフィルタ",
+      "パソコン実践"
+    ],
+    "summary": "高等専門学校の学生を対象に、ディジタル信号処理の基礎を平易に説いた教科書。量子化・標本化・エイリアシングといったディジタル信号の基本から入り、移動平均など身近な処理例で感覚を掴ませたうえで、フーリエスペクトルとフィルタという二大テーマに絞って解説する。各所に『パソコン実践』欄を設け、実際に計算して確かめながら理解を深める構成。数学的厳密さより直観と手を動かすことを優先しており、信号処理を初めて学ぶ電気・電子・情報系の学生が最初に読む一冊として適する。",
+    "level": "入門",
+    "related_fields": [
+      "電気電子工学",
+      "制御工学",
+      "音響・画像処理"
+    ],
+    "confidence": "high",
+    "note": "右端の塊。背表紙で『高専学生のためのディジタル信号処理 工学博士 酒井幸市 著』を確認。ヒントの『裏表紙が見える白い本(不明)』は別の本ではなく、この本の裏表紙(バーコード付き・白)が左側に大きく見えているもの。バーコードの数字は解像度不足で判読不能。",
+    "sources": [
+      "https://www.coronasha.co.jp/np/isbn/9784339006582/"
+    ]
+  },
+  {
+    "title": "入門Verilog HDL記述",
+    "subtitle": "ハードウェア記述言語の速習&実践",
+    "original_title": null,
+    "authors": [
+      "小林優"
+    ],
+    "translators": [],
+    "publisher": "CQ出版",
+    "published_year": 2004,
+    "isbn13": "9784789833981",
+    "edition": "改訂版",
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 19
+    },
+    "category": "コンピュータ科学基礎",
+    "topics": [
+      "ハードウェア記述言語",
+      "ディジタル回路設計",
+      "論理合成",
+      "FPGA",
+      "Verilog HDL",
+      "シミュレーション",
+      "組み込みハードウェア"
+    ],
+    "key_concepts": [
+      "モジュール記述",
+      "always文とassign文",
+      "組み合わせ回路と順序回路",
+      "ステートマシン",
+      "テストベンチ",
+      "論理合成を意識した記述",
+      "Verilog-2001",
+      "RTL設計"
+    ],
+    "summary": "ハードウェア記述言語Verilog HDLを短期間で習得し、実際に回路設計へ使えるようになることを目指した定番入門書(Design Wave Basicシリーズ)の改訂版。文法の網羅ではなく、論理合成可能な回路記述(RTL)に必要な書き方に的を絞り、組み合わせ回路、順序回路、ステートマシンといった基本回路の記述例、シミュレーション用テストベンチの書き方を豊富なサンプルで解説する。改訂でVerilog-2001の記法にも対応。ディジタル回路の基礎知識を持ち、FPGAやLSI設計を始める学生・技術者に向く。",
+    "level": "入門",
+    "related_fields": [
+      "電子工学",
+      "コンピュータアーキテクチャ",
+      "組み込みシステム"
+    ],
+    "confidence": "high",
+    "note": "右端の塊。背表紙で『Design Wave Basic(赤い帯にBの文字)改訂 入門Verilog HDL記述 小林優 著 CQ出版社』を確認。ディジタル信号処理の本の背後に見える、上部に緑帯のある裏表紙はこの本のものと判断。",
+    "sources": [
+      "https://cir.nii.ac.jp/crid/1130000797838840832?lang=en"
+    ]
+  },
+  {
+    "title": "世界でいちばん簡単なVisual Basicのe本",
+    "subtitle": "Visual Basicの基本と考え方がわかる本",
+    "original_title": null,
+    "authors": [
+      "金城俊哉"
+    ],
+    "translators": [],
+    "publisher": "秀和システム",
+    "published_year": null,
+    "isbn13": null,
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "top",
+      "position": 20
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "Visual Basic",
+      "プログラミング入門",
+      "Windowsアプリケーション開発",
+      "オブジェクト指向プログラミング",
+      "GUIプログラミング",
+      "統合開発環境"
+    ],
+    "key_concepts": [
+      "Visual Studio Community",
+      "フォームとコントロール",
+      "イベント駆動",
+      "変数とデータ型",
+      "制御構文",
+      "プロシージャ",
+      "クラスとオブジェクト",
+      "練習問題"
+    ],
+    "summary": "プログラミング未経験者に向けて、Visual Basicの基本と考え方を図解中心でやさしく説く入門書(秀和システムの『e本』シリーズ)。無料の開発環境Visual Studio Communityの導入から始め、フォームにコントロールを置いて動かす体験を通じてイベント駆動の考え方を掴ませ、変数、条件分岐、繰り返し、プロシージャといった文法、さらにクラスとオブジェクト指向の初歩までを扱う。章末の練習問題で理解を確認できる。網羅性より『最初の一冊として挫折しないこと』を優先した構成で、プログラミング自体が初めての学生や独学者向け。",
+    "level": "入門",
+    "related_fields": [
+      "プログラミング教育",
+      "デスクトップアプリ開発",
+      "業務システム開発"
+    ],
+    "confidence": "medium",
+    "note": "右端(棚の金具に一部隠れる)。背表紙で『…簡単な Visual Basic の e本』『VBの基本と考え方がわか(る)…!』、青い出版社ロゴ(秀和システム)を確認し、シリーズと書名は特定(ヒントの『Visual Basic系らしき本(不明)』→本書)。ただし版が判別できない: VisualBasic.NET版、[最新版]各版、[最新第4版](Visual Studio 2017対応)などがあり、発行年・ISBNは未確定のためnull。著者は金城俊哉(全版共通)。",
+    "sources": [
+      "https://www.goodreads.com/book/show/69973070-visualbasic-e-4-visualbasic",
+      "https://www.goodreads.com/work/quotes/102862791"
+    ]
+  }
+]

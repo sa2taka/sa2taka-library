@@ -1,0 +1,988 @@
+[
+  {
+    "title": "ベタープログラマ",
+    "subtitle": "優れたプログラマになるための38の考え方とテクニック",
+    "original_title": "Becoming a Better Programmer: A Handbook for People Who Care About Code",
+    "authors": [
+      "Pete Goodliffe"
+    ],
+    "translators": [
+      "柴田芳樹"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2017,
+    "isbn13": "9784873118208",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 1
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "ソフトウェア開発",
+      "コード品質",
+      "プログラマの心構え",
+      "継続的学習",
+      "チーム開発",
+      "キャリア形成",
+      "コミュニケーション"
+    ],
+    "key_concepts": [
+      "コードを気にかける",
+      "少ないコードで書く",
+      "コードベースの改善",
+      "デバッグの姿勢",
+      "学び続ける習慣",
+      "人と働く技術",
+      "完了の定義",
+      "バージョン管理の作法"
+    ],
+    "summary": "『Code Craft』の著者による、プログラマとして一段上を目指すための38章のエッセイ集。特定の言語や技術ではなく、コードを丁寧に扱う姿勢、不要なコードを削る判断、バグとの向き合い方、テストや設計に対する考え方といった日々の実践と、学び続ける習慣、停滞の避け方、チーム内でのコミュニケーションや倫理など個人の在り方の両面を扱う。各章は短く独立しており、章末の問いで自分の仕事を振り返れる。経験数年の開発者が習慣と態度を見直すのに向く。",
+    "level": "入門",
+    "related_fields": [
+      "ソフトウェア工学",
+      "キャリア開発",
+      "職業倫理"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『ベタープログラマ 優れたプログラマになるための38の考え方とテクニック』『Pete Goodliffe 著 柴田芳樹 訳』、O'REILLYロゴ(紫の帯)。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873118208/",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I028688249"
+    ]
+  },
+  {
+    "title": "メタプログラミングRuby",
+    "subtitle": null,
+    "original_title": "Metaprogramming Ruby 2: Program Like the Ruby Pros",
+    "authors": [
+      "Paolo Perrotta"
+    ],
+    "translators": [
+      "角征典"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2015,
+    "isbn13": "9784873117430",
+    "edition": "第2版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 2
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "Ruby",
+      "メタプログラミング",
+      "オブジェクト指向",
+      "動的言語",
+      "DSL設計",
+      "Ruby on Rails",
+      "言語処理系の内部モデル"
+    ],
+    "key_concepts": [
+      "オブジェクトモデル",
+      "オープンクラス",
+      "動的メソッド",
+      "method_missing(ゴーストメソッド)",
+      "ブロックとスコープゲート",
+      "特異クラス",
+      "コードを書くコード",
+      "魔術(イディオム)集",
+      "ActiveRecordの内部設計"
+    ],
+    "summary": "Rubyの「コードを書くコード」であるメタプログラミングを、ペアプログラミング風の物語仕立てで学ぶ定番書の第2版。クラスやモジュール、メソッド探索といったオブジェクトモデルの理解から始め、動的メソッド、method_missing、ブロックとスコープ、特異クラス、evalなどの技法を「魔術」として名前付きで整理する。後半ではRailsのActiveRecord等を題材に、実際のフレームワークがこれらをどう使い、どこで抑制しているかを読み解く。Rubyの基礎を終え、言語の仕組みを深く理解したい中級者向け。",
+    "level": "中級",
+    "related_fields": [
+      "プログラミング言語論",
+      "フレームワーク設計"
+    ],
+    "confidence": "high",
+    "note": "黒い背表紙に『第2版 メタプログラミングRuby』『Paolo Perrotta 著 角征典 訳』、O'REILLYロゴ。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I026768406"
+    ]
+  },
+  {
+    "title": "プログラミングTypeScript",
+    "subtitle": "スケールするJavaScriptアプリケーション開発",
+    "original_title": "Programming TypeScript: Making Your JavaScript Applications Scale",
+    "authors": [
+      "Boris Cherny"
+    ],
+    "translators": [
+      "今村謙士(監訳)",
+      "原隆文"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2020,
+    "isbn13": "9784873119045",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 3
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "TypeScript",
+      "JavaScript",
+      "型システム",
+      "静的型付け",
+      "非同期プログラミング",
+      "フロントエンド開発",
+      "Node.js"
+    ],
+    "key_concepts": [
+      "型推論",
+      "ジェネリクスと多相性",
+      "共変・反変(変性)",
+      "条件型・マップ型",
+      "完全性(網羅性)チェック",
+      "型安全なエラー処理",
+      "非同期処理の型付け",
+      "JavaScriptからの段階的移行",
+      "型宣言ファイル"
+    ],
+    "summary": "TypeScriptを、型システムの考え方から実務での運用まで体系的に解説する一冊。コンパイラの仕組みと基本の型から始め、関数・クラス・インターフェース、ジェネリクス、変性や条件型などの高度な型、例外に頼らないエラー処理、Promiseやイベントの型安全な扱いへと進む。後半ではReact/Angularやバックエンドでの利用、モジュール、既存JavaScriptプロジェクトの段階的移行、ビルドと公開まで扱う。JavaScript経験者が型で設計する感覚を身につけ、大規模アプリを安全に育てるための本。",
+    "level": "中級",
+    "related_fields": [
+      "型理論",
+      "Webアプリケーション開発"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『プログラミングTypeScript スケールするJavaScriptアプリケーション開発』『Boris Cherny 著』、O'REILLY(ティール色の帯)。監訳・訳者名は不鮮明だが書誌と矛盾なし。",
+    "sources": [
+      "https://www.oreilly.com/library/view/typescript-javascript/9784873119045/",
+      "https://www.oreilly.com/library/view/puroguramingutypescript-sukerusurujavascriptapurikesiyonkai-fa/9784873119045/colophon.xhtml"
+    ]
+  },
+  {
+    "title": "データ指向アプリケーションデザイン",
+    "subtitle": "信頼性、拡張性、保守性の高い分散システム設計の原理",
+    "original_title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+    "authors": [
+      "Martin Kleppmann"
+    ],
+    "translators": [
+      "斉藤太郎(監訳)",
+      "玉川竜司"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2019,
+    "isbn13": "9784873118703",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 4
+    },
+    "category": "データベース・データ基盤",
+    "topics": [
+      "分散システム",
+      "データベース",
+      "データエンジニアリング",
+      "トランザクション",
+      "レプリケーション",
+      "ストリーム処理",
+      "バッチ処理",
+      "システム設計"
+    ],
+    "key_concepts": [
+      "信頼性・スケーラビリティ・メンテナンス性",
+      "ストレージエンジン(LSMツリー/Bツリー)",
+      "エンコーディングとスキーマ進化",
+      "レプリケーションとパーティショニング",
+      "分離レベル",
+      "線形化可能性と合意",
+      "イベントログと導出データ",
+      "バッチとストリームの統合"
+    ],
+    "summary": "通称DDIA。データを中心に据えたシステムを支える原理を、個別製品ではなく仕組みとトレードオフから解き明かす名著。第1部でデータモデル、ストレージエンジン、エンコーディングを、第2部でレプリケーション、パーティショニング、トランザクション、分散システム特有の障害、一貫性と合意を、第3部でバッチ処理・ストリーム処理と導出データによるシステム統合を論じる。なぜその技術がそう振る舞うのかを理解し、データ基盤の選定と設計を根拠をもって行いたいバックエンド・データエンジニアやアーキテクト向け。",
+    "level": "上級",
+    "related_fields": [
+      "分散コンピューティング",
+      "データベース理論",
+      "ソフトウェアアーキテクチャ"
+    ],
+    "confidence": "high",
+    "note": "赤い背表紙にイノシシの絵。『データ指向アプリケーションデザイン 信頼性、拡張性、保守性の高い分散システム設計の原理』『Martin Kleppmann 著』、O'REILLY。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873118703/",
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784873118703"
+    ]
+  },
+  {
+    "title": "Reactハンズオンラーニング",
+    "subtitle": "Webアプリケーション開発のベストプラクティス",
+    "original_title": "Learning React, 2nd Edition: Modern Patterns for Developing React Apps",
+    "authors": [
+      "Alex Banks",
+      "Eve Porcello"
+    ],
+    "translators": [
+      "宮崎空"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2021,
+    "isbn13": "9784873119380",
+    "edition": "第2版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 5
+    },
+    "category": "フロントエンド・UI",
+    "topics": [
+      "React",
+      "JavaScript",
+      "フロントエンド開発",
+      "関数型プログラミング",
+      "コンポーネント設計",
+      "状態管理",
+      "Webアプリケーション開発"
+    ],
+    "key_concepts": [
+      "関数コンポーネント",
+      "React Hooks",
+      "JSX",
+      "コンテキスト",
+      "副作用とuseEffect",
+      "データ取得とSuspense",
+      "React Router",
+      "サーバーサイドレンダリング",
+      "コンポーネントのテスト"
+    ],
+    "summary": "Reactを、動くコンポーネントを作りながら学ぶ入門書の第2版。Hooksと関数コンポーネントを前提に全面改訂されている。モダンJavaScriptの構文と関数型プログラミングの考え方を押さえた上で、JSX、状態管理(useState/useReducer/コンテキスト)、副作用、データ取得、Suspense、テスト、ルーティング、サーバーサイドレンダリングまでを段階的に扱う。なぜReactがそういう設計なのかを関数型の発想から説明する点が特徴。JavaScript経験者でReactを基礎から現代的な作法で学びたい人向け。",
+    "level": "入門",
+    "related_fields": [
+      "Webフロントエンド",
+      "関数型プログラミング"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『第2版 Reactハンズオンラーニング Webアプリケーション開発のベストプラクティス』『Alex Banks, (Eve) Porcello 著 宮崎空 訳』、O'REILLY。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873119380/"
+    ]
+  },
+  {
+    "title": "エリック・エヴァンスのドメイン駆動設計",
+    "subtitle": "ソフトウェアの核心にある複雑さに立ち向かう",
+    "original_title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+    "authors": [
+      "Eric Evans"
+    ],
+    "translators": [
+      "今関剛(監訳)",
+      "和智右桂",
+      "牧野祐子"
+    ],
+    "publisher": "翔泳社",
+    "published_year": 2011,
+    "isbn13": "9784798121963",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 6
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ドメイン駆動設計",
+      "ドメインモデリング",
+      "オブジェクト指向設計",
+      "ソフトウェアアーキテクチャ",
+      "設計パターン",
+      "要求分析",
+      "リファクタリング"
+    ],
+    "key_concepts": [
+      "ユビキタス言語",
+      "モデル駆動設計",
+      "エンティティと値オブジェクト",
+      "集約・リポジトリ・ファクトリ",
+      "境界づけられたコンテキスト",
+      "コンテキストマップ",
+      "腐敗防止層",
+      "コアドメインと蒸留",
+      "しなやかな設計"
+    ],
+    "summary": "ドメイン駆動設計(DDD)の原典。ソフトウェアの本質的な難しさは技術ではなく業務領域の複雑さにあるとし、ドメインエキスパートと開発者が共有する「ユビキタス言語」とモデルをコードに直結させる設計手法を説く。エンティティ、値オブジェクト、集約、リポジトリなどの戦術的パターン、深いモデルへ至るリファクタリング、境界づけられたコンテキストやコンテキストマップ、蒸留といった大規模システム向けの戦略的設計までを扱う。抽象度が高く読み応えがあるが、複雑な業務システムの設計に携わる中上級者の必読書。",
+    "level": "上級",
+    "related_fields": [
+      "業務分析",
+      "オブジェクト指向",
+      "システムアーキテクチャ"
+    ],
+    "confidence": "high",
+    "note": "青と白の背表紙。『ソフトウェア開発の実践 エリック・エヴァンスのドメイン駆動設計 ソフトウェアの核心にある複雑さに立ち向かう』、下部に英題 Domain-Driven Design、翔泳社SEロゴ。訳者名は背表紙では不鮮明で、既知の書誌(今関剛 監訳、和智右桂・牧野祐子 訳)による。",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784798121963"
+    ]
+  },
+  {
+    "title": "単体テストの考え方/使い方",
+    "subtitle": "プロジェクトの持続可能な成長を実現するための戦略について",
+    "original_title": "Unit Testing Principles, Practices, and Patterns",
+    "authors": [
+      "Vladimir Khorikov"
+    ],
+    "translators": [
+      "須田智之"
+    ],
+    "publisher": "マイナビ出版",
+    "published_year": 2022,
+    "isbn13": "9784839981723",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 7
+    },
+    "category": "テスト・品質",
+    "topics": [
+      "単体テスト",
+      "ソフトウェアテスト",
+      "テスト設計",
+      "リファクタリング",
+      "テスト自動化",
+      "ソフトウェア設計",
+      "統合テスト"
+    ],
+    "key_concepts": [
+      "良い単体テストの4本の柱",
+      "リファクタリングへの耐性",
+      "退行に対する保護",
+      "古典学派とロンドン学派",
+      "モックとスタブ",
+      "出力値ベース・状態ベース・コミュニケーションベース",
+      "質素なオブジェクト",
+      "テストのアンチパターン",
+      "関数型アーキテクチャ"
+    ],
+    "summary": "「テストを書くこと」ではなく「価値のあるテストを書くこと」を主題にした単体テストの理論書。テストの目的をプロジェクトの持続的成長に置き、退行に対する保護・リファクタリングへの耐性・迅速なフィードバック・保守のしやすさという4本の柱でテストの価値を評価する枠組みを示す。古典学派とロンドン学派の違い、モックを使うべき境界、出力値ベースのテストと関数型アーキテクチャ、統合テストの方針、アンチパターンまで論じる。テストは書いているが壊れやすさや費用対効果に悩む中級以上の開発者向け。",
+    "level": "中級",
+    "related_fields": [
+      "ソフトウェア品質保証",
+      "ソフトウェア設計"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『単体テストの考え方/使い方 Unit Testing Principles, Practices, and Patterns』『Vladimir Khorikov[著] 須田智之[訳]』、MANNINGとマイナビのロゴ。右隣に見える赤い四角(『U…』『Pr…』)と『質の…ソ…も…』の文字は、斜めに立った本書自身の表紙(赤枠の英題)と帯であり、別の本ではないと判断。ISBNはISBN-10(4839981728)からの換算で、出版社ページでの直接確認はできていない。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032551674",
+      "https://books.rakuten.co.jp/rk/b499bb80d9b43ab7bcb5d51ccd67edaa/"
+    ]
+  },
+  {
+    "title": "エンジニアリングマネージャーのしごと",
+    "subtitle": "チームが必要とするマネージャーになる方法",
+    "original_title": "Become an Effective Software Engineering Manager: How to Be the Leader Your Development Team Needs",
+    "authors": [
+      "James Stanier"
+    ],
+    "translators": [
+      "吉羽龍太郎",
+      "永瀬美穂",
+      "原田騎郎",
+      "竹葉美沙"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2022,
+    "isbn13": "9784873119946",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 8
+    },
+    "category": "エンジニアリング組織・マネジメント",
+    "topics": [
+      "エンジニアリングマネジメント",
+      "ピープルマネジメント",
+      "1on1",
+      "採用",
+      "人材育成",
+      "組織設計",
+      "リーダーシップ",
+      "キャリア開発"
+    ],
+    "key_concepts": [
+      "マネージャーのアウトプット",
+      "1on1ミーティング",
+      "権限委譲",
+      "フィードバックとコーチング",
+      "パフォーマンス評価",
+      "採用プロセス",
+      "キャリアラダー",
+      "情報共有とコミュニケーション",
+      "スタートアップでの変化対応"
+    ],
+    "summary": "技術者からエンジニアリングマネージャーになった人が最初に手にすべき実践ガイド。マネージャーの成果は自分とチームと影響を与えた組織のアウトプットの総和であるという考えを軸に、時間と情報の整理、1on1、権限委譲、フィードバック、評価、採用、退職対応といった日々の業務を具体的な手順で示す。さらにキャリアラダー、社内政治、プロジェクト運営、多様性、スタートアップ特有の変化への備えまで扱う。新任マネージャーやテックリード、将来マネジメントを検討するエンジニア向け。",
+    "level": "入門",
+    "related_fields": [
+      "組織行動論",
+      "人事・採用",
+      "リーダーシップ論"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『エンジニアリングマネージャーのしごと チームが必要とするマネージャーになる方法』『James Stanier 著 吉羽龍太郎 永瀬美穂 原田騎郎 竹葉美沙 訳』(一部は手前の本の表紙に隠れる)、青帯にO'REILLY。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873119946/"
+    ]
+  },
+  {
+    "title": "プログラマー脳",
+    "subtitle": "優れたプログラマーになるための認知科学に基づくアプローチ",
+    "original_title": "The Programmer's Brain: What every programmer needs to know about cognition",
+    "authors": [
+      "Felienne Hermans"
+    ],
+    "translators": [
+      "水野貴明",
+      "水野いずみ"
+    ],
+    "publisher": "秀和システム",
+    "published_year": 2023,
+    "isbn13": "9784798068534",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 9
+    },
+    "category": "心理学・認知科学",
+    "topics": [
+      "認知科学",
+      "コードリーディング",
+      "プログラミング教育",
+      "記憶",
+      "学習科学",
+      "可読性",
+      "オンボーディング"
+    ],
+    "key_concepts": [
+      "短期記憶・長期記憶・ワーキングメモリ",
+      "認知負荷",
+      "チャンク化",
+      "メンタルモデル",
+      "誤認識(ミスコンセプション)",
+      "変数の役割",
+      "命名と認知",
+      "割り込みと作業再開",
+      "新人のオンボーディング"
+    ],
+    "summary": "プログラミング中に脳の中で何が起きているかを認知科学の研究から説明し、コードの読み書きと学習を効率化する方法を示す本。コードを読むときの混乱を短期記憶・長期記憶・ワーキングメモリの不足に分けて捉え、チャンク化やフラッシュカード、依存関係の図示、状態表といった対処法を紹介する。さらに問題解決とメンタルモデル、誤認識、命名、コードの臭いと認知負荷、割り込み、新メンバーの受け入れまで扱う。経験則ではなく根拠に基づいて読解力や学習法を改善したい開発者や教育担当者向け。",
+    "level": "中級",
+    "related_fields": [
+      "認知心理学",
+      "教育工学",
+      "ソフトウェア工学"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『プログラマー脳 ~優れたプログラマーになるための認知科学に基づくアプローチ』、緑の帯に『プログラマーが知っておくべき「認知科学」のこと。』、秀和システムのロゴ。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784798068534",
+      "https://www.maruzenjunkudo.co.jp/products/9784798068534"
+    ]
+  },
+  {
+    "title": "Jestではじめるテスト入門",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "伊藤貴之",
+      "椎葉光行"
+    ],
+    "translators": [
+      "和田卓人(監修)"
+    ],
+    "publisher": "PEAKS",
+    "published_year": 2023,
+    "isbn13": null,
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 10
+    },
+    "category": "テスト・品質",
+    "topics": [
+      "Jest",
+      "JavaScript",
+      "TypeScript",
+      "単体テスト",
+      "テスト自動化",
+      "フロントエンドテスト",
+      "E2Eテスト",
+      "継続的インテグレーション"
+    ],
+    "key_concepts": [
+      "マッチャー",
+      "モック・スパイ",
+      "非同期処理のテスト",
+      "スナップショットテスト",
+      "UIテスト(Testing Library)",
+      "Puppeteerによるブラウザテスト",
+      "テストカバレッジ",
+      "CIでのテスト実行",
+      "テスト設計の考え方"
+    ],
+    "summary": "JavaScript/TypeScriptのテスティングフレームワークJestを使い、テストを書いたことがない開発者が基礎から実践までを身につけるための入門書。テストの目的と種類の整理から始め、マッチャーやモックなどJestの基本機能、非同期処理、UIコンポーネントのテスト、ブラウザを使ったE2Eテスト、カバレッジやCIへの組み込みまでを手を動かしながら学ぶ構成。ツールの使い方に留まらず、何をどうテストするかという設計の考え方にも触れる。フロントエンド/Node.js開発者でテスト自動化をこれから始める人向け。",
+    "level": "入門",
+    "related_fields": [
+      "Webフロントエンド",
+      "ソフトウェア品質保証"
+    ],
+    "confidence": "medium",
+    "note": "黒い背表紙に白字で『Jestではじめるテスト入門』、下部に小さく『伊藤貴之・椎葉光行 共著/和田卓人 監修』と読める文字とPEAKSらしきロゴ。著者・監修・刊行年月(2023.4)・333ページは国立国会図書館の書誌で確認。出版社PEAKSは背表紙ロゴと既知情報によるもので、検索では裏付けが取れず、ISBNも未確認のためnull。目次の詳細も一次情報では確認できておらず、概要は一般に知られる構成に基づく。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032843271",
+      "https://hacktk.substack.com/p/testing-with-jest"
+    ]
+  },
+  {
+    "title": "オブザーバビリティ・エンジニアリング",
+    "subtitle": null,
+    "original_title": "Observability Engineering: Achieving Production Excellence",
+    "authors": [
+      "Charity Majors",
+      "Liz Fong-Jones",
+      "George Miranda"
+    ],
+    "translators": [
+      "大谷和紀",
+      "山口能迪"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2023,
+    "isbn13": "9784814400126",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 11
+    },
+    "category": "インフラ・運用・SRE",
+    "topics": [
+      "可観測性",
+      "監視",
+      "SRE",
+      "分散トレーシング",
+      "DevOps",
+      "本番運用",
+      "インシデント対応",
+      "分散システム"
+    ],
+    "key_concepts": [
+      "オブザーバビリティの定義",
+      "高カーディナリティ・高ディメンション",
+      "構造化イベント",
+      "分散トレース",
+      "OpenTelemetry",
+      "コア分析ループ",
+      "SLOベースのアラート",
+      "サンプリング",
+      "オブザーバビリティ成熟度モデル"
+    ],
+    "summary": "Honeycombの創業者らが、オブザーバビリティを「未知の問題を、新しいコードを出荷せずに理解できる能力」と定義し、従来のメトリクス中心の監視との違いを論じる本。高カーディナリティな構造化イベントとトレースを基本単位とし、仮説検証を繰り返すデバッグ手法、OpenTelemetryによる計装、SLOとエラーバジェットに基づくアラート、サンプリングやデータ基盤の設計、組織への導入と文化づくり、成熟度モデルまで扱う。マイクロサービスなど複雑な本番システムを運用するSREや開発者、導入を主導する立場の人向け。",
+    "level": "中級",
+    "related_fields": [
+      "サイトリライアビリティエンジニアリング",
+      "分散システム",
+      "DevOps"
+    ],
+    "confidence": "high",
+    "note": "白い背表紙に『オブザーバビリティ・エンジニアリング』『Charity Majors, Liz Fong-Jones, George Miranda 著 大谷和紀 山口能迪 訳』、O'REILLY。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784814400126/",
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784814400126"
+    ]
+  },
+  {
+    "title": "システム運用アンチパターン",
+    "subtitle": "エンジニアがDevOpsで解決する組織・自動化・コミュニケーション",
+    "original_title": "Operations Anti-Patterns, DevOps Solutions",
+    "authors": [
+      "Jeffery D. Smith"
+    ],
+    "translators": [
+      "田中裕一"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2022,
+    "isbn13": "9784873119847",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 12
+    },
+    "category": "インフラ・運用・SRE",
+    "topics": [
+      "DevOps",
+      "システム運用",
+      "自動化",
+      "組織文化",
+      "インシデント対応",
+      "デプロイ",
+      "チームコミュニケーション",
+      "監視"
+    ],
+    "key_concepts": [
+      "CAMSモデル",
+      "パターナリスト症候群",
+      "盲目状態での運用",
+      "情報ではなくデータ",
+      "最後の味方としての品質保証",
+      "アラート疲れ",
+      "空の道具箱",
+      "業務時間外のデプロイ",
+      "もったいない失敗(ポストモーテム)",
+      "情報のため込み"
+    ],
+    "summary": "運用現場でよく見る失敗を名前付きのアンチパターンとして描き、DevOpsの考え方で解きほぐす本。承認ゲートが増殖するパターナリスト症候群、可視性のない運用、アラート疲れ、自動化されない手作業、恐怖を伴うデプロイ、学びにつながらない障害対応、属人化した知識、命令で作られる文化などを取り上げ、それぞれに現実的な改善策を示す。経営層の号令を待たず、現場のエンジニアやチームリーダーが自分の権限の範囲から変化を起こすことを重視する。運用と開発の関係や組織文化に課題を感じている人向け。",
+    "level": "中級",
+    "related_fields": [
+      "組織文化",
+      "サイトリライアビリティエンジニアリング",
+      "リーンソフトウェア開発"
+    ],
+    "confidence": "high",
+    "note": "白い背表紙に『システム運用アンチパターン エンジニアがDevOpsで解決する組織・自動化・コミュニケーション』『Jeffery D. Smith 著 田中裕一 訳』、MANNINGとO'REILLYのロゴ。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873119847/"
+    ]
+  },
+  {
+    "title": "Good Code, Bad Code",
+    "subtitle": "持続可能な開発のためのソフトウェアエンジニア的思考",
+    "original_title": "Good Code, Bad Code: Think like a software engineer",
+    "authors": [
+      "Tom Long"
+    ],
+    "translators": [
+      "秋勇紀",
+      "高田新山",
+      "山本大祐(監訳)"
+    ],
+    "publisher": "秀和システム",
+    "published_year": 2023,
+    "isbn13": "9784798068169",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 13
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "コード品質",
+      "可読性",
+      "ソフトウェア設計",
+      "モジュール性",
+      "単体テスト",
+      "エラー処理",
+      "保守性",
+      "コードレビュー"
+    ],
+    "key_concepts": [
+      "コード品質の4つのゴール",
+      "抽象化レイヤー",
+      "コードの契約",
+      "エラーの伝え方",
+      "誤用しにくいコード",
+      "驚きの回避",
+      "モジュール化と依存性注入",
+      "再利用性と汎用化",
+      "テスト容易性"
+    ],
+    "summary": "Googleのエンジニアである著者が、現場で通用する高品質なコードとは何かを原則と具体例で示す本。コードが正しく動き、動き続け、変化に適応でき、車輪を再発明しないという目標を掲げ、抽象化レイヤーの切り方、他の開発者との契約、エラーの扱い、読みやすさ、誤用しにくいAPI、驚きを避ける設計、モジュール化、再利用性、そして単体テストの原則と実践を、悪い例と良い例を対比しながら解説する。言語非依存の擬似コードで書かれており、経験の浅い開発者が実務の判断基準を身につけるのに適する。",
+    "level": "入門",
+    "related_fields": [
+      "ソフトウェア工学",
+      "ソフトウェア設計"
+    ],
+    "confidence": "high",
+    "note": "白い背表紙に『Good Code, Bad Code ~持続可能な開発のためのソフトウェアエンジニア的思考』『Tom Long 著 秋勇紀・高田新山 訳 山本大祐 監訳』、MANNINGと秀和システムのロゴ。",
+    "sources": [
+      "https://shopping.bookoff.co.jp/new/0019947069",
+      "https://www.manning.com/books/good-code-bad-code"
+    ]
+  },
+  {
+    "title": "データ指向プログラミング",
+    "subtitle": "ソフトウェアがもつ複雑さの軽減に向けて",
+    "original_title": "Data-Oriented Programming: Reduce software complexity",
+    "authors": [
+      "Yehonathan Sharvit"
+    ],
+    "translators": [
+      "株式会社クイープ"
+    ],
+    "publisher": "翔泳社",
+    "published_year": 2023,
+    "isbn13": "9784798179797",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 14
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "データ指向プログラミング",
+      "関数型プログラミング",
+      "プログラミングパラダイム",
+      "不変データ",
+      "ソフトウェア設計",
+      "並行処理",
+      "オブジェクト指向"
+    ],
+    "key_concepts": [
+      "コードとデータの分離",
+      "汎用データ構造によるデータ表現",
+      "データの不変性",
+      "永続データ構造",
+      "データスキーマによる検証",
+      "楽観的並行性制御",
+      "状態管理とアトミック性",
+      "高度なデータ操作"
+    ],
+    "summary": "Clojureコミュニティで培われた「データ指向プログラミング(DOP)」を、言語に依存しない設計原則として紹介する本。オブジェクト指向の複雑さの原因を、コードとデータの混在、厳格なクラス構造、可変な状態に見いだし、(1)コードとデータを分離する、(2)データを汎用的なデータ構造で表す、(3)データを不変に保つ、(4)スキーマをデータ表現から切り離す、という原則を図書館管理システムの物語を通じて段階的に適用する。永続データ構造、並行性制御、検証、ポリモーフィズムなども扱う。OOP経験者が別の設計観を得るのに向く。",
+    "level": "中級",
+    "related_fields": [
+      "関数型プログラミング",
+      "ソフトウェア設計"
+    ],
+    "confidence": "high",
+    "note": "白い背表紙に『Programmer's SELECTION』『データ指向プログラミング ソフトウェアがもつ複雑さの(軽減)に向けて』『Yehonathan Sharvit 著 株式会社クイープ 監訳』、翔泳社SEロゴ。副題はNDL書誌に従い『軽減』とした。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032751186",
+      "https://www.maruzenjunkudo.co.jp/products/9784798179797"
+    ]
+  },
+  {
+    "title": "リファクタリング",
+    "subtitle": "既存のコードを安全に改善する",
+    "original_title": "Refactoring: Improving the Design of Existing Code, 2nd Edition",
+    "authors": [
+      "Martin Fowler"
+    ],
+    "translators": [
+      "児玉公信",
+      "友野晶夫",
+      "平澤章",
+      "梅澤真史"
+    ],
+    "publisher": "オーム社",
+    "published_year": 2019,
+    "isbn13": "9784274224546",
+    "edition": "第2版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 15
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "リファクタリング",
+      "コード品質",
+      "ソフトウェア設計",
+      "保守性",
+      "単体テスト",
+      "オブジェクト指向設計",
+      "JavaScript",
+      "技術的負債"
+    ],
+    "key_concepts": [
+      "コードの不吉な臭い",
+      "リファクタリングカタログ",
+      "関数の抽出",
+      "変数のカプセル化",
+      "条件記述のポリモーフィズムによる置き換え",
+      "フェーズの分離",
+      "小さなステップとテスト",
+      "パフォーマンスとリファクタリング"
+    ],
+    "summary": "外部から見た振る舞いを変えずに内部構造を改善する技法「リファクタリング」を体系化した古典の第2版。サンプルコードがJavaからJavaScriptに変わり、クラスに限らず関数中心の手法も含めて全面的に書き直された。冒頭の演習で小さなステップとテストによる進め方を実演し、リファクタリングの原則、いつ行うか、「コードの不吉な臭い」の見分け方、テストの構築を解説したのち、手順と動機を備えた多数の技法をカタログとして収録する。日常的にコードを改善し続けたいすべての開発者の基本書であり、辞書的にも使える。",
+    "level": "中級",
+    "related_fields": [
+      "ソフトウェア工学",
+      "アジャイル開発",
+      "テスト駆動開発"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『リファクタリング 既存のコードを安全に改善する 第2版』『Martin Fowler[著] 児玉公信・友野晶夫 平澤章・梅澤真史[共訳]』、Ohmshaロゴ。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784274224546",
+      "https://www.ehonnavi.net/ehon00.asp?no=131269"
+    ]
+  },
+  {
+    "title": "APIデザイン・パターン",
+    "subtitle": "Web API設計のベストプラクティス集",
+    "original_title": "API Design Patterns",
+    "authors": [
+      "JJ Geewax"
+    ],
+    "translators": [
+      "松田晃一"
+    ],
+    "publisher": "マイナビ出版",
+    "published_year": 2022,
+    "isbn13": null,
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 16
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "Web API設計",
+      "REST",
+      "リソース指向設計",
+      "設計パターン",
+      "バックエンド開発",
+      "APIバージョニング",
+      "分散システム"
+    ],
+    "key_concepts": [
+      "リソース指向API",
+      "命名規則",
+      "リソースの階層と関係",
+      "標準メソッドとカスタムメソッド",
+      "長時間実行操作(LRO)",
+      "フィールドマスクと部分更新",
+      "ページ分割・フィルタリング",
+      "論理削除",
+      "リクエストの冪等性と重複排除",
+      "バージョニングと互換性"
+    ],
+    "summary": "GoogleでAPI設計標準に携わった著者が、Web APIを設計する際に繰り返し現れる課題と解決策をパターンとしてまとめた本。良いAPIの条件(運用可能・表現力・単純・予測可能)から始め、命名、データ型、リソースの識別と階層、標準メソッド、部分更新、カスタムメソッド、長時間実行操作、関連の表現、バッチ操作、ページ分割、フィルタリング、インポート/エクスポート、バージョニング、論理削除、リクエストの重複排除や認証までを、動機・概要・実装・トレードオフの形式で解説する。公開・社内APIを設計するバックエンド開発者向け。",
+    "level": "中級",
+    "related_fields": [
+      "分散システム",
+      "ソフトウェアアーキテクチャ",
+      "Webサービス"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『APIデザイン・パターン API Design Patterns Web API設計のベストプラクティス集』『JJ Geewax[著] 松田晃一[訳]』、MANNINGとマイナビのロゴ。書名・出版社・刊行年月(2022.8)はNDLで確認。日本語版ISBNは検索で確認できなかったためnull(原書は9781617295850)。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032319040",
+      "https://www.manning.com/books/api-design-patterns"
+    ]
+  },
+  {
+    "title": "ソフトウェアアーキテクチャの基礎",
+    "subtitle": "エンジニアリングに基づく体系的アプローチ",
+    "original_title": "Fundamentals of Software Architecture: An Engineering Approach",
+    "authors": [
+      "Mark Richards",
+      "Neal Ford"
+    ],
+    "translators": [
+      "島田浩二"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2022,
+    "isbn13": "9784873119823",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 17
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ソフトウェアアーキテクチャ",
+      "アーキテクチャスタイル",
+      "マイクロサービス",
+      "モジュール設計",
+      "システム設計",
+      "アーキテクトのソフトスキル",
+      "技術的意思決定"
+    ],
+    "key_concepts": [
+      "アーキテクチャ特性",
+      "トレードオフ分析",
+      "モジュール性とコナーセンス",
+      "コンポーネントベース思考",
+      "レイヤード/イベント駆動/マイクロサービス等のスタイル",
+      "適応度関数",
+      "アーキテクチャデシジョンレコード(ADR)",
+      "アーキテクチャ量子",
+      "リスク分析"
+    ],
+    "summary": "ソフトウェアアーキテクトに必要な知識を体系的にまとめた教科書。「アーキテクチャはすべてトレードオフ」という立場から、アーキテクチャ特性(非機能要求)の特定と計測、モジュール性、コンポーネント分割といった基礎を整理し、レイヤード、パイプライン、マイクロカーネル、サービスベース、イベント駆動、スペースベース、マイクロサービスなどのスタイルを同じ観点で比較評価する。後半は意思決定の記録、リスク分析、図解とプレゼン、チームとの関わり、交渉、キャリアなどソフトスキルを扱う。アーキテクトを目指す開発者や設計判断を担うリード向け。",
+    "level": "中級",
+    "related_fields": [
+      "システム設計",
+      "技術リーダーシップ",
+      "分散システム"
+    ],
+    "confidence": "high",
+    "note": "背表紙に『ソフトウェアアーキテクチャの基礎 エンジニアリングに基づく体系的アプローチ』『Mark Richards Neal Ford 著 島田浩二 訳』、O'REILLY。背表紙に『第2版』表記が無いため、2022年の初版と判断(2026年3月に第2版 ISBN 9784814401550 が刊行されているが別物)。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873119823/",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I034576142"
+    ]
+  },
+  {
+    "title": "詳解 システム・パフォーマンス",
+    "subtitle": null,
+    "original_title": "Systems Performance: Enterprise and the Cloud, 2nd Edition",
+    "authors": [
+      "Brendan Gregg"
+    ],
+    "translators": [
+      "西脇靖紘(監訳)",
+      "長尾高弘"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2023,
+    "isbn13": "9784814400072",
+    "edition": "第2版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 18
+    },
+    "category": "インフラ・運用・SRE",
+    "topics": [
+      "パフォーマンス分析",
+      "Linux",
+      "オペレーティングシステム",
+      "可観測性",
+      "クラウドコンピューティング",
+      "カーネル",
+      "ベンチマーク",
+      "キャパシティプランニング"
+    ],
+    "key_concepts": [
+      "USEメソッド",
+      "フレームグラフ",
+      "perf / Ftrace / BPF(eBPF)",
+      "レイテンシ分析",
+      "CPU・メモリ・ファイルシステム・ディスク・ネットワーク",
+      "オブザーバビリティツール",
+      "ベンチマーキングの落とし穴",
+      "クラウドと仮想化のオーバーヘッド",
+      "動的トレーシング"
+    ],
+    "summary": "システム性能分析の第一人者による、OSとアプリケーションのパフォーマンスを扱う決定版の第2版。場当たり的な計測ではなく、USEメソッドなどの方法論に基づいて問題を切り分ける考え方を示し、OSの基礎、オブザーバビリティツール、アプリケーション、CPU、メモリ、ファイルシステム、ディスク、ネットワーク、クラウド、ベンチマークを章ごとに「概念・アーキテクチャ・方法論・ツール・チューニング」の構成で解説する。第2版はLinux中心となり、perf、Ftrace、BPFの章が加わった。SRE、インフラ・性能エンジニア、カーネルの挙動まで理解したい開発者向けの大著。",
+    "level": "上級",
+    "related_fields": [
+      "オペレーティングシステム",
+      "コンピュータアーキテクチャ",
+      "サイトリライアビリティエンジニアリング"
+    ],
+    "confidence": "high",
+    "note": "白と青の太い背表紙に『第2版 詳解 システム・パフォーマンス』『Brendan Gregg 著 西脇靖紘 監訳 長尾高弘 訳』、O'REILLY。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784814400072/",
+      "https://www.oreilly.com/library/view/xiang-jie-sisutemupahuomansu-di-2ban/9784814400072/colophon.xhtml"
+    ]
+  }
+]

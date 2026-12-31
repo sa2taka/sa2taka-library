@@ -1,0 +1,798 @@
+{
+ "b121": {
+  "fields": [
+   {
+    "id": "think.problem",
+    "w": 3
+   },
+   {
+    "id": "think.logic",
+    "w": 1
+   },
+   {
+    "id": "think.writing",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b122": {
+  "fields": [
+   {
+    "id": "think.problem",
+    "w": 3
+   },
+   {
+    "id": "psy.cog",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b123": {
+  "fields": [
+   {
+    "id": "org.lead",
+    "w": 3
+   },
+   {
+    "id": "biz.strategy",
+    "w": 2
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b124": {
+  "fields": [
+   {
+    "id": "psy.motiv",
+    "w": 3
+   },
+   {
+    "id": "org.em",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b125": {
+  "fields": [
+   {
+    "id": "psy.mental",
+    "w": 3
+   },
+   {
+    "id": "psy.cog",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b126": {
+  "fields": [
+   {
+    "id": "biz.marketing",
+    "w": 3
+   },
+   {
+    "id": "org.goals",
+    "w": 1
+   },
+   {
+    "id": "biz.strategy",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b127": {
+  "fields": [
+   {
+    "id": "think.writing",
+    "w": 3
+   },
+   {
+    "id": "hum.linguistics",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b128": {
+  "fields": [
+   {
+    "id": "think.writing",
+    "w": 3
+   },
+   {
+    "id": "hum.linguistics",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b129": {
+  "fields": [
+   {
+    "id": "think.writing",
+    "w": 3
+   },
+   {
+    "id": "think.logic",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b130": {
+  "fields": [
+   {
+    "id": "think.comm",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b131": {
+  "fields": [
+   {
+    "id": "think.writing",
+    "w": 3
+   },
+   {
+    "id": "think.comm",
+    "w": 2
+   },
+   {
+    "id": "think.logic",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b132": {
+  "fields": [
+   {
+    "id": "think.logic",
+    "w": 3
+   },
+   {
+    "id": "think.problem",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b133": {
+  "fields": [
+   {
+    "id": "psy.neuro",
+    "w": 3
+   },
+   {
+    "id": "cs.signal",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b134": {
+  "fields": [
+   {
+    "id": "think.problem",
+    "w": 3
+   },
+   {
+    "id": "think.decision",
+    "w": 2
+   },
+   {
+    "id": "biz.startup",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b135": {
+  "fields": [
+   {
+    "id": "psy.cog",
+    "w": 3
+   },
+   {
+    "id": "think.comm",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b136": {
+  "fields": [
+   {
+    "id": "org.goals",
+    "w": 3
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b137": {
+  "fields": [
+   {
+    "id": "think.comm",
+    "w": 3
+   },
+   {
+    "id": "biz.marketing",
+    "w": 1
+   },
+   {
+    "id": "psy.cog",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b138": {
+  "fields": [
+   {
+    "id": "psy.motiv",
+    "w": 3
+   },
+   {
+    "id": "org.lead",
+    "w": 1
+   },
+   {
+    "id": "psy.social",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b139": {
+  "fields": [
+   {
+    "id": "sci.math",
+    "w": 3
+   },
+   {
+    "id": "fun.fiction",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b140": {
+  "fields": [
+   {
+    "id": "psy.social",
+    "w": 3
+   },
+   {
+    "id": "think.comm",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b141": {
+  "fields": [
+   {
+    "id": "think.decision",
+    "w": 3
+   },
+   {
+    "id": "ops.sre",
+    "w": 1
+   },
+   {
+    "id": "org.pm",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b142": {
+  "fields": [
+   {
+    "id": "hum.epist",
+    "w": 3
+   },
+   {
+    "id": "think.logic",
+    "w": 2
+   },
+   {
+    "id": "sci.bio",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b143": {
+  "fields": [
+   {
+    "id": "org.em",
+    "w": 3
+   },
+   {
+    "id": "org.goals",
+    "w": 1
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 1
+   },
+   {
+    "id": "org.hiring",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b144": {
+  "fields": [
+   {
+    "id": "think.productivity",
+    "w": 3
+   },
+   {
+    "id": "think.decision",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b145": {
+  "fields": [
+   {
+    "id": "think.productivity",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b146": {
+  "fields": [
+   {
+    "id": "org.career",
+    "w": 3
+   },
+   {
+    "id": "psy.motiv",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b147": {
+  "fields": [
+   {
+    "id": "org.career",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b148": {
+  "fields": [
+   {
+    "id": "sci.prob",
+    "w": 3
+   },
+   {
+    "id": "think.decision",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b149": {
+  "fields": [
+   {
+    "id": "org.orgdesign",
+    "w": 3
+   },
+   {
+    "id": "org.lead",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b150": {
+  "fields": [
+   {
+    "id": "think.decision",
+    "w": 3
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 2
+   },
+   {
+    "id": "psy.cog",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b151": {
+  "fields": [
+   {
+    "id": "think.logic",
+    "w": 3
+   },
+   {
+    "id": "hum.epist",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b152": {
+  "fields": [
+   {
+    "id": "think.problem",
+    "w": 3
+   },
+   {
+    "id": "biz.startup",
+    "w": 2
+   },
+   {
+    "id": "biz.product",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b153": {
+  "fields": [
+   {
+    "id": "org.orgdesign",
+    "w": 3
+   },
+   {
+    "id": "org.lead",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b154": {
+  "fields": [
+   {
+    "id": "org.lead",
+    "w": 3
+   },
+   {
+    "id": "org.hiring",
+    "w": 2
+   },
+   {
+    "id": "org.career",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b155": {
+  "fields": [
+   {
+    "id": "org.goals",
+    "w": 3
+   },
+   {
+    "id": "org.em",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b156": {
+  "fields": [
+   {
+    "id": "think.logic",
+    "w": 3
+   },
+   {
+    "id": "think.comm",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b157": {
+  "fields": [
+   {
+    "id": "hum.eastphil",
+    "w": 3
+   },
+   {
+    "id": "org.lead",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b158": {
+  "fields": [
+   {
+    "id": "hum.eastphil",
+    "w": 3
+   },
+   {
+    "id": "hum.religion",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b159": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   },
+   {
+    "id": "hum.ethics",
+    "w": 1
+   },
+   {
+    "id": "hum.epist",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b160": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   },
+   {
+    "id": "hum.religion",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b161": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   },
+   {
+    "id": "hum.epist",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b162": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   },
+   {
+    "id": "hum.religion",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b163": {
+  "fields": [
+   {
+    "id": "hum.ethics",
+    "w": 3
+   },
+   {
+    "id": "hum.westphil",
+    "w": 2
+   },
+   {
+    "id": "hum.politics",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b164": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   },
+   {
+    "id": "hum.epist",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b165": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b166": {
+  "fields": [
+   {
+    "id": "hum.epist",
+    "w": 3
+   },
+   {
+    "id": "hum.linguistics",
+    "w": 2
+   },
+   {
+    "id": "hum.eastphil",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b167": {
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "w": 3
+   },
+   {
+    "id": "hum.religion",
+    "w": 3
+   },
+   {
+    "id": "hum.eastphil",
+    "w": 2
+   },
+   {
+    "id": "hum.history",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b168": {
+  "fields": [
+   {
+    "id": "hum.epist",
+    "w": 3
+   }
+  ],
+  "depth": 3
+ },
+ "b169": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b170": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b171": {
+  "fields": [
+   {
+    "id": "fun.fiction",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b172": {
+  "fields": [
+   {
+    "id": "biz.marketing",
+    "w": 3
+   },
+   {
+    "id": "org.lead",
+    "w": 2
+   },
+   {
+    "id": "org.career",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b173": {
+  "fields": [
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b174": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b175": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b176": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b177": {
+  "fields": [
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b178": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b179": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b180": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ }
+}

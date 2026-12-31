@@ -1,0 +1,870 @@
+{
+ "b001": {
+  "fields": [
+   {
+    "id": "sec.blockchain",
+    "w": 3
+   },
+   {
+    "id": "sec.crypto",
+    "w": 1
+   },
+   {
+    "id": "cs.dist",
+    "w": 1
+   },
+   {
+    "id": "sec.offsec",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b002": {
+  "fields": [
+   {
+    "id": "ops.perf",
+    "w": 3
+   },
+   {
+    "id": "ops.obs",
+    "w": 1
+   },
+   {
+    "id": "data.sql",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b003": {
+  "fields": [
+   {
+    "id": "fe.visual",
+    "w": 3
+   },
+   {
+    "id": "sec.crypto",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b004": {
+  "fields": [
+   {
+    "id": "fe.fefw",
+    "w": 3
+   }
+  ],
+  "depth": 2
+ },
+ "b005": {
+  "fields": [
+   {
+    "id": "se.codeq",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b006": {
+  "fields": [
+   {
+    "id": "se.testing",
+    "w": 3
+   },
+   {
+    "id": "ops.cicd",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b007": {
+  "fields": [
+   {
+    "id": "se.arch",
+    "w": 3
+   },
+   {
+    "id": "fe.fefw",
+    "w": 2
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b008": {
+  "fields": [
+   {
+    "id": "se.arch",
+    "w": 3
+   },
+   {
+    "id": "cs.dist",
+    "w": 2
+   },
+   {
+    "id": "data.dataeng",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b009": {
+  "fields": [
+   {
+    "id": "data.dataeng",
+    "w": 3
+   },
+   {
+    "id": "data.modeling",
+    "w": 1
+   },
+   {
+    "id": "se.arch",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b010": {
+  "fields": [
+   {
+    "id": "cs.os",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b011": {
+  "fields": [
+   {
+    "id": "pl.lang",
+    "w": 3
+   }
+  ],
+  "depth": 2
+ },
+ "b012": {
+  "fields": [
+   {
+    "id": "sec.crypto",
+    "w": 3
+   },
+   {
+    "id": "sec.websec",
+    "w": 2
+   },
+   {
+    "id": "cs.net",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b013": {
+  "fields": [
+   {
+    "id": "ops.container",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b014": {
+  "fields": [
+   {
+    "id": "sec.netsec",
+    "w": 3
+   },
+   {
+    "id": "sec.crypto",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b015": {
+  "fields": [
+   {
+    "id": "fe.fefw",
+    "w": 3
+   },
+   {
+    "id": "fe.ui",
+    "w": 2
+   },
+   {
+    "id": "se.testing",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b016": {
+  "fields": [
+   {
+    "id": "se.testing",
+    "w": 3
+   },
+   {
+    "id": "fe.fefw",
+    "w": 2
+   },
+   {
+    "id": "fe.a11y",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b017": {
+  "fields": [
+   {
+    "id": "cs.signal",
+    "w": 3
+   },
+   {
+    "id": "sci.math",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b018": {
+  "fields": [
+   {
+    "id": "cs.hw",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b019": {
+  "fields": [
+   {
+    "id": "pl.lang",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b020": {
+  "fields": [
+   {
+    "id": "se.craft",
+    "w": 3
+   },
+   {
+    "id": "se.codeq",
+    "w": 2
+   },
+   {
+    "id": "org.career",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b021": {
+  "fields": [
+   {
+    "id": "pl.lang",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b022": {
+  "fields": [
+   {
+    "id": "pl.lang",
+    "w": 3
+   },
+   {
+    "id": "pl.types",
+    "w": 2
+   },
+   {
+    "id": "pl.concurrency",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b023": {
+  "fields": [
+   {
+    "id": "cs.dist",
+    "w": 3
+   },
+   {
+    "id": "cs.dbint",
+    "w": 2
+   },
+   {
+    "id": "data.dataeng",
+    "w": 2
+   },
+   {
+    "id": "se.arch",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b024": {
+  "fields": [
+   {
+    "id": "fe.fefw",
+    "w": 3
+   },
+   {
+    "id": "pl.lang",
+    "w": 1
+   },
+   {
+    "id": "pl.fp",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b025": {
+  "fields": [
+   {
+    "id": "se.ddd",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   },
+   {
+    "id": "se.arch",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b026": {
+  "fields": [
+   {
+    "id": "se.testing",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 1
+   },
+   {
+    "id": "se.codeq",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b027": {
+  "fields": [
+   {
+    "id": "org.em",
+    "w": 3
+   },
+   {
+    "id": "org.hiring",
+    "w": 1
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b028": {
+  "fields": [
+   {
+    "id": "psy.cog",
+    "w": 3
+   },
+   {
+    "id": "se.codeq",
+    "w": 2
+   },
+   {
+    "id": "think.learning",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b029": {
+  "fields": [
+   {
+    "id": "se.testing",
+    "w": 3
+   },
+   {
+    "id": "pl.lang",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b030": {
+  "fields": [
+   {
+    "id": "ops.obs",
+    "w": 3
+   },
+   {
+    "id": "ops.sre",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b031": {
+  "fields": [
+   {
+    "id": "ops.sre",
+    "w": 3
+   },
+   {
+    "id": "ops.cicd",
+    "w": 2
+   },
+   {
+    "id": "org.orgdesign",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b032": {
+  "fields": [
+   {
+    "id": "se.codeq",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   },
+   {
+    "id": "se.testing",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b033": {
+  "fields": [
+   {
+    "id": "pl.fp",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   },
+   {
+    "id": "pl.concurrency",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b034": {
+  "fields": [
+   {
+    "id": "se.codeq",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b035": {
+  "fields": [
+   {
+    "id": "se.api",
+    "w": 3
+   }
+  ],
+  "depth": 3
+ },
+ "b036": {
+  "fields": [
+   {
+    "id": "se.arch",
+    "w": 3
+   },
+   {
+    "id": "org.lead",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b037": {
+  "fields": [
+   {
+    "id": "ops.perf",
+    "w": 3
+   },
+   {
+    "id": "cs.os",
+    "w": 2
+   },
+   {
+    "id": "ops.obs",
+    "w": 2
+   }
+  ],
+  "depth": 3
+ },
+ "b038": {
+  "fields": [
+   {
+    "id": "se.codeq",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   },
+   {
+    "id": "se.testing",
+    "w": 1
+   },
+   {
+    "id": "se.process",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b039": {
+  "fields": [
+   {
+    "id": "ai.mlops",
+    "w": 3
+   },
+   {
+    "id": "ai.ml",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b040": {
+  "fields": [
+   {
+    "id": "data.sql",
+    "w": 3
+   },
+   {
+    "id": "data.modeling",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b041": {
+  "fields": [
+   {
+    "id": "ai.llm",
+    "w": 3
+   }
+  ],
+  "depth": 2
+ },
+ "b042": {
+  "fields": [
+   {
+    "id": "se.ddd",
+    "w": 3
+   },
+   {
+    "id": "pl.fp",
+    "w": 2
+   },
+   {
+    "id": "pl.types",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b043": {
+  "fields": [
+   {
+    "id": "se.collab",
+    "w": 3
+   }
+  ],
+  "depth": 2
+ },
+ "b044": {
+  "fields": [
+   {
+    "id": "think.problem",
+    "w": 3
+   },
+   {
+    "id": "think.learning",
+    "w": 2
+   },
+   {
+    "id": "psy.cog",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b045": {
+  "fields": [
+   {
+    "id": "fe.visual",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b046": {
+  "fields": [
+   {
+    "id": "sec.offsec",
+    "w": 3
+   },
+   {
+    "id": "sec.websec",
+    "w": 2
+   },
+   {
+    "id": "se.api",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b047": {
+  "fields": [
+   {
+    "id": "cs.dbint",
+    "w": 3
+   },
+   {
+    "id": "cs.dist",
+    "w": 2
+   }
+  ],
+  "depth": 3
+ },
+ "b048": {
+  "fields": [
+   {
+    "id": "cs.net",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b049": {
+  "fields": [
+   {
+    "id": "fe.webstd",
+    "w": 3
+   },
+   {
+    "id": "fe.a11y",
+    "w": 2
+   }
+  ],
+  "depth": 3
+ },
+ "b050": {
+  "fields": [
+   {
+    "id": "se.ddd",
+    "w": 3
+   },
+   {
+    "id": "se.arch",
+    "w": 2
+   },
+   {
+    "id": "se.design",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b051": {
+  "fields": [
+   {
+    "id": "psy.cog",
+    "w": 3
+   },
+   {
+    "id": "fe.ux",
+    "w": 2
+   },
+   {
+    "id": "fe.ui",
+    "w": 1
+   },
+   {
+    "id": "psy.motiv",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b052": {
+  "fields": [
+   {
+    "id": "se.api",
+    "w": 3
+   },
+   {
+    "id": "sec.websec",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b053": {
+  "fields": [
+   {
+    "id": "pl.lang",
+    "w": 3
+   }
+  ],
+  "depth": 3
+ },
+ "b054": {
+  "fields": [
+   {
+    "id": "fe.visual",
+    "w": 3
+   },
+   {
+    "id": "think.writing",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b055": {
+  "fields": [
+   {
+    "id": "fe.ui",
+    "w": 3
+   },
+   {
+    "id": "fe.mobile",
+    "w": 1
+   },
+   {
+    "id": "fe.ux",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b056": {
+  "fields": [
+   {
+    "id": "se.process",
+    "w": 3
+   },
+   {
+    "id": "se.craft",
+    "w": 1
+   },
+   {
+    "id": "se.testing",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b057": {
+  "fields": [
+   {
+    "id": "se.arch",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   }
+  ],
+  "depth": 2
+ },
+ "b058": {
+  "fields": [
+   {
+    "id": "se.craft",
+    "w": 3
+   },
+   {
+    "id": "se.process",
+    "w": 1
+   },
+   {
+    "id": "think.productivity",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b059": {
+  "fields": [
+   {
+    "id": "se.req",
+    "w": 3
+   },
+   {
+    "id": "se.testing",
+    "w": 1
+   },
+   {
+    "id": "se.process",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b060": {
+  "fields": [
+   {
+    "id": "data.search",
+    "w": 3
+   },
+   {
+    "id": "ai.nlpcv",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ }
+}

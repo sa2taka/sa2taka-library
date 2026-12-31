@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蔵書地図</title>
+<meta name="claude:search" content="蔵書を知識領域の地図に置いて見せるページ。本を背表紙の列、110領域の濃淡タイル、概念のつながりの図で示し、領域や本を押すと詳細が開く。厚い領域と空白の領域、次に読む本の候補、検索できる蔵書一覧がある。読書マップ、ブックシェルフの可視化。">
+<meta name="description" content="持っている本を知識領域の地図に置き、どこが厚く、どこが空白かを見る。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t) document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">蔵書地図</a>
+  <nav aria-label="セクション">
+    <a href="#map">地図</a>
+    <a href="#shape">強みと空白</a>
+    <a href="#graph">つながり</a>
+    <a href="#next">次に読む</a>
+    <a href="#books">蔵書</a>
+  </nav>
+  <button id="theme" type="button" aria-label="配色を切り替える">◐</button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow" id="hero-eyebrow"></p>
+    <h1 id="hero-title"></h1>
+    <p class="lede" id="hero-lede"></p>
+    <dl class="kpis" id="kpis"></dl>
+    <div class="shelf-wrap">
+      <div class="shelf" id="shelf" role="list" aria-label="蔵書を一冊ずつ背表紙として並べた図"></div>
+      <div class="legend" id="shelf-legend"></div>
+      <p class="caption">背表紙一本が一冊。色は主題の系統、高さはその本が到達させる深さ(入門・実務・専門)。触れると書名、押すと詳細。</p>
+    </div>
+  </section>
+
+  <section id="map" class="sec">
+    <div class="sec-head"><span class="tate">壱 地図</span>
+      <div>
+        <h2>知識の地図に、蔵書を置く</h2>
+        <p class="sec-lede">世の中の知識を15分野・110領域(うち娯楽が5領域)に分け、各領域にどれだけ本があるかを濃淡で示す。濃いほど厚く、破線の枠は一冊もない空白。領域を押すと、そこにある本が出る。</p>
+      </div>
+    </div>
+    <div class="legend" id="map-legend"></div>
+    <div id="map-body"></div>
+  </section>
+
+  <section id="shape" class="sec">
+    <div class="sec-head"><span class="tate">弐 強みと空白</span>
+      <div>
+        <h2>どこが厚く、どこが空いているか</h2>
+        <p class="sec-lede" id="shape-lede"></p>
+      </div>
+    </div>
+    <div class="two">
+      <div>
+        <h3>最も厚い領域</h3>
+        <div id="top-fields" class="bars"></div>
+      </div>
+      <div>
+        <h3>分野ごとの埋まり具合</h3>
+        <div id="realm-meters" class="meters"></div>
+        <p class="caption">棒は、その分野の領域のうち「基礎」以上に達している割合。</p>
+      </div>
+    </div>
+    <h3 class="gap-h">空白と、かすかな領域</h3>
+    <div id="gaps" class="gaps"></div>
+  </section>
+
+  <section id="graph" class="sec">
+    <div class="sec-head"><span class="tate">参 つながり</span>
+      <div>
+        <h2>概念どうしのつながり</h2>
+        <p class="sec-lede">二冊以上の本に現れる概念を点に、同じ本の中で一緒に扱われる概念を線で結んだ。点が大きいほど多くの本に現れる。点を押すと、その概念を扱う本が出る。</p>
+      </div>
+    </div>
+    <div class="legend" id="graph-legend"></div>
+    <div class="graph-wrap"><svg id="graph-svg" role="img" aria-label="概念のつながりを示す図"></svg></div>
+    <details class="table-view"><summary>表で見る</summary><div id="concept-table"></div></details>
+  </section>
+
+  <section id="next" class="sec">
+    <div class="sec-head"><span class="tate">肆 次に読む</span>
+      <div>
+        <h2>次に読む本</h2>
+        <p class="sec-lede">地図の空白から選んだ候補。AIによる提案で、蔵書と重ならないことだけを確かめてある。</p>
+      </div>
+    </div>
+    <div id="recs"></div>
+    <div class="ai-box">
+      <h3>自分のAIに渡す</h3>
+      <p>この地図の要約(強い領域、空白、蔵書の一覧)を、AIにそのまま貼れる文章にする。</p>
+      <div class="ai-actions">
+        <button type="button" id="copy-prompt" class="btn">要約をコピー</button>
+        <a class="btn ghost" href="data.json" download="library-map.json">全データ(JSON)</a>
+        <span id="copy-state" role="status"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="books" class="sec">
+    <div class="sec-head"><span class="tate">伍 蔵書</span>
+      <div>
+        <h2>蔵書の一覧</h2>
+        <p class="sec-lede" id="books-lede"></p>
+      </div>
+    </div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="書名・著者・概念で探す" aria-label="蔵書を検索">
+      <div id="chips" class="chips" role="group" aria-label="絞り込み"></div>
+    </div>
+    <p class="count" id="count" role="status"></p>
+    <ol id="book-list" class="book-list"></ol>
+  </section>
+
+  <section class="sec notes">
+    <div class="sec-head"><span class="tate">注</span>
+      <div>
+        <h2>この地図の読み方と限界</h2>
+        <ul id="notes"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<aside id="panel" class="panel" aria-hidden="true" aria-label="詳細">
+  <button type="button" id="panel-close" class="panel-close" aria-label="閉じる">×</button>
+  <div id="panel-body"></div>
+</aside>
+<div id="tip" class="tip" role="tooltip"></div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

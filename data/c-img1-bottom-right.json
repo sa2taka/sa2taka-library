@@ -1,0 +1,1211 @@
+[
+  {
+    "title": "脳に収まるコードの書き方",
+    "subtitle": "複雑さを避け持続可能にするための経験則とテクニック",
+    "original_title": "Code That Fits in Your Head: Heuristics for Software Engineering",
+    "authors": [
+      "Mark Seemann"
+    ],
+    "translators": [
+      "吉羽龍太郎",
+      "原田騎郎"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2024,
+    "isbn13": "9784814400799",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 1
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ソフトウェア設計",
+      "コード品質",
+      "認知負荷",
+      "リファクタリング",
+      "テスト駆動開発",
+      "保守性",
+      "ソフトウェアエンジニアリング"
+    ],
+    "key_concepts": [
+      "人間の短期記憶の限界(7±2)",
+      "サイクロマティック複雑度",
+      "垂直スライス",
+      "アウトサイドイン TDD",
+      "チェックリスト",
+      "フラクタルアーキテクチャ",
+      "ストラングラーパターン",
+      "機能フラグ",
+      "持続可能なペース"
+    ],
+    "summary": "人間の脳が一度に扱える情報量には限りがある、という認知的制約を出発点に、コードを「頭に収まる」大きさに保つための経験則を体系化した本。C#によるレストラン予約APIのサンプルを最初のコミットから育てながら、チェックリスト、垂直スライス、複雑度の上限設定、テスト駆動、カプセル化、API設計、チーム作業やトラブルシューティングのリズムまでを具体的に示す。前半で開発を加速させる習慣を、後半でそれを持続させる方法を扱う。個別の技法よりも「なぜその習慣が複雑さを抑えるのか」を説明するのが特徴で、一通り書けるようになった中級者が設計判断の拠り所を得るのに向く。",
+    "level": "中級",
+    "related_fields": [
+      "認知心理学",
+      "ソフトウェア工学",
+      "API設計"
+    ],
+    "confidence": "high",
+    "note": "背表紙に書名・副題・Mark Seemann 著/吉羽龍太郎・原田騎郎 訳/Robert C. Martin 序文・O'REILLYロゴを確認。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784814400799",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033524595"
+    ]
+  },
+  {
+    "title": "Human-in-the-Loop機械学習",
+    "subtitle": "人間参加型AIのための能動学習とアノテーション",
+    "original_title": "Human-in-the-Loop Machine Learning: Active learning and annotation for human-centered AI",
+    "authors": [
+      "Robert (Munro) Monarch"
+    ],
+    "translators": [
+      "上田隼也",
+      "角野為耶",
+      "伊藤寛祥"
+    ],
+    "publisher": "共立出版",
+    "published_year": 2023,
+    "isbn13": "9784320125742",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 2
+    },
+    "category": "AI・機械学習・データサイエンス",
+    "topics": [
+      "機械学習",
+      "能動学習",
+      "データアノテーション",
+      "学習データ品質",
+      "ヒューマンコンピュテーション",
+      "転移学習",
+      "MLOps",
+      "ヒューマンコンピュータインタラクション"
+    ],
+    "key_concepts": [
+      "Human-in-the-Loop",
+      "不確実性サンプリング",
+      "多様性サンプリング",
+      "アノテーション品質管理",
+      "アノテータ間一致度",
+      "クラウドソーシング",
+      "能動的転移学習",
+      "アノテーションUI設計"
+    ],
+    "summary": "機械学習モデルの性能はアルゴリズムより学習データの質に左右される、という立場から、人間のアノテーション作業と機械学習を一つのループとして設計する方法を解説する。どのデータに人手でラベルを付けるべきかを選ぶ能動学習(不確実性サンプリング、多様性サンプリング、その組み合わせ)、アノテータの選定・管理、品質管理と一致度の測り方、複雑なタスクへの拡張、そして人が効率よく正確に作業できるインターフェースの設計までを一貫して扱う。研究寄りの手法と現場の運用知見を橋渡しする内容で、データ作成のコストと品質に悩む機械学習エンジニアやデータサイエンティスト向け。",
+    "level": "中級",
+    "related_fields": [
+      "統計学",
+      "ヒューマンコンピュータインタラクション",
+      "自然言語処理"
+    ],
+    "confidence": "high",
+    "note": "背表紙に書名・副題・Robert (Munro) Monarch 著/上田隼也・角野為耶・伊藤寛祥 訳を確認。えんじ色の背。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784320125742",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033212200"
+    ]
+  },
+  {
+    "title": "Effective SQL",
+    "subtitle": "RDBMSのパフォーマンスを最大限引き出す61の手法と思考",
+    "original_title": "Effective SQL: 61 Specific Ways to Write Better SQL",
+    "authors": [
+      "John L. Viescas",
+      "Douglas J. Steele",
+      "Ben G. Clothier"
+    ],
+    "translators": [
+      "株式会社クイープ"
+    ],
+    "publisher": "翔泳社",
+    "published_year": 2017,
+    "isbn13": "9784798153995",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 3
+    },
+    "category": "データベース・データ基盤",
+    "topics": [
+      "SQL",
+      "リレーショナルデータベース",
+      "データモデリング",
+      "インデックス設計",
+      "クエリ最適化",
+      "実行計画",
+      "正規化"
+    ],
+    "key_concepts": [
+      "データモデルの設計",
+      "サーガブル(sargable)なクエリ",
+      "サブクエリと結合",
+      "ウィンドウ関数",
+      "集計とGROUP BY",
+      "実行計画の読み方",
+      "タリーテーブル",
+      "階層データのモデリング",
+      "メタデータの活用"
+    ],
+    "summary": "Effectiveシリーズの流儀で、より良いSQLを書くための61項目をまとめた実践書。データモデル設計とインデックスから始まり、結合・サブクエリ・集計・ウィンドウ関数の使い分け、実行計画に基づく性能改善、メタデータの取得、タリーテーブルや階層データなどの応用技法までを扱う。Oracle、SQL Server、MySQL、PostgreSQL、DB2、Accessといった主要製品ごとの方言や挙動の違いにも触れ、特定製品に閉じない考え方を示す。SQLの基本文法は書けるが、設計の良し悪しや遅いクエリの理由を説明できる水準に上がりたいアプリケーション開発者・DBエンジニア向け。",
+    "level": "中級",
+    "related_fields": [
+      "データベース設計",
+      "パフォーマンスチューニング",
+      "データ分析"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「Effective SQL」、著者名(…Steele/Ben G. Clothier)、SE(翔泳社)ロゴを確認。訳者(クイープ)は記憶に基づき、今回の検索では未確認。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784798153995",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I028693568"
+    ]
+  },
+  {
+    "title": "LLMのプロンプトエンジニアリング",
+    "subtitle": "GitHub Copilotを生んだ開発者が教える生成AIアプリケーション開発",
+    "original_title": "Prompt Engineering for LLMs: The Art and Science of Building Large Language Model-Based Applications",
+    "authors": [
+      "John Berryman",
+      "Albert Ziegler"
+    ],
+    "translators": [
+      "服部佑樹",
+      "佐藤直生"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2025,
+    "isbn13": "9784814401130",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 4
+    },
+    "category": "AI・機械学習・データサイエンス",
+    "topics": [
+      "大規模言語モデル",
+      "プロンプトエンジニアリング",
+      "生成AIアプリケーション開発",
+      "検索拡張生成",
+      "AIエージェント",
+      "LLM評価",
+      "コンテキスト設計"
+    ],
+    "key_concepts": [
+      "文書補完としてのLLM",
+      "トークン化",
+      "few-shotプロンプティング",
+      "コンテキストの収集と優先順位付け",
+      "プロンプトの組み立て",
+      "RAG",
+      "ツール呼び出し",
+      "会話型エージェント",
+      "ワークフロー",
+      "オフライン/オンライン評価"
+    ],
+    "summary": "GitHub Copilotの開発に関わった著者らが、LLMを組み込んだアプリケーションを作るための考え方を解説する。LLMを「文書の続きを予測する装置」と捉えることを軸に、トークン化や学習の仕組みから、どの情報を集め、どう取捨選択し、どんな文書の形に組み立ててモデルに渡すかというプロンプト設計の工程を順に追う。後半ではRAG、ツール利用を伴う会話型エージェント、ワークフロー、評価手法といった発展的な話題を扱う。小手先の言い回し集ではなく、モデルの振る舞いの原理から設計を導く内容で、LLMアプリを実装するソフトウェアエンジニア向け。",
+    "level": "中級",
+    "related_fields": [
+      "自然言語処理",
+      "ソフトウェア工学",
+      "情報検索"
+    ],
+    "confidence": "high",
+    "note": "背表紙に書名・副題・John Berryman, Albert Ziegler 著・O'REILLYロゴを確認。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784814401130",
+      "https://www.oreilly.com/library/view/-/9784814401130/"
+    ]
+  },
+  {
+    "title": "関数型ドメインモデリング",
+    "subtitle": "ドメイン駆動設計とF#でソフトウェアの複雑さに立ち向かおう",
+    "original_title": "Domain Modeling Made Functional: Tackle Software Complexity with Domain-Driven Design and F#",
+    "authors": [
+      "Scott Wlaschin"
+    ],
+    "translators": [
+      "猪股健太郎"
+    ],
+    "publisher": "アスキードワンゴ(ドワンゴ発行/KADOKAWA発売)",
+    "published_year": 2024,
+    "isbn13": "9784048931168",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 5
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ドメイン駆動設計",
+      "関数型プログラミング",
+      "型システム",
+      "ドメインモデリング",
+      "F#",
+      "エラーハンドリング",
+      "ソフトウェア設計"
+    ],
+    "key_concepts": [
+      "代数的データ型",
+      "型によるドメインモデリング",
+      "不正な状態を表現不可能にする",
+      "ワークフローの関数合成",
+      "鉄道指向プログラミング",
+      "Result型",
+      "境界づけられたコンテキスト",
+      "イベントストーミング",
+      "永続化の分離"
+    ],
+    "summary": "ドメイン駆動設計の考え方を、オブジェクト指向ではなく関数型プログラミング(F#)で実現する方法を示した本。受注処理を題材に、ドメインエキスパートとの対話から境界づけられたコンテキストを見いだし、代数的データ型を使って業務ルールを型そのものに写し取り、不正な状態をコンパイル時に排除する。ワークフローは小さな関数の合成として実装し、エラーはResult型でつなぐ。シリアライズや永続化を境界に追い出す設計も扱う。F#未経験でも読めるよう文法は都度説明される。DDDを学んだ開発者が型と関数による別の設計様式を身につけるのに適している。",
+    "level": "中級",
+    "related_fields": [
+      "プログラミング言語理論",
+      "ドメイン駆動設計",
+      "業務システム設計"
+    ],
+    "confidence": "high",
+    "note": "背表紙に書名・副題・Scott Wlaschin 著/猪股健太郎 訳・ASCII DWANGOロゴを確認。",
+    "sources": [
+      "https://www.kadokawa.co.jp/product/302405003608/",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033543805"
+    ]
+  },
+  {
+    "title": "Looks Good To Me",
+    "subtitle": "みんなのコードレビュー",
+    "original_title": "\"Looks Good to Me\": Constructive code reviews",
+    "authors": [
+      "Adrienne Braganza (Adrienne Braganza Tacke)"
+    ],
+    "translators": [
+      "高田新山",
+      "増井敏克(監訳)"
+    ],
+    "publisher": "秀和システム",
+    "published_year": 2025,
+    "isbn13": "9784798071442",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 6
+    },
+    "category": "開発プロセス・アジャイル",
+    "topics": [
+      "コードレビュー",
+      "チーム開発",
+      "プルリクエスト",
+      "開発プロセス",
+      "エンジニアリング文化",
+      "フィードバック",
+      "自動化"
+    ],
+    "key_concepts": [
+      "LGTM",
+      "チームワーキングアグリーメント",
+      "プルリクエストの書き方",
+      "レビューコメントの伝え方",
+      "レビューの自動化",
+      "緊急時のプレイブック",
+      "ペアプログラミング/モブプログラミングとの関係",
+      "AIによるコードレビュー"
+    ],
+    "summary": "コードレビューを「形だけの承認」から、チームの品質と学習を支える仕組みへ作り直すための実践書。レビューの目的と利点、作成者・レビュアーそれぞれの責務、小さく説明の行き届いたプルリクエストの作り方、相手を尊重しつつ具体的に伝えるコメントの書き方を丁寧に扱う。さらにチームで合意する取り決め(ワーキングアグリーメント)の作り方、リンタやCIによる自動化、レビューが滞る・対立するといった典型的な問題への対処、緊急時の例外手順、ペア/モブプログラミングやAIの活用にも触れる。技術より人とプロセスに重心があり、レビュー文化を整えたい開発者やリーダー向け。",
+    "level": "入門",
+    "related_fields": [
+      "ソフトウェア品質",
+      "チームビルディング",
+      "コミュニケーション"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「Looks Good To Me 〜みんなのコードレビュー〜」、帯に「コードレビュー最高の教科書」、秀和システムのロゴ。著者・訳者は背表紙では読めず検索で確認。",
+    "sources": [
+      "https://shopping.bookoff.co.jp/new/0020603704",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I034098313",
+      "https://www.simonandschuster.com/books/Looks-Good-To-Me/Adrienne-Braganza/9781633438125"
+    ]
+  },
+  {
+    "title": "クリエイティブプログラマー",
+    "subtitle": "創造力を駆使して問題解決するための7つのテーマ",
+    "original_title": "The Creative Programmer",
+    "authors": [
+      "Wouter Groeneveld"
+    ],
+    "translators": [
+      "高田新山",
+      "秋勇紀",
+      "水野貴明(監訳)"
+    ],
+    "publisher": "秀和システム",
+    "published_year": 2024,
+    "isbn13": null,
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 7
+    },
+    "category": "思考法・仕事術",
+    "topics": [
+      "創造性",
+      "問題解決",
+      "学習法",
+      "知識管理",
+      "批判的思考",
+      "認知心理学",
+      "プログラマーのキャリア"
+    ],
+    "key_concepts": [
+      "技術知識と個人ナレッジマネジメント",
+      "コミュニケーションと協働",
+      "制約が生む創造性",
+      "批判的思考",
+      "好奇心",
+      "創造的な心の状態(フロー)",
+      "創造的テクニック",
+      "拡散思考と収束思考",
+      "ツェッテルカステン"
+    ],
+    "summary": "プログラミングにおける創造性は生まれつきの才能ではなく、訓練できる技能だという立場で、認知心理学や創造性研究の知見をソフトウェア開発に当てはめた本。技術知識の蓄え方、コミュニケーション、制約、批判的思考、好奇心、創造的な心の状態、創造的テクニックという相互に関係する7つのテーマを、研究結果と開発現場やゲーム・芸術の事例を交えて論じる。メモの取り方や知識のつなげ方、制約をあえて課す方法、集中と拡散の切り替えなど、個人とチームで試せる具体的な習慣も示す。特定技術の解説ではなく、行き詰まりを抜ける発想力や学び方を磨きたい開発者向け。",
+    "level": "入門",
+    "related_fields": [
+      "認知心理学",
+      "創造性研究",
+      "学習科学"
+    ],
+    "confidence": "high",
+    "note": "背表紙に書名・副題、帯に「創造的なプログラミングのための7つのテーマとロードマップ。」、秀和システムのロゴ。本の特定は確実だが、日本語版ISBNは検索で確認できなかったため null。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033548768",
+      "https://www.oreilly.com/library/view/the-creative-programmer/9781633439054/"
+    ]
+  },
+  {
+    "title": "ノンデザイナーズ・デザインブック",
+    "subtitle": "[第4版]",
+    "original_title": "The Non-Designer's Design Book, 4th Edition",
+    "authors": [
+      "Robin Williams"
+    ],
+    "translators": [
+      "吉川典秀",
+      "米谷テツヤ(日本語版解説)",
+      "小原司(日本語版解説)"
+    ],
+    "publisher": "マイナビ出版",
+    "published_year": 2016,
+    "isbn13": "9784839955557",
+    "edition": "第4版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 8
+    },
+    "category": "デザイン",
+    "topics": [
+      "グラフィックデザイン",
+      "レイアウト",
+      "タイポグラフィ",
+      "配色",
+      "視覚伝達",
+      "資料作成"
+    ],
+    "key_concepts": [
+      "近接",
+      "整列",
+      "反復",
+      "コントラスト",
+      "デザインの4つの基本原則",
+      "カラーホイール",
+      "書体のカテゴリー",
+      "書体の組み合わせ(コンコード/コンフリクト/コントラスト)"
+    ],
+    "summary": "デザインを専門に学んでいない人に向けて、見やすく伝わる紙面を作るための原則を教える定番書。中心にあるのは「近接・整列・反復・コントラスト」の4原則で、悪い例と改善例を並べて、何を変えるとなぜ良くなるのかを言葉で説明できるようにする。後半では色の基礎と配色、書体の分類と組み合わせ方を扱い、第4版では日本語版独自の和文書体に関する解説も収める。センスではなく観察と原則でデザインを判断できるようになることが狙いで、資料・スライド・Webページ・チラシを自分で作るエンジニアやビジネスパーソンの最初の一冊に向く。",
+    "level": "入門",
+    "related_fields": [
+      "情報デザイン",
+      "UIデザイン",
+      "プレゼンテーション"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「ノンデザイナーズ・デザインブック [第4版]」、赤い帯に「#ノンデザ25周年」、マイナビのロゴ。訳者名は記憶に基づき、今回の検索では未確認。",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784839955557",
+      "https://honto.jp/isbn/9784839955557/"
+    ]
+  },
+  {
+    "title": "ハッキングAPI",
+    "subtitle": "Web APIを攻撃から守るためのテスト技法",
+    "original_title": "Hacking APIs: Breaking Web Application Programming Interfaces",
+    "authors": [
+      "Corey Ball"
+    ],
+    "translators": [
+      "石川朝久",
+      "北原憲(技術監修)",
+      "洲崎俊(技術監修)"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2023,
+    "isbn13": "9784814400249",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 9
+    },
+    "category": "ネットワーク・セキュリティ",
+    "topics": [
+      "APIセキュリティ",
+      "ペネトレーションテスト",
+      "Webセキュリティ",
+      "認証・認可",
+      "脆弱性診断",
+      "REST API",
+      "GraphQL"
+    ],
+    "key_concepts": [
+      "OWASP API Security Top 10",
+      "BOLA(オブジェクトレベル認可の不備)",
+      "BFLA",
+      "JWT攻撃",
+      "マスアサインメント",
+      "インジェクション",
+      "ファジング",
+      "API探索(リコン)",
+      "Burp Suite / Postman",
+      "レート制限の回避"
+    ],
+    "summary": "Web APIを攻撃者の視点で検査する方法を、準備から報告まで通して解説するセキュリティ実践書。REST・GraphQLの仕組みと典型的な脆弱性を整理したうえで、検証環境の構築、Burp SuiteやPostmanなどのツールの使い方、公開情報からのAPI探索、エンドポイント分析、認証やJWTへの攻撃、ファジング、認可不備(BOLA/BFLA)、マスアサインメント、インジェクション、防御回避などを演習用の脆弱なアプリで手を動かして学ぶ。攻撃手法を知ることで、設計・実装時にどこを守るべきかが具体的になる。脆弱性診断の担当者だけでなく、APIを開発するバックエンドエンジニアにも有用。",
+    "level": "中級",
+    "related_fields": [
+      "Webアプリケーション開発",
+      "API設計",
+      "情報セキュリティマネジメント"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「ハッキングAPI」、副題、COREY BALL 著/石川朝久 訳/技術監修者2名、O'REILLY(No Starch Press由来の装丁)を確認。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032705948",
+      "https://scrapbox.io/mrsekut-p/%E3%80%8E%E3%83%8F%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0API%E3%80%8F"
+    ]
+  },
+  {
+    "title": "詳説 データベース",
+    "subtitle": "ストレージエンジンと分散データシステムの仕組み",
+    "original_title": "Database Internals: A Deep Dive into How Distributed Data Systems Work",
+    "authors": [
+      "Alex Petrov"
+    ],
+    "translators": [
+      "小林隆浩(監訳)",
+      "成田昇司"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2021,
+    "isbn13": "9784873119540",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 10
+    },
+    "category": "データベース・データ基盤",
+    "topics": [
+      "データベース内部構造",
+      "ストレージエンジン",
+      "分散システム",
+      "トランザクション",
+      "合意アルゴリズム",
+      "レプリケーション",
+      "データ構造"
+    ],
+    "key_concepts": [
+      "B-Tree",
+      "LSMツリー",
+      "ページ構造とバッファ管理",
+      "WALとリカバリ",
+      "同時実行制御",
+      "障害検知",
+      "リーダー選出",
+      "結果整合性とCRDT",
+      "分散トランザクション(2PC等)",
+      "Paxos / Raft"
+    ],
+    "summary": "データベースが内部でどう動いているかを、ストレージエンジンと分散システムの二部構成で掘り下げる。前半はB-Treeとその変種、ファイル・ページ構造、バッファ管理、ログ先行書き込みとリカバリ、同時実行制御、LSMツリーなど、ディスク上にデータを保持し読み書きする仕組みを扱う。後半は障害検知、リーダー選出、レプリケーションと整合性モデル、アンチエントロピー、分散トランザクション、PaxosやRaftなどの合意アルゴリズムを解説する。特定製品の使い方ではなく、多くのデータベースに共通する原理と設計上のトレードオフを論文に基づいて整理しており、DBを選定・運用・開発する上級寄りのエンジニア向け。",
+    "level": "上級",
+    "related_fields": [
+      "分散システム",
+      "アルゴリズムとデータ構造",
+      "オペレーティングシステム"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「詳説 データベース」、副題、Alex Petrov 著/小林隆浩 監訳/成田昇司 訳、O'REILLYロゴを確認。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873119540/",
+      "https://zenn.dev/tzkoba/articles/31291d71410a48"
+    ]
+  },
+  {
+    "title": "マスタリングTCP/IP 入門編",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "竹下隆史",
+      "村山公保",
+      "荒井透",
+      "苅田幸雄"
+    ],
+    "translators": [],
+    "publisher": "オーム社",
+    "published_year": 2012,
+    "isbn13": "9784274068768",
+    "edition": "第5版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 11
+    },
+    "category": "ネットワーク・セキュリティ",
+    "topics": [
+      "コンピュータネットワーク",
+      "TCP/IP",
+      "インターネットプロトコル",
+      "ルーティング",
+      "データリンク",
+      "アプリケーションプロトコル",
+      "ネットワークセキュリティ"
+    ],
+    "key_concepts": [
+      "OSI参照モデル",
+      "プロトコル階層化",
+      "イーサネット",
+      "IPアドレスとサブネット",
+      "IPv6",
+      "TCPのコネクション管理と輻輳制御",
+      "UDP",
+      "ルーティングプロトコル(RIP/OSPF/BGP)",
+      "DNS",
+      "NAT"
+    ],
+    "summary": "TCP/IPネットワークの仕組みを基礎から体系的に学ぶための、日本で最も広く読まれている入門教科書。ネットワークの基礎知識とOSI参照モデルから始め、データリンク、IP、IPに関連する技術(DNS、ARP、ICMP、DHCP、NAT)、TCPとUDP、ルーティングプロトコル、アプリケーションプロトコル、セキュリティまでを階層に沿って順に解説する。図が豊富で、各プロトコルが何のためにあり、どう連携してパケットが届くのかを全体像として掴める。写真の本は2012年刊の第5版(現行は第6版)。ネットワークを初めて体系的に学ぶ学生や、Web・インフラの土台を固めたいエンジニア向け。",
+    "level": "入門",
+    "related_fields": [
+      "インフラ運用",
+      "情報セキュリティ",
+      "分散システム"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「マスタリングTCP/IP 入門編 第5版」、竹下隆史・村山公保・荒井透・苅田幸雄 共著、Ohmshaロゴを確認。版は第5版(最新の第6版ではない)。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I023412440",
+      "https://wowma.jp/item/528178420"
+    ]
+  },
+  {
+    "title": "HTML解体新書",
+    "subtitle": "仕様から紐解く本格入門",
+    "original_title": null,
+    "authors": [
+      "太田良典",
+      "中村直樹"
+    ],
+    "translators": [],
+    "publisher": "ボーンデジタル",
+    "published_year": 2022,
+    "isbn13": "9784862465276",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 12
+    },
+    "category": "フロントエンド・UI",
+    "topics": [
+      "HTML",
+      "Web標準",
+      "アクセシビリティ",
+      "セマンティックマークアップ",
+      "WAI-ARIA",
+      "フロントエンド開発",
+      "Web仕様"
+    ],
+    "key_concepts": [
+      "HTML Living Standard",
+      "コンテンツモデル",
+      "カテゴリー",
+      "セマンティクス",
+      "アクセシビリティツリー",
+      "WAI-ARIAのロールとプロパティ",
+      "フォームコントロール",
+      "グローバル属性",
+      "アウトライン"
+    ],
+    "summary": "HTMLをタグの暗記ではなく仕様に基づいて理解するための本格的な解説書。HTML Living Standardを読み解く橋渡しを目的に、HTMLの基本概念と標準化の歴史、文法、各要素の意味とコンテンツモデル、属性、フォーム、埋め込みコンテンツなどを仕様の記述に沿って説明する。全編を通じてアクセシビリティの観点が織り込まれ、スクリーンリーダーなど支援技術でどう扱われるか、WAI-ARIAをいつどう使うべきかも丁寧に扱う。「なぜその要素を選ぶのか」を根拠をもって判断できるようになる内容で、HTMLを一通り書いたことがあるフロントエンド開発者やWeb制作者が理解を固めるのに向く。",
+    "level": "中級",
+    "related_fields": [
+      "Webアクセシビリティ",
+      "Web標準",
+      "UIデザイン"
+    ],
+    "confidence": "high",
+    "note": "黒い背表紙に「HTML解体新書 仕様から紐解く本格入門」、太田良典・中村直樹 著、ボーンデジタルのロゴを確認。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784862465276",
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032077808"
+    ]
+  },
+  {
+    "title": "実践ドメイン駆動設計",
+    "subtitle": "エリック・エヴァンスが確立した理論を実際の設計に応用する",
+    "original_title": "Implementing Domain-Driven Design",
+    "authors": [
+      "Vaughn Vernon"
+    ],
+    "translators": [
+      "髙木正弘"
+    ],
+    "publisher": "翔泳社",
+    "published_year": 2015,
+    "isbn13": "9784798131610",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 13
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ドメイン駆動設計",
+      "ソフトウェアアーキテクチャ",
+      "ドメインモデリング",
+      "イベント駆動アーキテクチャ",
+      "オブジェクト指向設計",
+      "マイクロサービス"
+    ],
+    "key_concepts": [
+      "境界づけられたコンテキスト",
+      "コンテキストマップ",
+      "ユビキタス言語",
+      "集約の設計ルール",
+      "ドメインイベント",
+      "エンティティと値オブジェクト",
+      "リポジトリ",
+      "ヘキサゴナルアーキテクチャ",
+      "CQRS",
+      "イベントソーシング"
+    ],
+    "summary": "エリック・エヴァンスのDDDを実際のシステムにどう実装するかを具体的に示した、通称「IDDD」「赤本」。架空のSaaS開発チームの失敗と改善を題材に、まず戦略的設計(ドメインとサブドメイン、境界づけられたコンテキスト、コンテキストマップ)を重視し、続いてアーキテクチャ(ヘキサゴナル、REST、CQRS、イベント駆動)、戦術的設計(エンティティ、値オブジェクト、ドメインサービス、ドメインイベント、集約、ファクトリ、リポジトリ)、コンテキスト間の統合までをJavaコードとともに解説する。とくに集約を小さく保ち結果整合性でつなぐ設計指針が有名。DDDの概念を知ったうえで実装に落とし込みたい設計者・開発者向け。",
+    "level": "上級",
+    "related_fields": [
+      "エンタープライズアーキテクチャ",
+      "分散システム",
+      "業務システム設計"
+    ],
+    "confidence": "high",
+    "note": "黒い背表紙に「実践ドメイン駆動設計」、副題、Vaughn Vernon 著/髙木正弘 翻訳、SE(翔泳社)ロゴを確認。",
+    "sources": [
+      "https://ndlsearch.ndl.go.jp/en/books/R100000002-I026226899",
+      "https://codezine.jp/article/detail/9546"
+    ]
+  },
+  {
+    "title": "インタフェースデザインの心理学 第2版",
+    "subtitle": "ウェブやアプリに新たな視点をもたらす100の指針",
+    "original_title": "100 Things Every Designer Needs to Know About People, 2nd Edition",
+    "authors": [
+      "Susan Weinschenk"
+    ],
+    "translators": [
+      "武舎広幸",
+      "武舎るみ",
+      "阿部和也"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2021,
+    "isbn13": "9784873119458",
+    "edition": "第2版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 14
+    },
+    "category": "心理学・認知科学",
+    "topics": [
+      "認知心理学",
+      "UIデザイン",
+      "ユーザビリティ",
+      "行動科学",
+      "知覚",
+      "記憶",
+      "動機づけ",
+      "意思決定"
+    ],
+    "key_concepts": [
+      "視覚と知覚の特性",
+      "ワーキングメモリの限界",
+      "メンタルモデル",
+      "注意と選択的注意",
+      "動機づけと報酬",
+      "社会的証明",
+      "ヒューマンエラー",
+      "無意識の意思決定",
+      "段階的開示"
+    ],
+    "summary": "人がものをどう見て、読み、記憶し、考え、注意を向け、やる気を出し、感情を動かし、間違え、決断するのかを、心理学・脳科学の研究に基づく100の指針として整理した本。各項目は数ページで、知見の紹介とデザインに活かすためのポイントがセットになっている。第2版では再現性に疑義が出た研究を見直し、新しい研究結果を反映している。画面設計の流儀ではなく「人間の性質」という変わりにくい土台を扱うため、UI・Web・アプリの設計だけでなく文書やサービス全般の判断根拠として使える。デザイナーに限らず、ユーザーに触れるものを作るエンジニアやプロダクト担当にも読みやすい。",
+    "level": "入門",
+    "related_fields": [
+      "ヒューマンコンピュータインタラクション",
+      "UXデザイン",
+      "行動経済学"
+    ],
+    "confidence": "high",
+    "note": "背表紙に「インタフェースデザインの心理学 第2版」、帯に「待望の第2版」、O'REILLY。左隣に見えるベージュの面はこの本の表紙(斜めに立てかけられている)と判断。訳者名は記憶に基づき、今回の検索では未確認。",
+    "sources": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784873119458",
+      "https://books.rakuten.co.jp/rb/16658138/"
+    ]
+  },
+  {
+    "title": "Web API: The Good Parts",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "水野貴明"
+    ],
+    "translators": [],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2014,
+    "isbn13": "9784873116860",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 15
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "Web API設計",
+      "REST",
+      "HTTP",
+      "APIバージョニング",
+      "APIセキュリティ",
+      "バックエンド開発"
+    ],
+    "key_concepts": [
+      "エンドポイント(URI)設計",
+      "HTTPメソッドとステータスコード",
+      "レスポンスデータ設計",
+      "ページネーション",
+      "OAuth 2.0",
+      "キャッシュ制御",
+      "メディアタイプ",
+      "バージョニング",
+      "レートリミット",
+      "HATEOAS"
+    ],
+    "summary": "公開・非公開を問わずWeb APIを設計するときの「美しい」作法を、実在サービスの事例を比較しながらまとめた本。エンドポイントの命名、HTTPメソッドの使い分け、クエリパラメータ、レスポンスのデータ構造とエラー表現、ステータスコードやキャッシュ、メディアタイプといったHTTP仕様の活用、設計変更に備えるバージョニング、認証やレートリミットを含む堅牢化までを順に扱う。厳密なRESTの理論より、デファクトに沿って利用者が迷わないAPIにするという実用的な判断基準を示す。約200ページと短く、初めてAPIを設計するバックエンド/モバイル連携の開発者が最初に読むのに適している。",
+    "level": "中級",
+    "related_fields": [
+      "Webアプリケーション開発",
+      "ネットワークプロトコル",
+      "情報セキュリティ"
+    ],
+    "confidence": "high",
+    "note": "ターコイズ色の背表紙に「Web API: The Good Parts」、著者名、O'REILLYロゴを確認。",
+    "sources": [
+      "https://www.oreilly.com/library/view/-/9784873116860/",
+      "https://www.oreilly.com/library/view/web-api-the/9784873116860/colophon.xhtml"
+    ]
+  },
+  {
+    "title": "プログラミング言語 Ruby",
+    "subtitle": null,
+    "original_title": "The Ruby Programming Language",
+    "authors": [
+      "David Flanagan",
+      "まつもとゆきひろ"
+    ],
+    "translators": [
+      "卜部昌平(監訳)",
+      "長尾高弘"
+    ],
+    "publisher": "オライリー・ジャパン",
+    "published_year": 2009,
+    "isbn13": "9784873113944",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 16
+    },
+    "category": "プログラミング言語・技法",
+    "topics": [
+      "Ruby",
+      "プログラミング言語仕様",
+      "オブジェクト指向プログラミング",
+      "メタプログラミング",
+      "関数型プログラミング",
+      "動的型付け言語"
+    ],
+    "key_concepts": [
+      "字句構造",
+      "データ型とオブジェクト",
+      "式と演算子",
+      "ブロック・Proc・ラムダ",
+      "クロージャ",
+      "クラスとモジュール(Mixin)",
+      "リフレクション",
+      "method_missing",
+      "DSL",
+      "Ruby 1.8 / 1.9"
+    ],
+    "summary": "Rubyの作者まつもとゆきひろと、JavaScript本で知られるDavid Flanaganによる、言語仕様の包括的な解説書。字句構造、データ型、式と演算子、文と制御構造、メソッド・Proc・ラムダ・クロージャ、クラスとモジュール、リフレクションとメタプログラミング、標準プラットフォーム、実行環境までを、言語の定義に近い厳密さで順に説明する。対象はRuby 1.8と1.9で、現行バージョンとは差分があるものの、ブロックやオブジェクトモデル、メタプログラミングといった言語の中核の理解には今も通用する。入門書ではなく、他言語の経験者やRubyを使っている人が挙動を根本から理解するための一冊。",
+    "level": "中級",
+    "related_fields": [
+      "プログラミング言語理論",
+      "Webアプリケーション開発",
+      "ソフトウェア設計"
+    ],
+    "confidence": "high",
+    "note": "マゼンタの背表紙に「プログラミング言語 Ruby」、David Flanagan・まつもとゆきひろ 著/卜部昌平 監訳/長尾高弘 訳、O'REILLYロゴを確認。ISBNは記憶に基づく値で、今回の検索では番号そのものは未確認(チェックディジットは正しい)。",
+    "sources": [
+      "https://ci.nii.ac.jp/ncid/BA88830301",
+      "https://www.oreilly.com/library/view/the-ruby-programming/9780596516178/"
+    ]
+  },
+  {
+    "title": "[改訂第5版] LaTeX2ε美文書作成入門",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "奥村晴彦"
+    ],
+    "translators": [],
+    "publisher": "技術評論社",
+    "published_year": 2010,
+    "isbn13": "9784774143194",
+    "edition": "改訂第5版",
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 17
+    },
+    "category": "文章・コミュニケーション",
+    "topics": [
+      "LaTeX",
+      "組版",
+      "文書作成",
+      "数式組版",
+      "タイポグラフィ",
+      "学術論文執筆"
+    ],
+    "key_concepts": [
+      "TeX / LaTeX2ε",
+      "pLaTeX",
+      "数式の書き方",
+      "表組み",
+      "図表の配置",
+      "相互参照",
+      "BibTeX(文献データベース)",
+      "フォント",
+      "ページレイアウト",
+      "スタイルファイル",
+      "TeXworks"
+    ],
+    "summary": "日本語でLaTeXを使うための定番入門書・リファレンス。TeXの導入と基本操作から、文書構造、数式、表、図の取り込みと配置、相互参照、文献データベース、索引、フォント、ページレイアウト、スタイルファイルの作り方、スライド作成までを網羅し、単にコマンドを並べるのではなく「美しい文書」にするための組版上の考え方も説明する。写真の本は2010年刊の改訂第5版で、付録DVD-ROMが付き、エディタとしてTeXworksを採用した版(現行は改訂第9版)。環境構築に関する記述は古いが、数式や組版の基礎は変わらない。論文・レポート・技術文書を書く学生や研究者、エンジニア向け。",
+    "level": "入門",
+    "related_fields": [
+      "学術出版",
+      "タイポグラフィ",
+      "技術文書作成"
+    ],
+    "confidence": "high",
+    "note": "銀灰色の背表紙に「改訂第5版」の丸いラベル、「LaTeX2ε美文書作成入門」、奥村晴彦 著、技術評論社を確認。版は改訂第5版。",
+    "sources": [
+      "https://ci.nii.ac.jp/ncid/BB02562396",
+      "https://gihyo.jp/book/pickup/2010/0058"
+    ]
+  },
+  {
+    "title": "はじめてのUIデザイン",
+    "subtitle": null,
+    "original_title": null,
+    "authors": [
+      "池田拓司",
+      "宇野雄",
+      "上ノ郷谷太一",
+      "坪田朋",
+      "元山和之",
+      "吉竹遼"
+    ],
+    "translators": [],
+    "publisher": "PEAKS",
+    "published_year": null,
+    "isbn13": null,
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 18
+    },
+    "category": "フロントエンド・UI",
+    "topics": [
+      "UIデザイン",
+      "情報設計",
+      "インタラクションデザイン",
+      "モバイルアプリデザイン",
+      "プロトタイピング",
+      "デザインプロセス",
+      "デザインシステム"
+    ],
+    "key_concepts": [
+      "UIデザインの役割と歴史",
+      "情報設計",
+      "UIコンポーネント",
+      "ビジュアルデザイン",
+      "インタラクション",
+      "プロトタイピング",
+      "デザイナーとエンジニアの協業",
+      "サービス開発におけるデザインの進め方"
+    ],
+    "summary": "日本のWebサービス企業で活躍するデザイナー6名が、UIデザインをこれから学ぶ人のために基礎を分担執筆した入門書。クラウドファンディングで出版を行うPEAKSから刊行された。UIデザインとは何か、その歴史と役割から始め、情報設計、UIを構成する要素と使い分け、ビジュアル面の考え方、インタラクション、プロトタイピングと検証、開発チームの中での進め方までを、特定ツールの操作ではなく考え方中心に解説する。現場の実感に基づく記述が多く、全体像を短時間で掴める。デザイナー志望者のほか、UIを自分で判断する必要のあるエンジニアやプロダクト担当者にも向く。",
+    "level": "入門",
+    "related_fields": [
+      "UXデザイン",
+      "ヒューマンコンピュータインタラクション",
+      "プロダクトマネジメント"
+    ],
+    "confidence": "medium",
+    "note": "白い背表紙にピンクの文字で「はじめてのUIデザイン」、著者6名(上ノ郷谷太一、元山和之、宇野雄 ほかが読める)、PEAKSロゴを確認。本の特定自体は確実だが、初版(2016〜17年頃)か「改訂版」(2019年)かは背表紙から判別できず、刊行年・ISBNは null とした。",
+    "sources": [
+      "https://dev.classmethod.jp/articles/ui_design_bookreview",
+      "https://dev.classmethod.jp/articles/ui_bookreview/",
+      "https://scrapbox.io/1000ch/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEUI%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
+    ]
+  },
+  {
+    "title": "Clean Agile",
+    "subtitle": "基本に立ち戻れ",
+    "original_title": "Clean Agile: Back to Basics",
+    "authors": [
+      "Robert C. Martin"
+    ],
+    "translators": [
+      "角征典",
+      "角谷信太郎"
+    ],
+    "publisher": "アスキードワンゴ(ドワンゴ発行/KADOKAWA発売)",
+    "published_year": 2020,
+    "isbn13": "9784048930741",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 19
+    },
+    "category": "開発プロセス・アジャイル",
+    "topics": [
+      "アジャイル開発",
+      "エクストリームプログラミング",
+      "ソフトウェアクラフトマンシップ",
+      "チーム開発",
+      "テスト駆動開発",
+      "プロジェクトマネジメント"
+    ],
+    "key_concepts": [
+      "アジャイルマニフェスト",
+      "鉄十字(品質・速度・費用・完成の四すくみ)",
+      "サークルオブライフ",
+      "ビジネスプラクティス",
+      "チームプラクティス",
+      "テクニカルプラクティス",
+      "受け入れテスト",
+      "持続可能なペース",
+      "クラフトマンシップ"
+    ],
+    "summary": "アジャイルマニフェストの起草者の一人であるRobert C. Martin(アンクル・ボブ)が、アジャイルは本来何だったのかを当事者として語り直した本。大規模化や認定ビジネスで肥大化した現状に対し、アジャイルは小さなチームが小さなことをうまくやるための規律である、と原点に戻ることを主張する。XPの「サークルオブライフ」に沿って、計画ゲームや小さなリリースなどのビジネスプラクティス、メタファーや持続可能なペースなどのチームプラクティス、TDD・リファクタリング・ペアプログラミングなどの技術プラクティスを解説し、クラフトマンシップへつなぐ。アジャイルを実践中、またはこれから導入するエンジニアとマネージャー向け。",
+    "level": "入門",
+    "related_fields": [
+      "ソフトウェア工学",
+      "プロジェクトマネジメント",
+      "組織論"
+    ],
+    "confidence": "high",
+    "note": "黒い背表紙に「Clean Agile 基本に立ち戻れ」、Robert C. Martin 著/角征典・角谷信太郎 訳、ASCII DWANGOロゴを確認。",
+    "sources": [
+      "https://www.kadokawa.co.jp/product/302007001102/",
+      "https://www.hanmoto.com/bd/isbn/9784048930741"
+    ]
+  },
+  {
+    "title": "Clean Architecture",
+    "subtitle": "達人に学ぶソフトウェアの構造と設計",
+    "original_title": "Clean Architecture: A Craftsman's Guide to Software Structure and Design",
+    "authors": [
+      "Robert C. Martin"
+    ],
+    "translators": [
+      "角征典",
+      "髙木正弘"
+    ],
+    "publisher": "アスキードワンゴ(ドワンゴ発行/KADOKAWA発売)",
+    "published_year": 2018,
+    "isbn13": "9784048930659",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 20
+    },
+    "category": "ソフトウェア設計・アーキテクチャ",
+    "topics": [
+      "ソフトウェアアーキテクチャ",
+      "設計原則",
+      "オブジェクト指向設計",
+      "依存関係管理",
+      "コンポーネント設計",
+      "保守性"
+    ],
+    "key_concepts": [
+      "SOLID原則",
+      "依存性逆転の原則",
+      "依存性のルール",
+      "コンポーネントの凝集性・結合の原則",
+      "境界線",
+      "エンティティとユースケース",
+      "クリーンアーキテクチャ(同心円図)",
+      "Humble Object",
+      "叫ぶアーキテクチャ",
+      "詳細(DB・Web・フレームワーク)の後回し"
+    ],
+    "summary": "ソフトウェアアーキテクチャの目的は、システムの構築と保守に必要な人的コストを最小にすることだ、という定義から出発し、時代や技術に左右されない設計の原則を説く。構造化・オブジェクト指向・関数型という三つのパラダイムを制約として捉え直し、SOLID原則、コンポーネントの凝集と結合の原則へ進み、ビジネスルールを中心に置いて依存を内側だけに向ける「クリーンアーキテクチャ」を示す。データベースやWeb、フレームワークは決定を遅らせるべき「詳細」とされる。実装手順書ではなく設計思想の本で、有名な同心円図の背後にある理由を理解したい設計者・中級以上の開発者向け。",
+    "level": "中級",
+    "related_fields": [
+      "ソフトウェア工学",
+      "オブジェクト指向設計",
+      "ドメイン駆動設計"
+    ],
+    "confidence": "high",
+    "note": "黒い背表紙に「Clean Architecture 達人に学ぶソフトウェアの構造と設計」、Robert C. Martin 著/角征典・高木正弘 訳、ASCII DWANGOロゴを確認。下端にロゴが二重に見えるのは帯がずれているため。",
+    "sources": [
+      "https://www.kadokawa.co.jp/product/301806000678/",
+      "https://ci.nii.ac.jp/ncid/BB26545198"
+    ]
+  },
+  {
+    "title": "Clean Coder",
+    "subtitle": "プロフェッショナルプログラマへの道",
+    "original_title": "The Clean Coder: A Code of Conduct for Professional Programmers",
+    "authors": [
+      "Robert C. Martin"
+    ],
+    "translators": [
+      "角征典"
+    ],
+    "publisher": "アスキードワンゴ(ドワンゴ発行/KADOKAWA発売)",
+    "published_year": 2018,
+    "isbn13": "9784048930642",
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 21
+    },
+    "category": "思考法・仕事術",
+    "topics": [
+      "プロフェッショナリズム",
+      "職業倫理",
+      "ソフトウェアクラフトマンシップ",
+      "見積もり",
+      "時間管理",
+      "テスト駆動開発",
+      "コミュニケーション"
+    ],
+    "key_concepts": [
+      "「ノー」と言う/「イエス」と言う",
+      "コミットメントの言葉",
+      "コーディング時の集中とフロー",
+      "TDDの三原則",
+      "練習(カタ)",
+      "見積もり(PERT・三点見積もり)",
+      "プレッシャーへの対処",
+      "メンタリングと徒弟制度"
+    ],
+    "summary": "コードの書き方ではなく、プログラマーが職業人としてどう振る舞うべきかを論じた本。著者自身の数々の失敗談をもとに、責任を取るとはどういうことか、無理な要求に「ノー」と言うことと約束した「イエス」を守ること、集中とコンディション管理、TDDと練習の習慣、受け入れテスト、時間管理、確率としての見積もり、プレッシャー下での規律、チームや後進育成への関わり方を語る。主張は断定的で好みは分かれるが、プロとしての規範を自分なりに考える材料になる。写真の本はアスキードワンゴから2018年に出た新装版。経験年数を問わず、仕事への姿勢を見直したい開発者向け。",
+    "level": "入門",
+    "related_fields": [
+      "職業倫理",
+      "プロジェクトマネジメント",
+      "キャリア開発"
+    ],
+    "confidence": "high",
+    "note": "黒い背表紙に「Clean Coder(クリーンコーダー) プロフェッショナルプログラマへの道」、Robert C. Martin 著/角征典 訳、ASCII DWANGOロゴを確認。ロゴから2012年のアスキー・メディアワークス版ではなく2018年版と判断。",
+    "sources": [
+      "https://www.kadokawa.co.jp/product/301806000677/",
+      "https://ci.nii.ac.jp/ncid/BB0846935X"
+    ]
+  },
+  {
+    "title": "The BDD Books - Discovery (Japanese Edition)",
+    "subtitle": "BDD/ATDDの第1ステップ：具体例を使って振る舞いを探索する",
+    "original_title": "The BDD Books - Discovery: Explore behaviour using examples",
+    "authors": [
+      "Gáspár Nagy",
+      "Seb Rose"
+    ],
+    "translators": [
+      "風間裕也 (Yuya Kazama)"
+    ],
+    "publisher": "Leanpub(著者による自主出版/紙版はオンデマンド印刷)",
+    "published_year": null,
+    "isbn13": null,
+    "edition": null,
+    "location": {
+      "photo": "img1",
+      "shelf": "bottom",
+      "position": 22
+    },
+    "category": "テスト・品質",
+    "topics": [
+      "振る舞い駆動開発",
+      "受け入れテスト駆動開発",
+      "要件定義",
+      "実例による仕様",
+      "アジャイルテスト",
+      "チームコラボレーション"
+    ],
+    "key_concepts": [
+      "BDDの3つのプラクティス(発見・定式化・自動化)",
+      "実例マッピング(Example Mapping)",
+      "ルールと具体例",
+      "要件ワークショップ",
+      "スリーアミーゴス",
+      "ユビキタス言語",
+      "生きたドキュメント",
+      "構造化された会話"
+    ],
+    "summary": "SpecFlowの作者Gáspár NagyとCucumber関連書の著者Seb Roseによる、BDD(振る舞い駆動開発)シリーズの第1巻の日本語版。BDDを「発見・定式化・自動化」の3段階に分け、本書は最初の発見フェーズだけを扱う。ビジネス・開発・テストの立場の人が集まり、具体例を使って期待される振る舞いとルールを洗い出す進め方を、実例マッピングなどの手法とワークショップの場面描写を通じて説明する。ツールやGherkin記法の話はほぼなく、要件の誤解を実装前に減らすための会話の設計が主題。薄くて読みやすく、開発者・テスター・プロダクトオーナーなど、仕様づくりに関わる人全般に向く。",
+    "level": "入門",
+    "related_fields": [
+      "要求工学",
+      "ソフトウェアテスト",
+      "アジャイル開発"
+    ],
+    "confidence": "medium",
+    "note": "右端の淡い水色の細い背表紙(ヒントで「不明」とされていた1冊)。上部に「THE BDD BOOKS: Discovery (Japanese Edition)」、下部に「Gáspár Nagy・Seb Rose」と読めるため本の特定は確実。訳者名は Leanpub 掲載の Yuya Kazama(風間裕也)による。日本語版の刊行年・紙版ISBNは確認できなかったため null。",
+    "sources": [
+      "https://leanpub.com/bddbooks-discovery-jp/",
+      "https://leanpub.com/bddbooks-discovery"
+    ]
+  }
+]

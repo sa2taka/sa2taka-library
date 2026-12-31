@@ -1,0 +1,642 @@
+[
+ {
+  "id": "se",
+  "name": "ソフトウェア工学",
+  "fields": [
+   {
+    "id": "se.arch",
+    "name": "ソフトウェアアーキテクチャ",
+    "desc": "アーキテクチャスタイル、トレードオフ分析、進化的設計、マイクロサービス"
+   },
+   {
+    "id": "se.design",
+    "name": "設計原則・モジュール設計",
+    "desc": "結合と凝集、オブジェクト指向設計、設計パターン"
+   },
+   {
+    "id": "se.ddd",
+    "name": "ドメインモデリング",
+    "desc": "ドメイン駆動設計、業務モデルの表現"
+   },
+   {
+    "id": "se.codeq",
+    "name": "コード品質・リファクタリング",
+    "desc": "可読性、保守性、技術的負債、レガシー改善"
+   },
+   {
+    "id": "se.testing",
+    "name": "テスト・品質保証",
+    "desc": "単体テスト、テスト自動化、TDD、E2E"
+   },
+   {
+    "id": "se.api",
+    "name": "API設計",
+    "desc": "Web API、インターフェース契約"
+   },
+   {
+    "id": "se.process",
+    "name": "開発プロセス・アジャイル",
+    "desc": "スクラム、XP、カンバン、見積もり"
+   },
+   {
+    "id": "se.req",
+    "name": "要求・仕様",
+    "desc": "BDD、要件定義、仕様記述"
+   },
+   {
+    "id": "se.collab",
+    "name": "協働・レビュー・文書化",
+    "desc": "コードレビュー、技術文書、開発者体験"
+   },
+   {
+    "id": "se.craft",
+    "name": "職業観・プロ意識",
+    "desc": "ソフトウェア職人気質、エンジニアの習慣"
+   }
+  ]
+ },
+ {
+  "id": "pl",
+  "name": "プログラミング言語",
+  "fields": [
+   {
+    "id": "pl.lang",
+    "name": "個別言語の習熟",
+    "desc": "Ruby、TypeScript、Pythonなど"
+   },
+   {
+    "id": "pl.fp",
+    "name": "関数型プログラミング",
+    "desc": "不変性、合成、代数的データ型"
+   },
+   {
+    "id": "pl.types",
+    "name": "型システム・言語理論",
+    "desc": "型理論、意味論"
+   },
+   {
+    "id": "pl.compiler",
+    "name": "言語処理系",
+    "desc": "コンパイラ、インタプリタ、VM"
+   },
+   {
+    "id": "pl.concurrency",
+    "name": "並行・並列プログラミング",
+    "desc": "スレッド、非同期、アクターモデル"
+   },
+   {
+    "id": "pl.lowlevel",
+    "name": "低レイヤ・システムプログラミング",
+    "desc": "C/Rust、メモリ管理、組込み"
+   }
+  ]
+ },
+ {
+  "id": "cs",
+  "name": "計算機科学の基礎",
+  "fields": [
+   {
+    "id": "cs.algo",
+    "name": "アルゴリズムとデータ構造",
+    "desc": "計算量、探索、グラフ"
+   },
+   {
+    "id": "cs.theory",
+    "name": "計算理論",
+    "desc": "オートマトン、計算可能性、複雑性"
+   },
+   {
+    "id": "cs.os",
+    "name": "オペレーティングシステム",
+    "desc": "プロセス、メモリ、ファイルシステム"
+   },
+   {
+    "id": "cs.hw",
+    "name": "コンピュータアーキテクチャ・ハードウェア",
+    "desc": "CPU、論理回路、HDL"
+   },
+   {
+    "id": "cs.net",
+    "name": "ネットワーク",
+    "desc": "TCP/IP、ルーティング、プロトコル"
+   },
+   {
+    "id": "cs.dist",
+    "name": "分散システム",
+    "desc": "合意、レプリケーション、一貫性"
+   },
+   {
+    "id": "cs.dbint",
+    "name": "データベース内部",
+    "desc": "ストレージエンジン、トランザクション"
+   },
+   {
+    "id": "cs.signal",
+    "name": "信号処理・電気電子",
+    "desc": "ディジタル信号処理、回路"
+   },
+   {
+    "id": "cs.formal",
+    "name": "形式手法・検証",
+    "desc": "モデル検査、証明"
+   },
+   {
+    "id": "cs.graphics",
+    "name": "グラフィックス・ゲーム技術",
+    "desc": "レンダリング、物理、ゲームエンジン"
+   }
+  ]
+ },
+ {
+  "id": "ops",
+  "name": "インフラ・運用",
+  "fields": [
+   {
+    "id": "ops.cloud",
+    "name": "クラウド基盤",
+    "desc": "AWS/GCP、サーバーレス、IaC"
+   },
+   {
+    "id": "ops.container",
+    "name": "コンテナ・オーケストレーション",
+    "desc": "Docker、Kubernetes"
+   },
+   {
+    "id": "ops.obs",
+    "name": "可観測性・監視",
+    "desc": "ログ、メトリクス、トレース"
+   },
+   {
+    "id": "ops.sre",
+    "name": "信頼性・運用",
+    "desc": "SRE、インシデント対応、運用設計"
+   },
+   {
+    "id": "ops.perf",
+    "name": "パフォーマンス",
+    "desc": "計測、チューニング、キャパシティ"
+   },
+   {
+    "id": "ops.cicd",
+    "name": "デリバリー・DevOps",
+    "desc": "CI/CD、デプロイ戦略"
+   }
+  ]
+ },
+ {
+  "id": "data",
+  "name": "データ",
+  "fields": [
+   {
+    "id": "data.sql",
+    "name": "RDB・SQL",
+    "desc": "クエリ、スキーマ設計、PostgreSQL"
+   },
+   {
+    "id": "data.modeling",
+    "name": "データモデリング",
+    "desc": "論理設計、ディメンショナルモデリング"
+   },
+   {
+    "id": "data.dataeng",
+    "name": "データ基盤",
+    "desc": "パイプライン、データメッシュ、ガバナンス"
+   },
+   {
+    "id": "data.search",
+    "name": "検索・情報検索",
+    "desc": "全文検索、ベクトル検索、ランキング"
+   },
+   {
+    "id": "data.analytics",
+    "name": "データ分析・可視化",
+    "desc": "BI、指標設計、ダッシュボード"
+   }
+  ]
+ },
+ {
+  "id": "sec",
+  "name": "セキュリティ",
+  "fields": [
+   {
+    "id": "sec.websec",
+    "name": "Webセキュリティ",
+    "desc": "ブラウザ、XSS/CSRF、APIセキュリティ"
+   },
+   {
+    "id": "sec.crypto",
+    "name": "暗号・PKI",
+    "desc": "TLS、証明書、暗号プロトコル"
+   },
+   {
+    "id": "sec.netsec",
+    "name": "ネットワーク防御",
+    "desc": "ゼロトラスト、境界防御"
+   },
+   {
+    "id": "sec.infrasec",
+    "name": "基盤セキュリティ",
+    "desc": "コンテナ、クラウド、OS"
+   },
+   {
+    "id": "sec.offsec",
+    "name": "攻撃技法・検査",
+    "desc": "ペネトレーションテスト、脆弱性診断"
+   },
+   {
+    "id": "sec.blockchain",
+    "name": "ブロックチェーン",
+    "desc": "スマートコントラクト、分散台帳"
+   },
+   {
+    "id": "sec.secmgmt",
+    "name": "セキュリティ運用・統制",
+    "desc": "脅威モデリング、プライバシー、監査"
+   }
+  ]
+ },
+ {
+  "id": "ai",
+  "name": "AI・データサイエンス",
+  "fields": [
+   {
+    "id": "ai.ml",
+    "name": "機械学習",
+    "desc": "教師あり学習、評価、特徴量"
+   },
+   {
+    "id": "ai.dl",
+    "name": "深層学習",
+    "desc": "ニューラルネット、最適化"
+   },
+   {
+    "id": "ai.llm",
+    "name": "LLM・生成AI",
+    "desc": "プロンプト、RAG、エージェント"
+   },
+   {
+    "id": "ai.stats",
+    "name": "統計・因果推論",
+    "desc": "推定、検定、因果グラフ"
+   },
+   {
+    "id": "ai.mlops",
+    "name": "ML運用・データ作成",
+    "desc": "アノテーション、実験管理"
+   },
+   {
+    "id": "ai.nlpcv",
+    "name": "言語・画像処理",
+    "desc": "自然言語処理、コンピュータビジョン"
+   }
+  ]
+ },
+ {
+  "id": "fe",
+  "name": "フロントエンド・UI/UX",
+  "fields": [
+   {
+    "id": "fe.webstd",
+    "name": "Web標準",
+    "desc": "HTML、CSS、ブラウザ仕様"
+   },
+   {
+    "id": "fe.fefw",
+    "name": "フロントエンド実装",
+    "desc": "React、Next.js、コンポーネント設計"
+   },
+   {
+    "id": "fe.ui",
+    "name": "UIデザイン",
+    "desc": "画面設計、インタラクション、デザインシステム"
+   },
+   {
+    "id": "fe.ux",
+    "name": "UX・ユーザー理解",
+    "desc": "ユーザーリサーチ、ユーザビリティ"
+   },
+   {
+    "id": "fe.visual",
+    "name": "ビジュアルデザイン",
+    "desc": "タイポグラフィ、レイアウト、組版"
+   },
+   {
+    "id": "fe.a11y",
+    "name": "アクセシビリティ",
+    "desc": "WCAG、支援技術"
+   },
+   {
+    "id": "fe.mobile",
+    "name": "モバイルアプリ",
+    "desc": "iOS、Android"
+   }
+  ]
+ },
+ {
+  "id": "org",
+  "name": "組織・マネジメント",
+  "fields": [
+   {
+    "id": "org.em",
+    "name": "エンジニアリングマネジメント",
+    "desc": "1on1、評価、チーム運営"
+   },
+   {
+    "id": "org.lead",
+    "name": "リーダーシップ",
+    "desc": "ビジョン、意思決定、影響力"
+   },
+   {
+    "id": "org.orgdesign",
+    "name": "組織設計・組織文化",
+    "desc": "チームトポロジー、心理的安全性"
+   },
+   {
+    "id": "org.career",
+    "name": "技術キャリア",
+    "desc": "スタッフエンジニア、専門性の伸ばし方"
+   },
+   {
+    "id": "org.hiring",
+    "name": "採用・人材育成",
+    "desc": "面接、オンボーディング、育成"
+   },
+   {
+    "id": "org.pm",
+    "name": "プロジェクトマネジメント",
+    "desc": "計画、リスク、進行管理"
+   },
+   {
+    "id": "org.goals",
+    "name": "目標管理・計測",
+    "desc": "OKR、指標の功罪"
+   }
+  ]
+ },
+ {
+  "id": "biz",
+  "name": "プロダクト・ビジネス",
+  "fields": [
+   {
+    "id": "biz.product",
+    "name": "プロダクトマネジメント",
+    "desc": "顧客課題、ロードマップ"
+   },
+   {
+    "id": "biz.startup",
+    "name": "スタートアップ・事業開発",
+    "desc": "リーン、仮説検証"
+   },
+   {
+    "id": "biz.marketing",
+    "name": "マーケティング・営業",
+    "desc": "顧客獲得、営業プロセス"
+   },
+   {
+    "id": "biz.strategy",
+    "name": "経営戦略",
+    "desc": "競争戦略、ビジネスモデル"
+   },
+   {
+    "id": "biz.finance",
+    "name": "会計・ファイナンス",
+    "desc": "財務諸表、投資、資金調達"
+   },
+   {
+    "id": "biz.econ",
+    "name": "経済学",
+    "desc": "ミクロ、マクロ、ゲーム理論"
+   },
+   {
+    "id": "biz.law",
+    "name": "法務・知財",
+    "desc": "契約、著作権、規制"
+   }
+  ]
+ },
+ {
+  "id": "think",
+  "name": "思考・仕事術",
+  "fields": [
+   {
+    "id": "think.logic",
+    "name": "論理的思考・推論",
+    "desc": "演繹・帰納・アブダクション、ロジカルシンキング"
+   },
+   {
+    "id": "think.problem",
+    "name": "問題解決・仮説思考",
+    "desc": "イシュー設定、解像度"
+   },
+   {
+    "id": "think.productivity",
+    "name": "生産性・時間管理",
+    "desc": "集中、優先順位、習慣"
+   },
+   {
+    "id": "think.writing",
+    "name": "文章・ライティング",
+    "desc": "作文技術、論文、箇条書き"
+   },
+   {
+    "id": "think.comm",
+    "name": "コミュニケーション・会議",
+    "desc": "対話、説明、ファシリテーション"
+   },
+   {
+    "id": "think.decision",
+    "name": "意思決定・確率的思考",
+    "desc": "不確実性、失敗からの学習"
+   },
+   {
+    "id": "think.learning",
+    "name": "学習法・読書術",
+    "desc": "知識獲得、独学"
+   }
+  ]
+ },
+ {
+  "id": "psy",
+  "name": "心理・認知",
+  "fields": [
+   {
+    "id": "psy.cog",
+    "name": "認知心理・バイアス",
+    "desc": "認知バイアス、判断、注意"
+   },
+   {
+    "id": "psy.motiv",
+    "name": "動機づけ・行動変容",
+    "desc": "モチベーション、マインドセット、習慣"
+   },
+   {
+    "id": "psy.social",
+    "name": "社会心理・対人関係",
+    "desc": "影響、援助要請、内向性"
+   },
+   {
+    "id": "psy.neuro",
+    "name": "脳科学",
+    "desc": "神経科学、脳の計算"
+   },
+   {
+    "id": "psy.langcog",
+    "name": "言語と認知",
+    "desc": "ことばと思考、意味"
+   },
+   {
+    "id": "psy.persona",
+    "name": "性格・強み",
+    "desc": "性格類型、資質"
+   },
+   {
+    "id": "psy.mental",
+    "name": "メンタルヘルス・健康",
+    "desc": "ストレス、疲労、食と身体"
+   }
+  ]
+ },
+ {
+  "id": "hum",
+  "name": "人文・社会",
+  "fields": [
+   {
+    "id": "hum.westphil",
+    "name": "西洋哲学",
+    "desc": "古代から近現代、ドイツ観念論"
+   },
+   {
+    "id": "hum.eastphil",
+    "name": "東洋思想",
+    "desc": "中国思想、インド、日本"
+   },
+   {
+    "id": "hum.epist",
+    "name": "科学哲学・認識論",
+    "desc": "知識、暗黙知、心の哲学"
+   },
+   {
+    "id": "hum.ethics",
+    "name": "倫理・政治哲学",
+    "desc": "善、正義、公共性"
+   },
+   {
+    "id": "hum.history",
+    "name": "歴史",
+    "desc": "世界史、日本史"
+   },
+   {
+    "id": "hum.religion",
+    "name": "宗教",
+    "desc": "宗教史、神学"
+   },
+   {
+    "id": "hum.literature",
+    "name": "文学・創作論",
+    "desc": "小説技法、批評"
+   },
+   {
+    "id": "hum.linguistics",
+    "name": "言語学",
+    "desc": "文法、意味論、語用論"
+   },
+   {
+    "id": "hum.sociology",
+    "name": "社会学・文化人類学",
+    "desc": "社会構造、異文化"
+   },
+   {
+    "id": "hum.politics",
+    "name": "政治・国際関係",
+    "desc": "制度、地政学"
+   },
+   {
+    "id": "hum.arts",
+    "name": "芸術・音楽",
+    "desc": "美術、音楽、映画"
+   },
+   {
+    "id": "hum.education",
+    "name": "教育",
+    "desc": "教授法、学習科学"
+   }
+  ]
+ },
+ {
+  "id": "sci",
+  "name": "数学・自然科学",
+  "fields": [
+   {
+    "id": "sci.math",
+    "name": "数学",
+    "desc": "代数、解析、数論"
+   },
+   {
+    "id": "sci.prob",
+    "name": "確率・統計の数理",
+    "desc": "確率論、数理統計"
+   },
+   {
+    "id": "sci.category",
+    "name": "離散数学・圏論",
+    "desc": "論理、集合、圏"
+   },
+   {
+    "id": "sci.physics",
+    "name": "物理学",
+    "desc": "力学、量子、宇宙"
+   },
+   {
+    "id": "sci.chem",
+    "name": "化学・材料",
+    "desc": "物質、反応"
+   },
+   {
+    "id": "sci.bio",
+    "name": "生物・進化",
+    "desc": "進化、遺伝、生態"
+   },
+   {
+    "id": "sci.medicine",
+    "name": "医学・栄養",
+    "desc": "疾患、栄養、公衆衛生"
+   },
+   {
+    "id": "sci.earth",
+    "name": "地球・環境",
+    "desc": "気候、エネルギー"
+   }
+  ]
+ },
+ {
+  "id": "fun",
+  "name": "娯楽",
+  "fields": [
+   {
+    "id": "fun.sf",
+    "name": "SF",
+    "desc": ""
+   },
+   {
+    "id": "fun.mystery",
+    "name": "ミステリ・ホラー",
+    "desc": ""
+   },
+   {
+    "id": "fun.puzzle",
+    "name": "パズル・謎解き",
+    "desc": "水平思考、脱出ゲーム"
+   },
+   {
+    "id": "fun.manga",
+    "name": "漫画",
+    "desc": ""
+   },
+   {
+    "id": "fun.fiction",
+    "name": "その他の小説・読み物",
+    "desc": ""
+   }
+  ]
+ }
+]

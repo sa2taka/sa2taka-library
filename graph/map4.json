@@ -1,0 +1,767 @@
+{
+ "b181": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   },
+   {
+    "id": "think.problem",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b182": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   },
+   {
+    "id": "sci.physics",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b183": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   },
+   {
+    "id": "sci.physics",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b184": {
+  "fields": [
+   {
+    "id": "sci.category",
+    "w": 3
+   },
+   {
+    "id": "pl.fp",
+    "w": 2
+   },
+   {
+    "id": "pl.types",
+    "w": 2
+   }
+  ],
+  "depth": 3
+ },
+ "b185": {
+  "fields": [
+   {
+    "id": "data.search",
+    "w": 3
+   },
+   {
+    "id": "ai.llm",
+    "w": 2
+   },
+   {
+    "id": "ai.nlpcv",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b186": {
+  "fields": [
+   {
+    "id": "se.design",
+    "w": 3
+   },
+   {
+    "id": "se.arch",
+    "w": 2
+   },
+   {
+    "id": "se.ddd",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b187": {
+  "fields": [
+   {
+    "id": "cs.os",
+    "w": 3
+   },
+   {
+    "id": "pl.concurrency",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b188": {
+  "fields": [
+   {
+    "id": "cs.os",
+    "w": 3
+   },
+   {
+    "id": "sec.infrasec",
+    "w": 2
+   },
+   {
+    "id": "ops.container",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b189": {
+  "fields": [
+   {
+    "id": "hum.sociology",
+    "w": 3
+   },
+   {
+    "id": "think.comm",
+    "w": 2
+   },
+   {
+    "id": "org.lead",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b190": {
+  "fields": [
+   {
+    "id": "hum.ethics",
+    "w": 3
+   },
+   {
+    "id": "hum.westphil",
+    "w": 2
+   },
+   {
+    "id": "hum.sociology",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b191": {
+  "fields": [
+   {
+    "id": "org.em",
+    "w": 3
+   },
+   {
+    "id": "org.hiring",
+    "w": 2
+   },
+   {
+    "id": "psy.motiv",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b192": {
+  "fields": [
+   {
+    "id": "hum.literature",
+    "w": 3
+   },
+   {
+    "id": "think.writing",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b193": {
+  "fields": [
+   {
+    "id": "cs.os",
+    "w": 3
+   },
+   {
+    "id": "ops.sre",
+    "w": 2
+   },
+   {
+    "id": "pl.lang",
+    "w": 1
+   },
+   {
+    "id": "cs.net",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b194": {
+  "fields": [
+   {
+    "id": "se.collab",
+    "w": 3
+   },
+   {
+    "id": "org.em",
+    "w": 2
+   },
+   {
+    "id": "ops.cicd",
+    "w": 2
+   },
+   {
+    "id": "org.goals",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b195": {
+  "fields": [
+   {
+    "id": "se.craft",
+    "w": 3
+   },
+   {
+    "id": "se.testing",
+    "w": 3
+   },
+   {
+    "id": "se.codeq",
+    "w": 2
+   },
+   {
+    "id": "se.process",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b196": {
+  "fields": [
+   {
+    "id": "sci.physics",
+    "w": 3
+   },
+   {
+    "id": "hum.epist",
+    "w": 1
+   },
+   {
+    "id": "hum.education",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b197": {
+  "fields": [
+   {
+    "id": "sci.physics",
+    "w": 3
+   },
+   {
+    "id": "hum.epist",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b198": {
+  "fields": [
+   {
+    "id": "sec.infrasec",
+    "w": 3
+   },
+   {
+    "id": "ops.container",
+    "w": 2
+   },
+   {
+    "id": "cs.os",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b199": {
+  "fields": [
+   {
+    "id": "se.arch",
+    "w": 3
+   },
+   {
+    "id": "cs.dist",
+    "w": 2
+   },
+   {
+    "id": "ops.perf",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b200": {
+  "fields": [
+   {
+    "id": "psy.motiv",
+    "w": 3
+   },
+   {
+    "id": "think.productivity",
+    "w": 2
+   }
+  ],
+  "depth": 1
+ },
+ "b201": {
+  "fields": [
+   {
+    "id": "sci.medicine",
+    "w": 3
+   },
+   {
+    "id": "sci.bio",
+    "w": 2
+   },
+   {
+    "id": "psy.mental",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b202": {
+  "fields": [
+   {
+    "id": "org.lead",
+    "w": 3
+   },
+   {
+    "id": "org.hiring",
+    "w": 2
+   },
+   {
+    "id": "org.career",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b203": {
+  "fields": [
+   {
+    "id": "data.modeling",
+    "w": 3
+   },
+   {
+    "id": "data.dataeng",
+    "w": 1
+   },
+   {
+    "id": "data.analytics",
+    "w": 1
+   },
+   {
+    "id": "se.req",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b204": {
+  "fields": [
+   {
+    "id": "think.logic",
+    "w": 3
+   },
+   {
+    "id": "think.problem",
+    "w": 2
+   },
+   {
+    "id": "think.comm",
+    "w": 1
+   }
+  ],
+  "depth": 2
+ },
+ "b205": {
+  "fields": [
+   {
+    "id": "think.problem",
+    "w": 3
+   },
+   {
+    "id": "org.pm",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b206": {
+  "fields": [
+   {
+    "id": "se.req",
+    "w": 3
+   },
+   {
+    "id": "se.testing",
+    "w": 1
+   },
+   {
+    "id": "se.process",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b207": {
+  "fields": [
+   {
+    "id": "psy.mental",
+    "w": 3
+   },
+   {
+    "id": "psy.neuro",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b208": {
+  "fields": [
+   {
+    "id": "think.productivity",
+    "w": 3
+   },
+   {
+    "id": "think.problem",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b209": {
+  "fields": [
+   {
+    "id": "think.learning",
+    "w": 3
+   },
+   {
+    "id": "org.career",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b210": {
+  "fields": [
+   {
+    "id": "think.writing",
+    "w": 3
+   },
+   {
+    "id": "think.comm",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b211": {
+  "fields": [
+   {
+    "id": "se.design",
+    "w": 3
+   },
+   {
+    "id": "se.arch",
+    "w": 2
+   },
+   {
+    "id": "se.ddd",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b212": {
+  "fields": [
+   {
+    "id": "se.arch",
+    "w": 3
+   },
+   {
+    "id": "se.design",
+    "w": 2
+   },
+   {
+    "id": "data.modeling",
+    "w": 1
+   },
+   {
+    "id": "se.ddd",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b213": {
+  "fields": [
+   {
+    "id": "pl.types",
+    "w": 3
+   },
+   {
+    "id": "sci.category",
+    "w": 1
+   },
+   {
+    "id": "pl.fp",
+    "w": 1
+   }
+  ],
+  "depth": 3
+ },
+ "b214": {
+  "fields": [
+   {
+    "id": "fe.ui",
+    "w": 3
+   },
+   {
+    "id": "fe.visual",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b215": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   },
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b216": {
+  "fields": [
+   {
+    "id": "fun.puzzle",
+    "w": 3
+   },
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b217": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b218": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b219": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b220": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b221": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b222": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b223": {
+  "fields": [
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b224": {
+  "fields": [
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b225": {
+  "fields": [
+   {
+    "id": "fun.fiction",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b226": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b227": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b228": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b229": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b230": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b231": {
+  "fields": [
+   {
+    "id": "fun.mystery",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b232": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   },
+   {
+    "id": "hum.history",
+    "w": 1
+   }
+  ],
+  "depth": 1
+ },
+ "b233": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b234": {
+  "fields": [
+   {
+    "id": "fun.manga",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b235": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b236": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ },
+ "b237": {
+  "fields": [
+   {
+    "id": "fun.sf",
+    "w": 3
+   }
+  ],
+  "depth": 1
+ }
+}
