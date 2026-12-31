@@ -6,6 +6,15 @@ tax=json.load(open('graph/taxonomy.json'))
 fmap={}
 for i in range(1,5): fmap.update(json.load(open(f'graph/map{i}.json')))
 fields={f['id']:dict(f,realm=r['id']) for r in tax for f in r['fields']}
+# 持ち主の回答による修正
+DROP={'b170','b235'}  # 書名不明のまま。一覧から外す
+lib=[b for b in lib if b['id'] not in DROP]
+for b in lib:
+    if b['id']=='b171':
+        b.update(title='浜村渚の計算ノート',subtitle=None,authors=['青柳碧人'],translators=[],publisher='講談社',published_year=None,edition=None,
+                 category='小説・エンタメ',level='入門',confidence='medium',topics=['数学','ミステリ'],
+                 summary='数学が得意な中学生の浜村渚が、数学を使ったテロ事件を解いていくミステリ小説のシリーズ。',
+                 note='持ち主の記憶による特定(「なぎさの数学ノートみたいなやつ」)。背の文字は読めておらず、巻と版は不明。')
 byid={b['id']:b for b in lib}
 def T(prefix): return next(b['id'] for b in lib if b['title'].startswith(prefix))
 # 人手による補正(割り当て担当の報告に基づく)
@@ -13,6 +22,7 @@ EXCLUDE=set(b['id'] for b in lib if b['confidence']=='low' and b['title'].starts
 EXCLUDE.add(T('Software Design'))  # 号不明の雑誌
 for b in lib:
     if b['title'].startswith('仕事は楽しいかね'): fmap[b['id']]={'fields':[{'id':'psy.motiv','w':3},{'id':'org.career','w':1}],'depth':1}
+fmap['b171']={'fields':[{'id':'fun.mystery','w':3},{'id':'sci.math','w':1}],'depth':1}
 fmap[T('PDFインフラ')]={'fields':[{'id':'fe.visual','w':1},{'id':'sec.crypto','w':1}],'depth':2}
 DEPTH={1:0.6,2:1.0,3:1.5}
 K=4.0
