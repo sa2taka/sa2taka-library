@@ -86,6 +86,7 @@
       ${b.subtitle ? `<p class="sub">${esc(b.subtitle)}</p>` : ''}
       <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
       <p>${esc(b.summary)}</p>
+      ${b.crop ? `<img class="panel-crop" src="review/${b.id}.jpg" alt="${esc(b.title)} の写真の切り抜き">` : ''}
       ${b.note ? `<div class="note-box">確認待ち: ${esc(b.note)}</div>` : ''}
       ${b.excluded ? `<div class="note-box">内容が特定できないため、地図の集計には入れていない。</div>` : ''}
       <h4>置かれている領域</h4>
@@ -292,6 +293,20 @@
     renderBooks();
   });
   renderBooks();
+
+  /* ---------- review ---------- */
+  const PHOTO = { img1: '本棚の写真1', img2: '本棚の写真2', img3: '本棚の写真3' };
+  const where = (b) => (b.format === 'kindle' ? 'Kindleの画面' : `${PHOTO[b.loc.photo] || b.loc.photo}・${{ top: '上段', middle: '中段', bottom: '下段' }[b.loc.shelf] || ''}`);
+  const pending = D.books.filter((b) => b.confidence !== 'high').sort((a, b) => (a.confidence === 'low' ? 0 : 1) - (b.confidence === 'low' ? 0 : 1));
+  $('#review-lede').textContent = `${pending.length}タイトル。書名が読めなかった本と、版や巻が写真から決められなかった本。切り抜きの中央が対象の本で、下に、いま仮に置いている書名と、迷っている点を書いた。`;
+  $('#review-grid').innerHTML = pending.map((b) => `
+    <article class="rv">
+      ${b.crop ? `<img src="review/${b.id}.jpg" alt="${esc(b.title)} の写真の切り抜き" loading="lazy">` : `<div class="rv-noimg">写真なし</div>`}
+      <div class="rv-body"><div class="rv-kind">${b.confidence === 'low' ? '書名不明' : '要確認'} ・ ${esc(where(b))}</div>
+      <h4><button type="button" data-open="1" data-rv="${b.id}">${esc(b.title)}</button></h4>
+      <p>${esc(b.note || '')}</p></div>
+    </article>`).join('');
+  document.querySelectorAll('[data-rv]').forEach((el) => el.addEventListener('click', () => showBook(el.dataset.rv)));
 
   /* ---------- notes ---------- */
   $('#notes').innerHTML = [

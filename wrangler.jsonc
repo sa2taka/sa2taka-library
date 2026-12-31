@@ -1,0 +1,8 @@
+{
+  // 静的ファイルだけを配信する Cloudflare Workers の設定
+  "name": "sa2taka-library",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}

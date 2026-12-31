@@ -64,7 +64,7 @@ for b in lib:
         category=b['category'],summary=b['summary'],level=b['level'],confidence=b['confidence'],note=b.get('note') if b['confidence']!='high' else None,
         read=b.get('read_badge'),volumes=b.get('volumes_owned'),fields=b['fields'],depth=b['depth'],primary=prim,
         group=GROUP[prim.split('.')[0]],concepts=b.get('concepts',[]),excluded=b.get('excluded',False),
-        loc=b['locations'][0]))
+        loc=b['locations'][0],crop=os.path.exists(f"site/review/{b['id']}.jpg")))
 recs=json.load(open('graph/recommendations.json')) if os.path.exists('graph/recommendations.json') else []
 data=dict(books=books,fields=out_f,realms=realms,concepts=concepts,links=links,recs=recs,
           stats=dict(titles=len(books),paper=sum(b['format']=='paper' for b in books),kindle=sum(b['format']=='kindle' for b in books)))
